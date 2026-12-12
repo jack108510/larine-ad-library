@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ad formula library</title>
+<meta name="claude:search" content="A prototype gallery of 25 sample gum-brand ads, each shown as a card with an animated placeholder preview, credits for the brand, Page and creator, and the ad's formula broken into hook, angle, script structure, offer and call to action with a Copy formula button. Visitors filter by hook type, angle and format, switch to a Popular view, pause previews and open a mock Submit an ad form. It resembles a swipe file or prompt gallery for ads, like Foreplay or Meta Ad Library.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0d14,#eef1fb);--mute:light-dark(#555c6b,#9aa2b8);--line:light-dark(#dde2ee,#232a40);--card:light-dark(#fff,#111628);--soft:light-dark(#eef2ff,#171e36);--blue:light-dark(#1240e0,#7d9bff);--strip:#1240e0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.band{padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.strip{background:var(--strip);color:#fff}
+.nav{display:flex;align-items:center;gap:14px;padding-block:12px;flex-wrap:wrap}
+.mark{width:30px;height:30px;border-radius:8px;background:#fff;color:var(--strip);display:grid;place-items:center;font:700 16px 'Space Grotesk',sans-serif}
+.nav b{font:700 18px 'Space Grotesk',sans-serif}
+.nav .sp{flex:1}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+.strip .btn{background:#fff;color:var(--strip);border-color:#fff}
+.strip .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.hero{padding-block:clamp(22px,4vw,44px) clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:end}
+h1{font:700 clamp(32px,5vw,52px)/1.05 'Space Grotesk',sans-serif;margin:0 0 12px;letter-spacing:-.01em}
+.hero p{margin:0;max-width:62ch;opacity:.92}
+.nums{display:flex;gap:10px 30px;flex-wrap:wrap}
+.nums div{font-size:14px;opacity:.9}
+.nums strong{display:block;font:700 30px/1.1 'Space Grotesk',sans-serif}
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px;display:grid;gap:10px}
+.r{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tabs{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.tabs button{border:0;background:var(--card);min-height:44px;padding:0 16px;cursor:pointer;font-weight:600}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#q{flex:1 1 220px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 12px;font-size:16px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.chips span{flex:none;font-size:13px;color:var(--mute);align-self:center;width:5.5em}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:36px;padding:0 13px;cursor:pointer;font-size:14px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chip em{font-style:normal;opacity:.7;margin-left:4px}
+.note{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--mute);margin-top:16px}
+.note b{color:var(--ink)}
+.meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--mute);font-size:14px;padding-block:14px 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;padding-bottom:48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pv{position:relative;aspect-ratio:4/5;max-height:360px;width:100%;color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:14px;text-decoration:none}
+.pv .top{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:600;position:relative;z-index:1}
+.pv .top span{background:rgba(0,0,0,.28);border-radius:999px;padding:4px 10px}
+.pv .rank{background:#fff!important;color:#0b0d14}
+.pv .cap{position:relative;z-index:1;font:600 clamp(17px,2vw,20px)/1.25 'Space Grotesk',sans-serif;background:rgba(0,0,0,.32);border-radius:12px;padding:12px}
+.pv .cap{animation:rise 4s ease-in-out infinite}
+.pv .play{position:absolute;inset:0;display:grid;place-items:center}
+.pv .play i{width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center;animation:pulse 2.4s ease-in-out infinite}
+.pv .play svg{width:20px;height:20px;fill:#fff;margin-left:3px}
+.pv .bar{position:relative;z-index:1;height:4px;background:rgba(255,255,255,.3);border-radius:4px;overflow:hidden;margin-top:10px}
+.pv .bar u{display:block;height:100%;width:100%;background:#fff;transform-origin:left;animation:prog var(--d,8s) linear infinite}
+.pv .blob{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.12);right:-20%;top:-10%;animation:drift 9s ease-in-out infinite alternate}
+.pv:hover .play i{background:rgba(255,255,255,.36)}
+body.paused .pv *{animation-play-state:paused!important}
+@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pulse{50%{transform:scale(1.1)}}
+@keyframes rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes drift{to{transform:translate(-40%,60%) scale(1.3)}}
+@media(prefers-reduced-motion:reduce){.pv *{animation:none!important}}
+.k0{background:#1240e0}.k1{background:#5b2bb5}.k2{background:#c0262d}.k3{background:#0e7a63}.k4{background:#9a5300}.k5{background:#1d2333}.k6{background:#b0185c}.k7{background:#3d6b12}.k8{background:#2d5fa8}.k9{background:#6e3b25}
+.bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px;flex:1}
+.cr{display:flex;gap:10px;align-items:center}
+.av{width:36px;height:36px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font:700 13px 'Space Grotesk',sans-serif;flex:none;color:var(--blue)}
+.cr b{display:block;font-size:15px;line-height:1.25}
+.cr small{display:block;color:var(--mute);font-size:13px;line-height:1.35}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12px;background:var(--soft);border-radius:999px;padding:3px 10px}
+dl{margin:0;display:grid;gap:8px;border:1px solid var(--line);border-radius:12px;padding:12px;background:light-dark(#fbfcff,#0e1324)}
+dl div{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:8px;font-size:14px;line-height:1.45}
+dt{color:var(--mute);font-weight:500}
+dd{margin:0}
+.ft{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+.ft .btn{flex:1 1 auto;justify-content:center;font-size:14px}
+.empty{grid-column:1/-1;padding:48px 0;text-align:center;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding-block:20px 36px;color:var(--mute);font-size:14px}
+dialog{border:0;border-radius:16px;padding:0;width:min(520px,calc(100vw - 32px));background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(5,8,20,.6)}
+dialog form{padding:22px;display:grid;gap:12px}
+dialog h2{font:700 24px 'Space Grotesk',sans-serif;margin:0}
+dialog p{margin:0;color:var(--mute);font-size:14px}
+label{display:grid;gap:4px;font-size:14px;font-weight:500}
+label input,label textarea{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:10px 12px;font-size:16px}
+.ok{background:var(--soft);border-radius:10px;padding:12px;font-size:14px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:10}
+.toast.on{opacity:1}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.tools{position:static}}
+</style>
+</head>
+<body>
+<header class="strip band"><div class="wrap">
+  <div class="nav"><div class="mark">F</div><b>Ad formula library</b><span class="sp"></span>
+    <button class="btn ghost" id="pause" type="button" aria-pressed="false">Pause previews</button>
+    <button class="btn" id="open-submit" type="button">Submit an ad</button></div>
+  <div class="hero">
+    <div><h1>Steal the formula, credit the ad</h1>
+      <p>Every card is a real ad, broken down into its hook, angle, script structure, offer and call to action. Copy the formula, and the credit to the brand, Page and creator comes with it.</p></div>
+    <div class="nums" id="nums"></div>
+  </div>
+</div></header>
+
+<section class="band tools"><div class="wrap" style="display:grid;gap:10px">
+  <div class="r">
+    <div class="tabs" role="group" aria-label="View"><button data-v="all" aria-pressed="true">All</button><button data-v="pop" aria-pressed="false">Popular</button><button data-v="new" aria-pressed="false">Newest</button></div>
+    <input id="q" type="search" placeholder="Search hooks, brands, creators" aria-label="Search ads">
+  </div>
+  <div class="chips" id="c-hook" role="group" aria-label="Hook type"></div>
+  <div class="chips" id="c-angle" role="group" aria-label="Angle"></div>
+  <div class="chips" id="c-fmt" role="group" aria-label="Format"></div>
+</div></section>
+
+<main class="band"><div class="wrap">
+  <p class="note"><b>Previews are placeholders.</b> The videos and images belong to the brands and stay on Meta, so each card links to the original ad instead. Real playback here would need ads that creators submit themselves, or the brand's permission.</p>
+  <div class="meta"><span id="count"></span><span id="sortnote"></span></div>
+  <div class="grid" id="grid"></div>
+</div></main>
+
+<footer class="band"><div class="wrap">Prototype. Sample of 25 active US ads for the gum brand Larine, read on Meta's Ad Library on Dec 12, 2026. Copy is summarized, and each formula is our read of the ad, not the brand's own brief. "Copies" is how many ads Meta groups under the same creative. Credits name the brand, the Page that ran the ad and any creator shown or named in it; all rights stay with them.</footer>
+
+<dialog id="dlg"><form id="sub" method="dialog">
+  <h2>Submit an ad</h2>
+  <p>Paste a link to an ad you made or have the rights to share. Every submission is checked by hand before it goes live.</p>
+  <label>Link to the ad<input id="s-url" type="url" required placeholder="https://www.facebook.com/ads/library/?id=…"></label>
+  <label>Brand<input id="s-brand" required placeholder="Brand name"></label>
+  <label>Creator or Page to credit<input id="s-cr" placeholder="@handle or Page name"></label>
+  <label>What makes it work (optional)<textarea id="s-why" rows="3" placeholder="The hook, the angle, why it converts"></textarea></label>
+  <div id="s-ok" class="ok" hidden>Thanks. This is a prototype, so nothing was sent.</div>
+  <div class="r"><button class="btn pri" type="submit" id="s-go">Submit for review</button><button class="btn" type="button" id="s-close">Close</button></div>
+</form></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const BRAND="Larine";
+const L="Larineco teeth",O="Oral Health Tip";
+const DO="4.8/5 from 2,847 reviews, 30-day money-back guarantee";
+const NS="Not stated in the ad copy";
+const S={
+"Creator":"Creator talks to camera, shows the gum in daily life, explains why they switched, ends on their own discount code",
+"3D animation":"Gross-out 3D view of the problem, explain the cause, show how nano-hydroxyapatite helps, close on reviews and guarantee",
+"Product shot":"Product box on a clean background, voiceover runs the benefits, close on the offer",
+"Comic / cartoon":"Cartoon of a relatable mouth problem, why brushing alone isn't enough, reveal the gum as the fix, close on the deal",
+"Meme / POV":"Six-second meme or POV caption, quick before and after payoff, product on screen",
+"Stunt":"Odd visual stunt with the packs to stop the scroll, hold curiosity, land on the product and guarantee",
+"Drama scene":"Ask about an insecurity, act out the scene, introduce the gum, close on a bundle",
+"Offer graphic":"Price and deadline in big type over the boxes, nothing else",
+"Before / after":"Before and after split, a symptom caption on each flavor box, headline ties it to the gum",
+"Confession story":"Insider confession headline, long first-person story, the hidden secret turns out to be the gum, soft product link"
+};
+const ads=[
+{id:"2128217131191314",page:L,cr:"Brooke Raybould",crRole:"Creator",start:"2026-10-10",fmt:"Video",len:"0:48",n:7,hook:"Creator",angle:"Enamel care",h:"Car selfie with a stack of gum boxes: \"If you're gonna…\"",o:DO+", plus the creator's discount code"},
+{id:"1081410214526765",page:L,start:"2026-10-13",fmt:"Video",len:"1:58",n:3,hook:"3D animation",angle:"Enamel care",h:"3D anatomy head, open mouth: \"Most people…\"",o:DO},
+{id:"29653445364279607",page:L,start:"2026-11-07",fmt:"Video",len:"0:55",n:2,hook:"Product shot",angle:"Enamel care",lang:"Spanish",h:"\"Tu cepillo de dientes no puede proteger…\"",o:"Main offer, sent to a Spanish product page"},
+{id:"1869918490809740",page:O,start:"2026-12-09",fmt:"Video",len:"3:43",n:2,hook:"Comic / cartoon",angle:"Bad breath",h:"\"Bad breath even after brushing? Watch what happens to it in 2 weeks…\"",o:"50% off, free gifts including a tongue scraper"},
+{id:"1497066502376380",page:L,start:"2026-12-07",fmt:"Video",len:"5:40",n:4,hook:"Comic / cartoon",angle:"Dentist bills",h:"\"If your dentist finds something new at every checkup…\"",o:NS+"; anchors on a $2,800 crown"},
+{id:"1664347438506242",page:L,start:"2026-12-06",fmt:"Video",len:"2:41",n:2,hook:"Comic / cartoon",angle:"Stains & whitening",h:"\"Monkey brushes teeth three times a day. Monkey's teeth still yellow.\"",o:NS+"; pitch is keep the energy drink, add the gum"},
+{id:"1721604948920014",page:L,start:"2026-10-13",fmt:"Video",len:"6:45",n:4,hook:"3D animation",angle:"Enamel care",h:"3D-animated smiling woman opens a long-form story",o:DO},
+{id:"28677162158649852",page:L,start:"2026-11-01",fmt:"Video",len:"6:44",n:1,hook:"3D animation",angle:"Cavities",h:"3D woman slumped on a bathroom floor: \"…we're rotting out\"",o:NS,cta:"Shop now",hd:"The Daily Gum for Cavity Protection"},
+{id:"1835379531225230",page:L,start:"2026-09-24",fmt:"Video",len:"0:06",n:2,hook:"Meme / POV",angle:"All-in-one",h:"POV: stained teeth, bad breath, early cavities… then brighter teeth",o:"Social proof: 500,000+ customers"},
+{id:"1478837617638170",page:L,start:"2026-10-23",fmt:"Video",len:"0:34",n:2,hook:"Stunt",angle:"Enamel care",h:"Guy builds a Jenga-style tower out of gum boxes",o:DO},
+{id:"1780740149509017",page:L,start:"2026-10-04",fmt:"Video",len:"0:26",n:3,hook:"Stunt",angle:"Enamel care",h:"\"How many will fit?\" mouth stunt with a gum pack",o:DO},
+{id:"1118753404269078",page:L,start:"2026-11-25",fmt:"Video",len:"3:00",n:2,hook:"Drama scene",angle:"Bad breath",lang:"Spanish",h:"\"¿Te da inseguridad tu aliento? Mira esto…\"",o:"8-box bundle, "+DO},
+{id:"1180226684955046",page:L,start:"2026-11-25",fmt:"Video",len:"4:13",n:3,hook:"3D animation",angle:"Bad breath",h:"3D skulls asleep in bed with green breath germs: \"This is what…\"",o:DO},
+{id:"4595100574097538",page:"KayandTayofficial with Larineco teeth",cr:"Kay and Tay (KayandTayofficial)",crRole:"Creator partnership",start:"2026-11-26",fmt:"Video",len:"1:19",n:3,hook:"Creator",angle:"Stains & whitening",h:"\"Not Kay stealing it at the end!\"",o:"The creators' own 10% code"},
+{id:"1132371479191955",page:L,start:"2026-10-21",fmt:"Video",len:"0:06",n:2,hook:"Meme / POV",angle:"Discount",h:"\"When I paid full price for the gum… now it's 75% off for the next 24 hrs\"",o:"75% off for 24 hours, "+DO},
+{id:"1611066643600175",page:L,cr:"Micah and Sarah",crRole:"Creators",start:"2026-11-18",fmt:"Video",len:"1:01",n:2,hook:"Creator",angle:"Enamel care",h:"Creator couple Micah and Sarah, talking to camera",o:DO+", plus the creators' discount code"},
+{id:"29899745329711713",page:L,start:"2026-11-30",fmt:"Video",len:"3:04",n:2,hook:"3D animation",angle:"Better gum",h:"\"Most gum is designed to do one thing… But what if your gum could do more?\"",o:NS,hd:"The Gum That Does More for Your Teeth"},
+{id:"1805972387365639",page:L,start:"2026-11-12",fmt:"Video",len:"1:35",n:3,hook:"3D animation",angle:"Smokers",h:"\"If you smoke, you already know what it can do to your mouth.\"",o:NS},
+{id:"2364597510967360",page:L,start:"2026-10-21",fmt:"Image",n:3,hook:"Offer graphic",angle:"Discount",h:"\"2 for only $19.98, limited-time deal ends tonight\"",o:"2 for $19.98, ends tonight"},
+{id:"1064415596589616",page:L,start:"2026-10-12",fmt:"Image",n:1,hook:"Before / after",angle:"Tongue & dry mouth",h:"Before and after of teeth and tongue, with cheeky captions on four flavor boxes",o:DO,hd:"Make Every Chew Count for Your Smile"},
+{id:"2645179189242306",page:O,start:"2026-12-02",fmt:"Image",n:1,hook:"Confession story",angle:"Dental insider",h:"\"I clean teeth for a living. I'm about to lose my job for telling you this.\"",o:NS,cta:"Shop now",hd:"I've been cleaning teeth for 22 years. My boss told me never to say this."},
+{id:"1887148059138485",page:O,start:"2026-12-08",fmt:"Image",n:1,hook:"Confession story",angle:"Dental insider",h:"\"My husband Mark has been a dentist for 18 years…\"",o:NS,cta:"Learn more",hd:"My husband is a dentist. Last year I found something hidden in his bathroom drawer."},
+{id:"2136451053645070",page:O,start:"2026-12-08",fmt:"Image",n:1,hook:"Confession story",angle:"Dental insider",h:"\"My job is not glamorous. I sit in a cubicle… and I look at codes.\"",o:NS,cta:"Learn more",hd:"I process dental insurance claims for a living. 4,000 claims a month across three states."},
+{id:"1625607896250795",page:O,start:"2026-12-11",fmt:"Image",n:1,hook:"Confession story",angle:"Bad breath",h:"\"I kissed a 52-year-old dental hygienist in a parking lot last Friday…\"",o:NS,cta:"Shop now",hd:"I kissed a stranger in a parking lot and asked what she was chewing"},
+{id:"1892436065337755",page:O,start:"2026-12-11",fmt:"Image",n:1,hook:"Confession story",angle:"Bad breath",h:"\"I kissed my husband last Thursday… That was attempt number seven.\"",o:NS,cta:"Shop now",hd:"Attempt number seven almost ended my marriage"}
+];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const day=s=>{const[y,m,d]=s.split("-").map(Number);return M[m-1]+" "+d+", "+y};
+const today=new Date(2026,11,12);
+const live=a=>{const[y,m,d]=a.start.split("-").map(Number);return Math.round((today-new Date(y,m-1,d))/864e5)};
+const secs=l=>{if(!l)return 6;const[a,b]=l.split(":").map(Number);return a*60+b};
+const url=a=>"https://www.facebook.com/ads/library/?id="+encodeURIComponent(a.id);
+const uniq=k=>[...new Set(ads.map(a=>a[k]))].sort();
+const hooks=uniq("hook"),angles=uniq("angle"),fmts=uniq("fmt");
+const score=a=>a.n*10+live(a)/10;
+const popRank=[...ads].sort((a,b)=>score(b)-score(a)).map(a=>a.id);
+const st={v:"all",q:"",hook:"",angle:"",fmt:""};
+const credit=a=>`${BRAND} · ran by ${a.page}${a.cr?" · "+a.crRole.toLowerCase()+": "+a.cr:""}`;
+const formula=a=>[
+ ["Hook",a.h],["Angle",a.angle],["Structure",S[a.hook]],["Offer",a.o],["CTA",a.cta?a.cta+(a.hd?' · headline "'+a.hd+'"':""):(a.hd?'Headline "'+a.hd+'"':"Not recorded")]
+];
+const ini=s=>s.split(/\s+/).map(w=>w[0]).slice(0,2).join("").toUpperCase();
+$("nums").innerHTML=[[ads.length,"ad formulas"],[hooks.length,"hook types"],[ads.filter(a=>a.cr).length,"creator ads credited"]].map(([n,l])=>`<div><strong>${n}</strong>${l}</div>`).join("");
+function chips(el,key,label,list){
+  el.innerHTML=`<span>${label}</span><button class="chip" data-k="${key}" data-val="" aria-pressed="${!st[key]}">All</button>`+list.map(v=>`<button class="chip" data-k="${key}" data-val="${esc(v)}" aria-pressed="${st[key]===v}">${esc(v)}<em>${ads.filter(a=>a[key]===v).length}</em></button>`).join("");
+}
+function card(a){
+  const rank=popRank.indexOf(a.id)+1;
+  const f=formula(a);
+  return `<article class="card">
+  <a class="pv k${hooks.indexOf(a.hook)%10}" href="${url(a)}" target="_blank" rel="noopener" aria-label="${a.fmt==="Video"?"Watch":"See"} this ad on Meta" style="--d:${Math.min(Math.max(secs(a.len),6),14)}s">
+    <i class="blob"></i>
+    <div class="top"><span>${esc(a.fmt)}${a.len?" · "+esc(a.len):""}</span>${st.v==="pop"&&rank<=10?`<span class="rank">#${rank} popular</span>`:`<span>${a.n>1?a.n+" copies":"1 ad"}</span>`}</div>
+    <div class="play"><i><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg></i></div>
+    <div><div class="cap">${esc(a.h)}</div>${a.fmt==="Video"?'<div class="bar"><u></u></div>':""}</div>
+  </a>
+  <div class="bd">
+    <div class="cr"><div class="av">${esc(ini(a.cr||a.page))}</div><div><b>${esc(BRAND)}</b><small>Ran by ${esc(a.page)}${a.cr?`<br>${esc(a.crRole)}: ${esc(a.cr)}`:""}</small><small>Live since ${day(a.start)} · ${live(a)} days</small></div></div>
+    <div class="tags"><span>${esc(a.hook)}</span><span>${esc(a.angle)}</span>${a.lang?`<span>${esc(a.lang)}</span>`:""}</div>
+    <dl>${f.map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
+    <div class="ft"><button class="btn pri" type="button" data-copy="${esc(a.id)}">Copy formula</button><a class="btn" href="${url(a)}" target="_blank" rel="noopener">${a.fmt==="Video"?"Watch on Meta":"See it on Meta"}</a></div>
+  </div></article>`;
+}
+function draw(){
+  chips($("c-hook"),"hook","Hook",hooks);chips($("c-angle"),"angle","Angle",angles);chips($("c-fmt"),"fmt","Format",fmts);
+  const q=st.q.trim().toLowerCase();
+  let list=ads.filter(a=>(!st.hook||a.hook===st.hook)&&(!st.angle||a.angle===st.angle)&&(!st.fmt||a.fmt===st.fmt)&&(!q||[a.h,a.page,a.cr,a.hook,a.angle,a.o,a.hd,a.id].join(" ").toLowerCase().includes(q)));
+  if(st.v==="pop")list.sort((a,b)=>score(b)-score(a));
+  if(st.v==="new")list.sort((a,b)=>b.start.localeCompare(a.start));
+  $("grid").innerHTML=list.length?list.map(card).join(""):'<p class="empty">No ads match these filters.</p>';
+  $("count").textContent=`Showing ${list.length} of ${ads.length} ads`;
+  $("sortnote").textContent=st.v==="pop"?"Popular ranks by how many copies of the creative the brand runs, then how long it has been live":"";
+  document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===st.v));
+}
+const toast=t=>{const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),2200)};
+function copyText(t){
+  const fall=()=>{const ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(e){}ta.remove();toast(ok?"Formula copied, with credit":"Couldn't copy here")};
+  try{navigator.clipboard.writeText(t).then(()=>toast("Formula copied, with credit"),fall)}catch(e){fall()}
+}
+document.querySelector(".tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){st.v=b.dataset.v;draw()}});
+$("q").addEventListener("input",e=>{st.q=e.target.value;draw()});
+document.querySelector(".tools").addEventListener("click",e=>{const c=e.target.closest(".chip");if(c){st[c.dataset.k]=c.dataset.val;draw()}});
+$("grid").addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;const a=ads.find(x=>x.id===b.dataset.copy);
+  copyText(formula(a).map(([k,v])=>k+": "+v).join("\n")+"\n\nCredit: "+credit(a)+"\nOriginal ad: "+url(a))});
+const pb=$("pause");
+pb.addEventListener("click",()=>{const on=!document.body.classList.contains("paused");document.body.classList.toggle("paused",on);pb.setAttribute("aria-pressed",on);pb.textContent=on?"Play previews":"Pause previews"});
+const dlg=$("dlg");
+$("open-submit").addEventListener("click",()=>{$("s-ok").hidden=true;$("sub").reset();try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}});
+$("s-close").addEventListener("click",()=>dlg.close());
+$("sub").addEventListener("submit",e=>{e.preventDefault();$("s-ok").hidden=false});
+draw();
+}
+</script>
+</body>
+</html>
