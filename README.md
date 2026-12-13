@@ -1,15 +1,51 @@
-# Larine ad formula library
+# Ad Formula Library
 
-A static library of 25 Larine Meta ads, recorded December 12, 2026. Each card credits the brand, Page and named creator, links to the original ad, and breaks down its hook, angle, script structure, offer and call to action.
+**A winning ad style, and a practical recipe for making your own version.**
 
-- **[Formula library](https://jack108510.github.io/larine-ad-library/formula.html):** 15 playable videos and 7 image ads. Three video cards link to their originals because public media could not be retrieved.
-- **[Text library](https://jack108510.github.io/larine-ad-library/):** searchable original sample, with a link to the formula library.
-- The formulas are editorial interpretations. The Submit an ad form is a clearly labeled prototype and does not store or send submissions.
+A buildless static curator gallery, using the existing 25 Larine source ads read in Meta's Ad Library on December 12, 2026. The build guide is the product; the ad is the credited reference. The UI takes visual inspiration from Prompt Motion without using its branding or assets.
 
-## Media
+- `index.html` and `formula.html`: the same gallery, filterable by style, angle and format, with evidence-based sorting and deep-linked detail guides.
+- `customize.html?ad=<slug>`: live recipe customization with highlighted substitutions, copying and text export.
+- `data/ads.json`: source credits, dated evidence, media, slugs, style assignments and reference framing.
+- `data/recipes.json`: 10 editable production guides. Singing cartoon, Confession story and 3D animation each have 8 distinct production steps.
+- `assets/app.js` and `assets/app.css`: shared static behavior and presentation. No API keys, account, build or paid generation service is used by the site.
 
-`media-manifest.json` records all 25 source links, asset paths and availability. Media stays credited to its original owners. Compact video renditions are used for web previews. The three unavailable video IDs are `1118753404269078`, `1180226684955046` and `29899745329711713`.
+## Run locally
 
-Resume public video downloads with `python3 scripts/fetch-media.py` (requires `yt-dlp`, `ffmpeg` and `ffprobe`). Existing completed files are preserved, downloads are processed individually, and the script stops starting downloads when less than 80 MB is free. Run `python3 scripts/sync-media.py` afterward to validate files, create missing posters and synchronize page availability. Image assets were retrieved from each exact ad's public Meta dialog.
+```sh
+python3 -m http.server 8097
+```
 
-Preview with `python3 -m http.server 8097`, then open `/formula.html`. GitHub Pages deploys the root of `main`; no build step is required.
+Open **http://localhost:8097/**. Serve the directory over HTTP; the site fetches its structured JSON files. There is no build step.
+
+## Verification
+
+```sh
+npm ci
+npm test
+```
+
+The tests start their own local HTTP server and run Chrome with Playwright. Google Chrome must be installed; `PLAYWRIGHT_CHANNEL` can select another installed channel. Set `SITE_URL=https://jack108510.github.io/larine-ad-library/` to test the deployed site. Screenshots and acceptance notes are in [reports/verification.md](reports/verification.md).
+
+Checks cover seed integrity, contextual filter counts and URL reloads, empty states, autoplay/pause/reduced motion, modal focus/Escape/deep links/prev-next, video controls, safe live substitution, source credit on copies and exports, and layouts at 1440, 768, 390 and 320 pixels.
+
+## Add a source or a style
+
+Add an entry to `data/ads.json` using an existing entry's schema and point `styleId` to a guide in `data/recipes.json`. Include the actual brand, Page, creator where known, original source link, evidence read date, copies observed and launch date. Never infer sales or ROAS from delivery signals. An unknown creator is omitted, not invented. Recipe key order in `data/recipes.json` controls filter order; no markup or JavaScript edit is needed for a new brand or style.
+
+Guide text supports six named variables: `{{product}}`, `{{buyer}}`, `{{problem}}`, `{{tried}}`, `{{promise}}` and `{{cta}}`. User values are rendered as escaped text, not HTML. Credit is attached centrally to every copy and export.
+
+## Evidence and limitations
+
+- 15 playable videos, 7 image ads, and 3 original-link-only video entries. Their IDs are `1118753404269078`, `1180226684955046` and `29899745329711713`. The gallery and detail state preview unavailability honestly.
+- Counts reflect the December 12 sample, not live advertising metrics. Day counts compute from the launch date at render time and are labelled **days since start**, not proof of uninterrupted delivery. Popular sorts by observed copy count, then age.
+- The three cartoon sources are tagged Comic / cartoon. The Singing cartoon guide is explicitly a proposed original musical adaptation; the source audio has not been verified as singing. Customized output is labelled Untested.
+- Recipes are reverse-engineered editorial instructions, not the advertiser's actual production files or promised performance. Transfer mechanics, not source characters, music, scripts, claims or assets.
+- Suno/Kling budget components link to listed provider rates checked December 13, 2026. Hedra Character-3 availability/rates are not verified on its current public selector and are not assigned an invented price. Confirm model availability before a paid workflow.
+- Submission is a front-end demonstration, clearly labelled: nothing is sent or stored. User customization values stay in the current page; no persistent storage or generation calls are made.
+
+## Media maintenance
+
+`media-manifest.json` retains source IDs and download status. `python3 scripts/fetch-media.py` resumes compact public video downloads using yt-dlp and ffmpeg, preserves completed files, and keeps an 80 MB free-space reserve. `python3 scripts/sync-media.py` validates local media, makes missing posters and updates media availability in `data/ads.json`. All existing media remains credited to its owner.
+
+GitHub Pages publishes the root of `main`. Exclude `node_modules` and scratch downloads from Git.

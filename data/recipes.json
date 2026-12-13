@@ -1,0 +1,1212 @@
+{
+  "singing-cartoon": {
+    "label": "Singing cartoon",
+    "category": "Comic / cartoon",
+    "why": [
+      "An expressive original character makes a familiar frustration easy to recognize, and a recurring chorus gives the product one clear idea to own.",
+      "Build the audio first so every shot serves one emotional arc: frustration, recognition, relief, action."
+    ],
+    "formula": [
+      {
+        "label": "Persona",
+        "text": "An original {{buyer}} character with a recognizable everyday routine."
+      },
+      {
+        "label": "Problem",
+        "text": "Open on {{problem}} before the product appears."
+      },
+      {
+        "label": "Failed solutions",
+        "text": "Show why {{tried}} did not meet this buyer’s needs, using only facts you can support."
+      },
+      {
+        "label": "Reveal",
+        "text": "Introduce {{product}} as a new option, with one demonstrable difference."
+      },
+      {
+        "label": "Chorus line",
+        "text": "Repeat one original, supportable promise: {{promise}}."
+      },
+      {
+        "label": "CTA",
+        "text": "End on an exact, readable invitation: {{cta}}."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Write the persona card",
+        "tool": "ChatGPT or Claude",
+        "instruction": "Paste the brief below before making lyrics or images. Keep the singer fictional and clearly stylized; give them a new silhouette, wardrobe and voice.",
+        "prompt": "Create an ORIGINAL fictional cartoon persona for a product ad. Product: {{product}}. Buyer: {{buyer}}. Everyday problem: {{problem}}. Previously tried: {{tried}}. Supportable promise: {{promise}}. Desired action: {{cta}}. Return: persona name, daily setting, visible frustration, private fear, failed attempt, emotional turn, and a new visual identity. Do not imitate the source ad, a real person, an existing character, or an artist.",
+        "good": "One specific persona with a visual problem you can stage. Their fear feels human without shaming the buyer."
+      },
+      {
+        "title": "Write lyrics on a fresh skeleton",
+        "tool": "ChatGPT or Claude",
+        "instruction": "Use a 45–60-second structure. Ask for short lines you can sing distinctly, then read every line aloud and remove claims you cannot prove.",
+        "prompt": "Write ORIGINAL lyrics for a 45–60-second cartoon product ad. Persona: {{buyer}}. Product: {{product}}. Problem: {{problem}}. Tried: {{tried}}. Promise: {{promise}}. CTA: {{cta}}. Use this skeleton: [VERSE 1: two short lines naming the problem; the hook is line one] [VERSE 2: two short lines about an honest failed attempt] [REVEAL: two lines introducing the product and its real difference] [CHORUS: two memorable lines containing the product name and a supportable promise] [REPRISE: repeat the chorus once] [OUTRO: one clear invitation]. One idea per line, conversational words, no source-ad lyrics, melodies, catchphrases, medical claims, or invented testimonials. Return only the section-labelled lyrics.",
+        "good": "The first line makes sense without context. The product name and chorus are easy to pronounce; each line can become one shot."
+      },
+      {
+        "title": "Make the song before any video",
+        "tool": "Suno",
+        "instruction": "Use Custom mode with your reviewed lyrics and the style prompt below. Generate two takes. Choose the one with clearer diction and a usable chorus, not the busiest arrangement. Create under a paid plan with commercial rights and download through Suno; check the current plan and terms before publishing.",
+        "prompt": "Original playful musical-theatre pop for a clearly fictional cartoon ad. Warm expressive solo vocal, conversational delivery, crisp consonants, simple melody, light percussion and plucked accompaniment, moderate tempo, a clean repeating chorus, natural pauses between lyric lines, and a short ending suitable for a CTA card. Keep the voice forward in the mix. No artist imitation, no recognizable song reference, no sampled audio. Use the supplied original lyrics exactly; do not add product claims.",
+        "good": "You can understand the words on a phone speaker. The chosen audio has one continuous arc and a clean ending."
+      },
+      {
+        "title": "Lock character and product references",
+        "tool": "ChatGPT Images · owned references",
+        "instruction": "Create a character sheet once, then a separate product sheet using your own product photos. Reuse the approved references in every later generation. Add exact packaging text in the edit rather than asking a model to spell it.",
+        "prompt": "Create an ORIGINAL stylized cartoon character reference sheet for {{buyer}} in an everyday setting connected to {{problem}}. Use one distinctive new silhouette, consistent proportions, simple clothing and an expressive face suitable for singing. Show front, side and back views plus neutral, frustrated, hopeful and relieved expressions on a plain background. No text, logos, existing cartoon characters or celebrity likenesses. Separately, use my owned reference photos of {{product}} to make a clean product-turnaround sheet preserving its real shape and colours; leave fine label text for compositing.",
+        "good": "The same face, body proportions and wardrobe survive every view. The product shape matches your own reference photos."
+      },
+      {
+        "title": "Storyboard one shot per lyric line",
+        "tool": "ChatGPT or Claude + a shot-list document",
+        "instruction": "Paste the final lyric lines and song timing into the prompt. Mark the exact audio in/out points. Assign visible singing only to a close-up; use silent B-roll for actions that would make lip sync difficult.",
+        "prompt": "Build a shot list from the ORIGINAL final lyrics and their timestamps that I paste next. Product: {{product}}. Promise: {{promise}}. Give each lyric line one shot with: line number, audio in/out, duration, action, framing, expression, reference image, and production tool. Mark each shot either SINGING ON CAMERA — Hedra Character-3, or SILENT B-ROLL — Kling image-to-video, muted. Alternate readable singing close-ups with simple problem/product actions. Keep continuity and reserve the final beat for the exact CTA: {{cta}}. Do not add a new character, claim, lyric or source-ad asset.",
+        "good": "Every lyric has a picture and a duration. Each shot asks for one action, and the final CTA has time to be read."
+      },
+      {
+        "title": "Animate the singing close-ups",
+        "tool": "Hedra Character-3 + an audio editor",
+        "instruction": "In an audio editor, export a separate slice of the final song for each singing shot, including short handles. In Hedra, pair that slice with the approved character close-up. Keep the same face, crop and character references between takes. Recheck model availability and export settings in the tool.",
+        "prompt": "Animate this ORIGINAL character singing the supplied audio slice. Preserve the reference face, outfit and proportions. Chest-up, camera at eye level, gentle expressive gestures, readable mouth movement, stable lighting, minimal camera motion, simple background. Match the emotion of this line without exaggerated head turns. Do not change the supplied audio or invent words.",
+        "good": "The mouth follows the supplied line, the face stays recognizable, and teeth, hands and framing remain stable."
+      },
+      {
+        "title": "Generate silent B-roll",
+        "tool": "Kling image-to-video",
+        "instruction": "Start each shot from your approved character or product reference. Generate short clips with one action each. Mute every generated clip; the finished song remains the only continuous soundtrack.",
+        "prompt": "Animate the supplied ORIGINAL reference image as a short vertical B-roll shot. Character: {{buyer}}. Product: {{product}}. Show one simple, physically readable action illustrating {{problem}} or the genuine product experience. Preserve character, product geometry and colours. Controlled camera, consistent lighting, no speaking, no lip sync, no written text, no extra logos, no invented result or biological transformation. Leave safe space for captions.",
+        "good": "The action is understandable with the sound off. Packaging does not morph and the shot can cut cleanly on a lyric beat."
+      },
+      {
+        "title": "Edit around the uncut song",
+        "tool": "DaVinci Resolve or CapCut",
+        "instruction": "Place the complete song on the timeline first and leave it uncut. Align the singing clips to their exact audio slices, fill the gaps with muted B-roll, then add readable captions and an end card. Compose your actual logo and CTA as text layers. Export 1080 × 1920 first; adapt square and landscape after the vertical version reads well.",
+        "prompt": "Edit checklist for {{product}}: keep the chosen song continuous; align singing shots to their original line timestamps; mute all generated clip audio; caption one short thought at a time; show the product clearly at the reveal and chorus; composite the exact CTA “{{cta}}” as an editable text layer; keep text inside platform-safe margins; check with sound on and off; export 9:16 and retain the credited recipe with the project.",
+        "good": "The song never jumps, captions are readable on a phone, and the last frame gives one clear action."
+      }
+    ],
+    "estimate": {
+      "text": "Illustrative component budget: 60 seconds of silent Kling generation is US$5.04 per take; Suno Pro is US$10/month on monthly billing. Audio-avatar and image generation, retakes and tax are additional. Plan 3–6 hours for a first 45–60-second cut.",
+      "assumptions": "Kling example: 60 generated seconds × US$0.084/second for silent Kling 3 standard image-to-video on fal. This is a component calculation, not a total production quote. The recipe may use fewer silent seconds and additional singing close-ups; Hedra Character-3 availability and price must be confirmed in the tool. Suno paid-plan access and permitted in-app downloads are required for this commercial workflow.",
+      "sources": [
+        [
+          "Suno pricing",
+          "https://suno.com/pricing"
+        ],
+        [
+          "Suno commercial terms",
+          "https://suno.com/terms"
+        ],
+        [
+          "Kling / fal rates",
+          "https://fal.ai/models/fal-ai/kling-video/v3/standard/image-to-video"
+        ],
+        [
+          "Hedra availability & rates",
+          "https://www.hedra.com/develop/models"
+        ],
+        [
+          "DaVinci Resolve",
+          "https://www.blackmagicdesign.com/products/davinciresolve"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Transfer the cartoon format, musical pacing and emotional arc—not the source character, melody, lyrics, voice, script or assets.",
+      "This is an original musical adaptation workflow, not a claim that the reference ad itself is a musical.",
+      "Check every product promise. Do not turn a cartoon metaphor into an unsupported health or performance claim."
+    ],
+    "sourceNote": "Source tagged Comic / cartoon. This proposed musical adaptation is untested; sung source audio is unverified.",
+    "scriptSlots": [
+      {
+        "label": "Verse 1 / hook",
+        "text": "{{problem}} — does that sound like your day?"
+      },
+      {
+        "label": "Verse 2 / tried",
+        "text": "You tried {{tried}}. What was still missing?"
+      },
+      {
+        "label": "Reveal",
+        "text": "Meet {{product}}."
+      },
+      {
+        "label": "Chorus / repeat",
+        "text": "{{product}}. {{promise}}."
+      },
+      {
+        "label": "Outro",
+        "text": "{{cta}}."
+      }
+    ],
+    "shotPlan": [
+      {
+        "label": "0–6s · singing close-up",
+        "text": "Hedra Character-3: your original {{buyer}} character sings the hook over a slice of the final song."
+      },
+      {
+        "label": "6–14s · silent B-roll",
+        "text": "Kling: show the everyday situation behind {{problem}} and an honest depiction of {{tried}}."
+      },
+      {
+        "label": "14–22s · product reveal",
+        "text": "Kling: animate your owned reference of {{product}}. No generated packaging text."
+      },
+      {
+        "label": "22–36s · singing chorus",
+        "text": "Hedra Character-3: chest-up singing to the original chorus, {{promise}}."
+      },
+      {
+        "label": "36–50s · silent B-roll / reprise",
+        "text": "Kling: one simple product-use action; the uncut song continues underneath."
+      },
+      {
+        "label": "50–60s · exact end card",
+        "text": "DaVinci Resolve: composite {{cta}} as real text. No AI-rendered lettering."
+      }
+    ]
+  },
+  "confession-story": {
+    "label": "Confession story",
+    "category": "Story-led",
+    "why": [
+      "A first-person opening gives the reader a reason to hear the next sentence, while a specific scene makes an abstract problem feel concrete.",
+      "The useful mechanism is a truthful change of mind followed by evidence and an invitation. It does not require a fake insider, an invented secret, or a fabricated testimonial."
+    ],
+    "formula": [
+      {
+        "label": "Speaker",
+        "text": "A real owner or consenting customer speaking from experience; alternatively, a clearly disclosed fictional persona representing {{buyer}}."
+      },
+      {
+        "label": "Opening",
+        "text": "A small, specific moment that made {{problem}} impossible to ignore."
+      },
+      {
+        "label": "Tension",
+        "text": "What the speaker tried: {{tried}}. Explain the gap without inventing events."
+      },
+      {
+        "label": "Discovery",
+        "text": "Why they considered {{product}}, followed by evidence they can actually show."
+      },
+      {
+        "label": "Change",
+        "text": "A bounded, truthful observation connected to {{promise}}."
+      },
+      {
+        "label": "Invitation",
+        "text": "A low-pressure next step: {{cta}}."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Choose a speaker you can substantiate",
+        "tool": "A brief document + your own interview",
+        "instruction": "Use the founder, an employee speaking within their real role, or a consenting customer. Record which events, quotes and observations you can verify. If the story is fictional, label it clearly instead of presenting it as customer testimony.",
+        "prompt": "Help me plan a TRUTHFUL first-person ad for {{product}} aimed at {{buyer}}. Problem: {{problem}}. Previously tried: {{tried}}. Promise to substantiate: {{promise}}. CTA: {{cta}}. Ask for the speaker’s real role, the actual event that changed their mind, usable evidence and consent. Separate verified facts from ideas requiring proof. Do not invent credentials, customers, dates, results, secrets or a conspiracy.",
+        "good": "A short fact sheet states who speaks, what really happened and which evidence supports the message."
+      },
+      {
+        "title": "Build the six-beat story",
+        "tool": "ChatGPT or Claude",
+        "instruction": "Turn the fact sheet into a scene, not a grand claim. Keep one emotional turn. For an image ad, make the visual the opening scene and let the primary text tell the story.",
+        "prompt": "Using ONLY the fact sheet I supply, outline an original ad for {{product}}. Six beats: specific opening moment; the frustration of {{problem}}; the honest limit of {{tried}}; the reason to consider the product; one supported observation related to {{promise}}; the invitation {{cta}}. Write in plain first person with short paragraphs. Mark any unsupported statement as a question to resolve, not a fact. Do not borrow source-ad wording, hidden-insider framing or invented testimonials.",
+        "good": "Each beat advances the story. The change of mind follows from a real event or piece of evidence."
+      },
+      {
+        "title": "Write the script or image-ad text",
+        "tool": "ChatGPT or Claude",
+        "instruction": "Use 120–180 spoken words for an initial 45–75-second video, or a compact primary-text version for a still. These are planning estimates; read aloud and time the actual delivery.",
+        "prompt": "Write an original first-person script from my approved six-beat outline. Product: {{product}}. Buyer: {{buyer}}. Problem: {{problem}}. Tried: {{tried}}. Supported promise: {{promise}}. CTA: {{cta}}. Start inside one ordinary moment, use contractions and concrete nouns, avoid hype, and put the product after the problem is understood. End with one invitation. Use only supplied facts. Also give a still-image version: one short visual headline, a descriptive image brief and primary text. Never invent a quotation or make a fictional narrator look like a real customer.",
+        "good": "It sounds like a person explaining a decision, not an exposé. The opening is specific and the claim remains bounded."
+      },
+      {
+        "title": "Plan restrained supporting visuals",
+        "tool": "A camera shot list + an image generator for clearly illustrative scenes",
+        "instruction": "Choose one owned or newly created image for a still ad. For video, plan a real speaker plus three to five detail shots. Do not generate fake documents, clinical proof, before/after results, or identifiable customers.",
+        "prompt": "Plan supporting visuals for this original {{product}} story. Show the everyday setting of {{buyer}} dealing with {{problem}}, an authentic detail of {{tried}}, my own product, and the genuine evidence I provide. Return framing, lighting, props and the exact factual point each shot supports. Use owned assets or original illustrative scenes. No invented screenshots, receipts, professional credentials, clinical diagrams, celebrities or copied source-ad compositions.",
+        "good": "Every image either establishes the scene or demonstrates a supplied fact. The ad still makes sense with the visuals removed."
+      },
+      {
+        "title": "Record the voice honestly",
+        "tool": "Phone camera and microphone; DaVinci Resolve or CapCut for cleanup",
+        "instruction": "Let the real speaker use their own words, record two relaxed takes, and retain natural pauses. If using a synthetic voice, use one you have permission to use and follow applicable disclosure requirements; do not impersonate the source creator.",
+        "prompt": "Recording direction: tell one person about {{problem}} and why you considered {{product}}. Speak naturally, pause between thoughts, and do not perform outrage or authority you do not have. Read the approved script exactly where it states product facts. Record in a quiet room at a consistent distance from the microphone. Make two takes: conversational, then slightly slower.",
+        "good": "The words are intelligible without aggressive processing. The speaker’s identity and relationship to the product are clear."
+      },
+      {
+        "title": "Assemble the story",
+        "tool": "DaVinci Resolve, CapCut or Canva",
+        "instruction": "For video, anchor the edit to the speaker and use detail shots only where they clarify a beat. For a still, compose the owned product or original scene with a short headline and let primary text carry the narrative.",
+        "prompt": "Assembly checklist: opening scene first; one idea per caption; show {{product}} when it enters the story; display only supplied evidence; keep the supportable promise {{promise}} in context; end on {{cta}}. For stills, use one clear focal point and at most one short headline. Add any material relationship or fictional-persona disclosure where viewers can read it.",
+        "good": "The emotional turn survives without dramatic music. Text is readable at feed size and evidence is not misleadingly cropped."
+      },
+      {
+        "title": "Run a line-by-line truth check",
+        "tool": "Your evidence sheet + a second human reviewer",
+        "instruction": "Compare every statement, image and implied result with the evidence sheet. Remove statements you cannot support; do not soften an invented fact and keep it. Read the complete ad in the buyer’s context.",
+        "prompt": "Audit this {{product}} ad line by line. For each statement, list the supplied evidence, whether it implies a stronger result than the evidence supports, and a specific correction. Flag invented experiences, credentials, urgency, savings, testimonials, or health claims. Confirm the CTA {{cta}} matches the destination and that the narrator’s relationship to the brand is clear.",
+        "good": "A second reader can distinguish personal experience, product fact and opinion. Nothing relies on a fabricated insider story."
+      },
+      {
+        "title": "Export and prepare a distinct second opening",
+        "tool": "Canva, DaVinci Resolve or CapCut",
+        "instruction": "Export the correct still or video size for the placement. Keep the core story fixed and write a second truthful opening scene for a separate test; do not claim either version is a winner before results exist.",
+        "prompt": "Export checklist: 9:16 video or 4:5 still as appropriate; readable captions; correct product and CTA {{cta}}; substantiated claims; relationship/disclosure visible; original media rights checked. Save a second original opening that reaches the same approved story through a different real detail. Preserve source credit with the recipe and project notes.",
+        "good": "Both versions are complete and ready for a measured test, with the same factual claims and offer."
+      }
+    ],
+    "estimate": {
+      "text": "Estimate: 1–3 hours for an owned-image version or 2–4 hours for a filmed cut. Incremental software/generation spend can be US$0 with existing gear, owned assets and a free editor; labour, talent and approvals are extra.",
+      "assumptions": "The zero-spend route assumes you already have a phone and product, record your own permissioned voice, and use free editing features. It is not a quote for interviews, licensed assets, paid creator work, synthetic voice, generated visuals or subscriptions.",
+      "sources": [
+        [
+          "DaVinci Resolve",
+          "https://www.blackmagicdesign.com/products/davinciresolve"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Copy the first-person narrative mechanism, not the source script, image, narrator identity or claims.",
+      "Never fabricate professional credentials, a hidden industry secret, a personal result, consent or customer testimony.",
+      "Use real product evidence and a plainly disclosed relationship or fictional persona where applicable."
+    ],
+    "scriptSlots": [
+      {
+        "label": "Hook",
+        "text": "The thing I wish I had understood about {{problem}}."
+      },
+      {
+        "label": "Situation",
+        "text": "A real story for {{buyer}} who have considered {{tried}}."
+      },
+      {
+        "label": "Discovery",
+        "text": "Here is what I can actually show about {{product}}."
+      },
+      {
+        "label": "Proof to supply",
+        "text": "{{promise}} — only keep this line when your own evidence supports it."
+      },
+      {
+        "label": "Invitation",
+        "text": "{{cta}}."
+      }
+    ],
+    "shotPlan": [
+      {
+        "label": "0–4s · real-person hook",
+        "text": "Phone: a consenting speaker delivers their true observation about {{problem}}. For a still ad, this is the opening line above your owned image."
+      },
+      {
+        "label": "4–12s · lived context",
+        "text": "Phone or owned photos: show the real setting for {{buyer}} without inventing an insider identity."
+      },
+      {
+        "label": "12–20s · discovery",
+        "text": "Phone: show {{product}} and what can be demonstrated about it."
+      },
+      {
+        "label": "20–26s · evidence",
+        "text": "DaVinci Resolve or Canva: place your verified support for {{promise}} in a readable shot or paragraph."
+      },
+      {
+        "label": "26–30s · invitation",
+        "text": "DaVinci Resolve or Canva: finish with {{cta}}. Keep the narrator’s original words, not the reference ad’s story."
+      }
+    ]
+  },
+  "3d-animation": {
+    "label": "3D animation",
+    "category": "Visual explanation",
+    "why": [
+      "A spatial view can make an invisible or complicated problem easier to understand, then show the product’s role in one continuous visual explanation.",
+      "Use the format when a labelled metaphor or a real mechanical process clarifies your product. Visual drama is useful only if the explanation stays accurate."
+    ],
+    "formula": [
+      {
+        "label": "Situation",
+        "text": "{{buyer}} encounters {{problem}} in one recognizable setting."
+      },
+      {
+        "label": "Mechanism",
+        "text": "Show an observable process, or clearly label a visual metaphor."
+      },
+      {
+        "label": "Gap",
+        "text": "Explain the specific limitation of {{tried}} without inventing a failure."
+      },
+      {
+        "label": "Product role",
+        "text": "Show where {{product}} fits, limited to what can be demonstrated."
+      },
+      {
+        "label": "Payoff",
+        "text": "Return to the everyday context and a supportable promise: {{promise}}."
+      },
+      {
+        "label": "Action",
+        "text": "A clean product end card with {{cta}}."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Define the one thing the animation must explain",
+        "tool": "A product fact sheet + ChatGPT or Claude",
+        "instruction": "Choose one observable mechanism or one clearly labelled metaphor. For a health-related product, use approved technical references and qualified review; do not ask an image model to establish how a body works.",
+        "prompt": "Plan an ORIGINAL 3D explainer for {{product}} and {{buyer}}. Problem: {{problem}}. Tried: {{tried}}. Supportable promise: {{promise}}. CTA: {{cta}}. From the facts I supply, identify one mechanism worth visualizing. Separate literal observable steps from illustrative metaphors. List what must not be implied, what needs a label, and which statements need expert review. Do not invent anatomy, biological effects, before/after outcomes or scientific proof.",
+        "good": "One sentence states the explanatory job, and each visual claim has a supplied source or is explicitly marked illustrative."
+      },
+      {
+        "title": "Write a 30–60-second causal outline",
+        "tool": "ChatGPT or Claude",
+        "instruction": "Use a situation, a process, a product role and a return to daily life. Keep a single causal chain. Start with the problem the buyer recognizes rather than a decorative camera move.",
+        "prompt": "Outline a 30–60-second 3D explainer using only my approved facts. Product: {{product}}. Buyer: {{buyer}}. Problem: {{problem}}. Tried: {{tried}}. Promise: {{promise}}. CTA: {{cta}}. Return six beats: everyday situation; observable mechanism or labelled metaphor; limitation of the old approach; precise product role; bounded practical payoff; CTA. For every beat, give the spoken point, visual action, factual support and intended duration. Keep one idea per beat.",
+        "good": "Someone can explain the product’s role after reading the six beats, without relying on a dramatic transformation."
+      },
+      {
+        "title": "Create a new visual system",
+        "tool": "Blender or an image generator with reference-image support",
+        "instruction": "Choose your own shapes, materials, palette and camera language. Make product references from your owned photos. Keep biological illustrations clearly schematic and avoid adapting the source ad’s character or model.",
+        "prompt": "Create an ORIGINAL 3D art-direction sheet for {{product}}. Use a clear readable visual metaphor for {{problem}} affecting {{buyer}}. Specify new geometry, a restrained material palette, lighting, camera distance, scale relationships and a neutral environment. Include front and side product views based on my owned reference images. Do not copy a source character, anatomical asset, scene, label or package design. Leave all written labels blank for later compositing. If schematic, label the concept as illustrative in the production notes.",
+        "good": "Objects stay recognizable in silhouette, the product matches owned references, and the metaphor cannot be mistaken for clinical evidence."
+      },
+      {
+        "title": "Build six keyframes before motion",
+        "tool": "Blender or your reference-image tool",
+        "instruction": "Make a still for each beat using the same reference sheet. Fix continuity, scale, camera and factual problems here before paying for motion. Use a separate proof/reference note for each explanatory frame.",
+        "prompt": "Create six storyboard keyframes for my approved original 3D outline. For each: beat number, composition, object positions, camera, lighting, reference assets and the exact factual point shown. Preserve consistent materials and geometry. Keep a single action legible in each frame. No generated text, unproven transformation, invented particles or microscopic process. Include safe space for explanatory labels and the exact final CTA: {{cta}}.",
+        "good": "All six frames look like the same world, and the product remains the same size and shape through the sequence."
+      },
+      {
+        "title": "Animate simple actions shot by shot",
+        "tool": "Kling image-to-video or Blender",
+        "instruction": "Use the approved frame as the start reference. Generate a short test before a full sequence. If exact geometry, assembly or scientific accuracy matters, animate deterministically in Blender rather than accepting a model’s plausible-looking motion.",
+        "prompt": "Animate this approved ORIGINAL 3D reference frame as one short shot. Product: {{product}}. Make only the single action specified in my beat sheet. Preserve all object geometry, scale, materials and colours. Use a slow controlled camera and physically coherent motion. No morphing packaging, new objects, written labels, invented biological effects, speaking characters or additional events. End in a stable composition for the next cut.",
+        "good": "The intended action is clear at feed size, objects do not morph, and nothing visually claims more than the fact sheet allows."
+      },
+      {
+        "title": "Write and record precise narration",
+        "tool": "ChatGPT or Claude + your microphone or a licensed voice tool",
+        "instruction": "Narrate what the visual actually shows. Use “illustration” or “metaphor” where needed. Record with your own voice or a licensed, non-impersonating synthetic voice; time the approved narration before the final edit.",
+        "prompt": "Write original narration for my six approved 3D beats. Product: {{product}}. Buyer: {{buyer}}. Problem: {{problem}}. Promise: {{promise}}. CTA: {{cta}}. Use only supplied facts, plain words and one short thought per shot. Describe the product’s specific role without exaggeration. Explicitly call a metaphor an illustration. Do not invent studies, percentages, diagnoses, cures or source-ad wording. Return beat-numbered narration and a pronunciation list.",
+        "good": "The narration remains truthful without the pictures, and the pictures remain honest without the narration."
+      },
+      {
+        "title": "Composite exact labels and edit the explanation",
+        "tool": "DaVinci Resolve, CapCut or Blender",
+        "instruction": "Keep the narration clear and put generated shot audio on mute. Add accurate labels, arrows and exact product text yourself as editable layers. Repeat only the product fact the animation genuinely demonstrated.",
+        "prompt": "Edit checklist for {{product}}: one beat per shot; clear narration first; no generated clip audio; exact labels composited as text; metaphors identified; no unearned before/after implication; consistent scale and references; product end card with {{cta}}. Export 9:16 first and review every shot paused as well as in motion.",
+        "good": "A viewer can follow the causal chain without frantic cuts. Every on-screen label is spelled correctly and supported."
+      },
+      {
+        "title": "Review accuracy and export a usable master",
+        "tool": "A qualified product reviewer + your video editor",
+        "instruction": "Get someone who understands the product to check the mechanism and implied result, especially for regulated or health-related products. Correct inaccurate visuals rather than hiding them with a disclaimer.",
+        "prompt": "Review this original 3D {{product}} ad against my supplied fact sheet. Flag inaccurate scale, fabricated processes, unsupported result claims, misleading chronology and metaphors that look literal. Check the promise {{promise}} and CTA {{cta}} against the actual product and destination. Return specific frame-level corrections. Do not approve an unsupported depiction solely because it looks convincing.",
+        "good": "The explanation has factual sign-off, readable mobile labels and a clean export with the recipe’s source credit retained."
+      }
+    ],
+    "estimate": {
+      "text": "Illustrative motion budget: 60 generated seconds × US$0.084 = US$5.04 per take for silent Kling 3 standard image-to-video on fal. Reference images, narration, retakes and subscriptions are extra. Plan 4–8 hours for a first 30–60-second cut.",
+      "assumptions": "Six ten-second motion generations form a 60-second usage example, not a total production quote or a guarantee that every generation is usable. Exact 3D modelling, expert review, image generation and voice licensing are separate costs. Use current listed rates for the actual chosen models.",
+      "sources": [
+        [
+          "Kling / fal rates",
+          "https://fal.ai/models/fal-ai/kling-video/v3/standard/image-to-video"
+        ],
+        [
+          "DaVinci Resolve",
+          "https://www.blackmagicdesign.com/products/davinciresolve"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Transfer the explanatory format and camera grammar, not the original models, character, scene, narration or assets.",
+      "Never treat a convincing render as evidence. Clearly distinguish literal processes from illustrative metaphors.",
+      "Do not invent biology, efficacy, studies or results for {{product}}. Review every explicit and implied claim."
+    ],
+    "scriptSlots": [
+      {
+        "label": "Hook",
+        "text": "What does {{problem}} feel like in one simple visual metaphor?"
+      },
+      {
+        "label": "Friction",
+        "text": "For {{buyer}}, {{tried}} is the familiar context."
+      },
+      {
+        "label": "Reveal",
+        "text": "Meet {{product}}. Show its real form and actual use."
+      },
+      {
+        "label": "Demonstration",
+        "text": "Illustrate {{promise}} only as far as your own evidence permits."
+      },
+      {
+        "label": "Action",
+        "text": "{{cta}}."
+      }
+    ],
+    "shotPlan": [
+      {
+        "label": "0–8s · metaphor",
+        "text": "ChatGPT Images + Kling: establish one original non-medical object metaphor for {{problem}}."
+      },
+      {
+        "label": "8–18s · mechanism",
+        "text": "ChatGPT Images + Kling: show one physical cause-and-effect action. Never invent a biological transformation."
+      },
+      {
+        "label": "18–28s · product reveal",
+        "text": "Kling: move slowly around your owned reference of {{product}}; preserve its real geometry."
+      },
+      {
+        "label": "28–42s · real use",
+        "text": "Kling: a single product-use action for {{buyer}}, with no added performance claims."
+      },
+      {
+        "label": "42–52s · evidence",
+        "text": "DaVinci Resolve: overlay your verified evidence for {{promise}} as editable text, not generated imagery."
+      },
+      {
+        "label": "52–60s · end card",
+        "text": "DaVinci Resolve: hold {{cta}} with your own brand assets and a readable product shot."
+      }
+    ]
+  },
+  "creator-selfie": {
+    "label": "Creator selfie",
+    "category": "Creator-led",
+    "why": [
+      "A person speaking directly to camera gives the product a clear point of view and keeps production simple.",
+      "Choose it when a real experience, a demonstration and the creator’s own delivery are more useful than an elaborate scene."
+    ],
+    "formula": [
+      {
+        "label": "Opening",
+        "text": "A real {{buyer}} names one specific frustration: {{problem}}."
+      },
+      {
+        "label": "Experience",
+        "text": "Explain the honest limit of {{tried}} and show {{product}} in use."
+      },
+      {
+        "label": "Payoff",
+        "text": "One supported observation: {{promise}}."
+      },
+      {
+        "label": "Action",
+        "text": "A clear invitation: {{cta}}."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Make a truthful talking-points card",
+        "tool": "ChatGPT or Claude",
+        "instruction": "Use a real speaker with consent and an appropriate brand-relationship disclosure. Write bullet points, not a borrowed creator monologue.",
+        "prompt": "Make an ORIGINAL selfie-ad talking-points card for {{product}}, aimed at {{buyer}}. Hook around {{problem}}, explain what {{tried}} missed using only my supplied facts, show one genuine product use, support {{promise}}, and close on {{cta}}. Give three distinct truthful opening questions and five short speaking bullets. No invented testimonial, creator identity, result, discount code or source-ad phrase.",
+        "good": "The speaker can say every point honestly in their own voice."
+      },
+      {
+        "title": "Film the speaker and one demonstration",
+        "tool": "Phone camera + a quiet room",
+        "instruction": "Face a window, frame chest-up, record two relaxed takes, then film your own hands using the real product. Keep the action and packaging in focus.",
+        "good": "The delivery feels natural, the product is recognizable and the demonstration is genuine."
+      },
+      {
+        "title": "Edit for one thought at a time",
+        "tool": "CapCut or DaVinci Resolve",
+        "instruction": "Trim empty starts, retain useful pauses, place the demonstration under the relevant sentence, and add short captions. Do not disguise a generated actor as a real customer.",
+        "prompt": "Edit brief: open immediately on {{problem}}, keep the real speaker’s delivery, insert the owned {{product}} demonstration only where it clarifies the point, use legible captions, retain the disclosure, show the supportable promise {{promise}} in context, and finish with {{cta}}. No borrowed audio, fake comments or fabricated proof.",
+        "good": "The hook works with captions and the spoken explanation still makes sense without B-roll."
+      },
+      {
+        "title": "Export two original openings",
+        "tool": "Your video editor",
+        "instruction": "Export 9:16 first. Keep the evidence and CTA fixed, changing only the opening for a clean creative comparison. Label both as untested until you have results.",
+        "good": "Two complete original ads, each with a real speaker, readable captions and the same clear action."
+      }
+    ],
+    "estimate": {
+      "text": "Estimate: 1–3 hours with a consenting speaker and an available product; talent, licensing and editing subscriptions are additional. Software-only starting budget: US$0 using owned assets, existing equipment and a free editor; this is not a total production quote.",
+      "assumptions": "Owned phone footage does not incur AI generation charges. Budget separately for paid creator work, licensed assets and optional voice or image usage.",
+      "sources": [
+        [
+          "DaVinci Resolve",
+          "https://www.blackmagicdesign.com/products/davinciresolve"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Use your own creator, footage, words and permissioned voice. Do not impersonate the reference creator.",
+      "Only describe genuine experiences and supported claims; disclose material relationships."
+    ],
+    "scriptSlots": [
+      {
+        "label": "Hook",
+        "text": "For {{buyer}}: {{problem}}."
+      },
+      {
+        "label": "Context",
+        "text": "The familiar starting point: {{tried}}."
+      },
+      {
+        "label": "Product",
+        "text": "Meet {{product}} — {{promise}} only if supported by your evidence."
+      },
+      {
+        "label": "CTA",
+        "text": "{{cta}}."
+      }
+    ],
+    "shotPlan": [
+      {
+        "label": "Frame / shot 1 · hook",
+        "text": "Phone or Canva: make {{problem}} visually clear for {{buyer}} using your own scene or assets."
+      },
+      {
+        "label": "Frame / shot 2 · contrast",
+        "text": "Phone or Canva: show the actual context of {{tried}}, without manufacturing a failure or result."
+      },
+      {
+        "label": "Frame / shot 3 · demonstration",
+        "text": "Phone or Canva: show {{product}} in a way that supports your verified {{promise}}."
+      },
+      {
+        "label": "Frame / shot 4 · action",
+        "text": "DaVinci Resolve or Canva: composite {{cta}} as readable text and keep the source credit with your recipe."
+      }
+    ]
+  },
+  "meme-pov": {
+    "label": "Meme / POV",
+    "category": "Short-form",
+    "why": [
+      "One instantly readable situation can communicate a feeling before the viewer has time to skip.",
+      "The mechanism is a concise setup and payoff. It works best when the product can be recognized without a long explanation."
+    ],
+    "formula": [
+      {
+        "label": "Setup",
+        "text": "A familiar {{buyer}} moment involving {{problem}}."
+      },
+      {
+        "label": "Turn",
+        "text": "A new reaction or situation involving {{product}}."
+      },
+      {
+        "label": "Payoff",
+        "text": "One short, supportable line tied to {{promise}}."
+      },
+      {
+        "label": "Action",
+        "text": "A readable last beat: {{cta}}."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Write a new setup and payoff",
+        "tool": "ChatGPT or Claude",
+        "instruction": "Choose one small situation the buyer recognizes. Avoid copying a viral clip, a source caption or its timing beat-for-beat.",
+        "prompt": "Create three ORIGINAL six-to-ten-second POV concepts for {{product}}. Buyer: {{buyer}}. Problem: {{problem}}. Tried: {{tried}}. Promise: {{promise}}. CTA: {{cta}}. Each needs a one-line setup, a visual turn and a short payoff. Use newly filmed footage or original animation. No existing meme clip, copyrighted song, borrowed catchphrase, fake reaction, invented scarcity or unproven outcome.",
+        "good": "The joke or recognition is clear in one sentence and does not need context from the source ad."
+      },
+      {
+        "title": "Film the two beats",
+        "tool": "Phone camera or your original animation tools",
+        "instruction": "Shoot a setup and a contrasting payoff with your own performer and product. Keep the camera locked and the action readable.",
+        "good": "The situation is understandable with sound off, and the product appears as part of the scene."
+      },
+      {
+        "title": "Compose the caption yourself",
+        "tool": "CapCut or Canva",
+        "instruction": "Use large high-contrast text, one idea per frame, and only music or sound you can use commercially. Let the payoff breathe before the CTA.",
+        "prompt": "Timing brief: setup readable at the start, one visible turn, then the short promise {{promise}} only if supported. Keep {{product}} legible and end on {{cta}}. Compose text as editable layers within mobile-safe margins. Do not reuse a source meme, creator clip or song.",
+        "good": "A phone viewer can read every word once without pausing."
+      },
+      {
+        "title": "Review and export",
+        "tool": "Your editor + a second viewer",
+        "instruction": "Show the silent cut to someone unfamiliar with it. If they cannot describe the setup and payoff, simplify before exporting vertical and square versions.",
+        "good": "The piece stands on its own and is clearly a new execution, not a near-copy of the reference."
+      }
+    ],
+    "estimate": {
+      "text": "Estimate: 30–90 minutes using owned footage; talent, music rights and generated clips cost extra. Software-only starting budget: US$0 using owned assets, existing equipment and a free editor; this is not a total production quote.",
+      "assumptions": "No generation spend is required for a phone-shot version. If generating footage, multiply requested clip seconds by the selected model’s listed rate and allow retakes.",
+      "sources": [
+        [
+          "DaVinci Resolve",
+          "https://www.blackmagicdesign.com/products/davinciresolve"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Borrow the short setup/payoff structure, never a meme asset, song, caption or creator’s performance.",
+      "Do not use a joke to imply unsupported results, pricing or urgency."
+    ],
+    "scriptSlots": [
+      {
+        "label": "Hook",
+        "text": "For {{buyer}}: {{problem}}."
+      },
+      {
+        "label": "Context",
+        "text": "The familiar starting point: {{tried}}."
+      },
+      {
+        "label": "Product",
+        "text": "Meet {{product}} — {{promise}} only if supported by your evidence."
+      },
+      {
+        "label": "CTA",
+        "text": "{{cta}}."
+      }
+    ],
+    "shotPlan": [
+      {
+        "label": "Frame / shot 1 · hook",
+        "text": "Phone or Canva: make {{problem}} visually clear for {{buyer}} using your own scene or assets."
+      },
+      {
+        "label": "Frame / shot 2 · contrast",
+        "text": "Phone or Canva: show the actual context of {{tried}}, without manufacturing a failure or result."
+      },
+      {
+        "label": "Frame / shot 3 · demonstration",
+        "text": "Phone or Canva: show {{product}} in a way that supports your verified {{promise}}."
+      },
+      {
+        "label": "Frame / shot 4 · action",
+        "text": "DaVinci Resolve or Canva: composite {{cta}} as readable text and keep the source credit with your recipe."
+      }
+    ]
+  },
+  "stunt": {
+    "label": "Stunt",
+    "category": "Visual curiosity",
+    "why": [
+      "An unusual physical action creates an immediate question that encourages a viewer to watch the outcome.",
+      "Use it when the action can naturally reveal the product. The stunt needs a clear payoff and must be safe to perform."
+    ],
+    "formula": [
+      {
+        "label": "Question",
+        "text": "An original, safe visual challenge relevant to {{buyer}}."
+      },
+      {
+        "label": "Build",
+        "text": "Show progress toward one understandable outcome."
+      },
+      {
+        "label": "Reveal",
+        "text": "Make {{product}} recognizable at the payoff."
+      },
+      {
+        "label": "Close",
+        "text": "Connect the moment to a supported promise and {{cta}}."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Design a safe original challenge",
+        "tool": "ChatGPT or Claude + a practical risk check",
+        "instruction": "Choose a low-risk tabletop or prop-based idea. Do not imitate the source’s mouth stunt, stack, choreography or character.",
+        "prompt": "Generate three ORIGINAL low-risk tabletop visual stunts for {{product}} and {{buyer}}. Make the curiosity question visible in the first second. Give setup, safe props, stable filming plan, payoff and a natural link to {{cta}}. Avoid ingestion challenges, choking risks, dangerous stacking, hazards, deception and copied source choreography. Product claims must stay within {{promise}}.",
+        "good": "The challenge is easy to explain, safe to repeat and visually linked to the product."
+      },
+      {
+        "title": "Rehearse the complete action",
+        "tool": "Your own props + phone camera",
+        "instruction": "Test the setup off camera, simplify the moving parts and decide what the viewer should see at each stage. Do not fake a product performance result.",
+        "good": "The action works reliably and the product stays visible."
+      },
+      {
+        "title": "Film the question and payoff",
+        "tool": "Phone camera + tripod",
+        "instruction": "Use one wide master shot plus close-ups of relevant details. Keep enough continuous footage to show that the outcome is real.",
+        "prompt": "Shot list: establish the original challenge; show the rules with minimal text; capture the real action in a stable master shot; add close-ups only for clarity; hold the product reveal; finish on {{cta}}. Use owned product and props. No borrowed footage or edit that fabricates a result.",
+        "good": "The viewer understands what happened and sees the payoff without deceptive edits."
+      },
+      {
+        "title": "Edit down to the curiosity arc",
+        "tool": "CapCut or DaVinci Resolve",
+        "instruction": "Keep the question, a little progress and the payoff. Cut repetitive waiting rather than the evidence of what happened. Add only a supported product line.",
+        "good": "The reveal arrives before interest drops and the action leads naturally to the product."
+      }
+    ],
+    "estimate": {
+      "text": "Estimate: 1–3 hours for a simple tabletop stunt; props, safety review and crew are additional. Software-only starting budget: US$0 using owned assets, existing equipment and a free editor; this is not a total production quote.",
+      "assumptions": "Owned footage has no generation charge. Budget actual props and labour; use only licensed audio or your own recording.",
+      "sources": [
+        [
+          "DaVinci Resolve",
+          "https://www.blackmagicdesign.com/products/davinciresolve"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Create a different safe physical idea; do not copy the reference stunt or performance.",
+      "Never stage unsafe ingestion challenges or misrepresent product performance."
+    ],
+    "scriptSlots": [
+      {
+        "label": "Hook",
+        "text": "For {{buyer}}: {{problem}}."
+      },
+      {
+        "label": "Context",
+        "text": "The familiar starting point: {{tried}}."
+      },
+      {
+        "label": "Product",
+        "text": "Meet {{product}} — {{promise}} only if supported by your evidence."
+      },
+      {
+        "label": "CTA",
+        "text": "{{cta}}."
+      }
+    ],
+    "shotPlan": [
+      {
+        "label": "Frame / shot 1 · hook",
+        "text": "Phone or Canva: make {{problem}} visually clear for {{buyer}} using your own scene or assets."
+      },
+      {
+        "label": "Frame / shot 2 · contrast",
+        "text": "Phone or Canva: show the actual context of {{tried}}, without manufacturing a failure or result."
+      },
+      {
+        "label": "Frame / shot 3 · demonstration",
+        "text": "Phone or Canva: show {{product}} in a way that supports your verified {{promise}}."
+      },
+      {
+        "label": "Frame / shot 4 · action",
+        "text": "DaVinci Resolve or Canva: composite {{cta}} as readable text and keep the source credit with your recipe."
+      }
+    ]
+  },
+  "before-after": {
+    "label": "Before / after",
+    "category": "Visual comparison",
+    "why": [
+      "A controlled comparison lets a viewer understand a difference quickly without a long explanation.",
+      "Choose it only when you can show a real, representative difference under consistent conditions. The comparison is the evidence, not decoration."
+    ],
+    "formula": [
+      {
+        "label": "Baseline",
+        "text": "A genuine starting condition connected to {{problem}}."
+      },
+      {
+        "label": "Intervention",
+        "text": "The actual use of {{product}}, with relevant conditions stated."
+      },
+      {
+        "label": "Comparison",
+        "text": "Matched framing, lighting, timing and measurement."
+      },
+      {
+        "label": "Action",
+        "text": "A supported interpretation of {{promise}}, then {{cta}}."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Define a fair comparison",
+        "tool": "Your product evidence + a reviewer",
+        "instruction": "State what changes, what stays fixed, the actual time interval and whether the result is representative. Do not use generated outcome images as evidence.",
+        "prompt": "Plan an honest before/after comparison for {{product}} and {{buyer}}. Problem: {{problem}}. Proposed promise: {{promise}}. List the evidence needed, variables to hold constant, real time interval, limitations and any relevant typicality context. If no real comparable evidence is available, recommend a product demonstration instead. Never invent a result, retouch a transformation or use synthetic before/after proof.",
+        "good": "You have permissioned real evidence and a repeatable matched setup."
+      },
+      {
+        "title": "Capture matched originals",
+        "tool": "Camera + fixed lighting and framing",
+        "instruction": "Use the same lens, angle, distance, background, light and presentation. Retain the originals and any relevant timing or measurement records.",
+        "good": "The difference cannot be explained by lighting, pose, crop, filters or selective measurement."
+      },
+      {
+        "title": "Lay out the comparison",
+        "tool": "Canva or your editor",
+        "instruction": "Use equally sized panels and accurate labels. State the actual conditions and interval where necessary; do not obscure limitations in tiny text.",
+        "prompt": "Design a clean comparison layout using my real owned images of {{product}}. Equal panel size, identical crop, neutral labels, actual interval and conditions visible. Preserve original colour and detail. Add only the supported interpretation {{promise}} and CTA {{cta}}. No simulated transformation, exaggerated arrows, fake measurements or invented timing.",
+        "good": "The labels are legible on a phone and the visual is no stronger than the evidence."
+      },
+      {
+        "title": "Check the implied claim",
+        "tool": "A qualified reviewer + your editor",
+        "instruction": "Review both the words and what the pictures imply. If the comparison overstates the product’s role or typical result, change the creative before exporting.",
+        "good": "The difference and its limitations are understandable without fine print."
+      }
+    ],
+    "estimate": {
+      "text": "Estimate: 1–2 hours to design with existing verified images; evidence collection and review take additional time. Software-only starting budget: US$0 using owned assets, existing equipment and a free editor; this is not a total production quote.",
+      "assumptions": "Use real owned comparison assets. Design software access, photography, testing and review are separate costs; generated outcomes are not an evidence shortcut.",
+      "sources": [
+        [
+          "DaVinci Resolve",
+          "https://www.blackmagicdesign.com/products/davinciresolve"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Never copy the reference imagery or fabricate a transformation.",
+      "Match conditions and disclose material context; check every explicit and implied result claim."
+    ],
+    "scriptSlots": [
+      {
+        "label": "Hook",
+        "text": "For {{buyer}}: {{problem}}."
+      },
+      {
+        "label": "Context",
+        "text": "The familiar starting point: {{tried}}."
+      },
+      {
+        "label": "Product",
+        "text": "Meet {{product}} — {{promise}} only if supported by your evidence."
+      },
+      {
+        "label": "CTA",
+        "text": "{{cta}}."
+      }
+    ],
+    "shotPlan": [
+      {
+        "label": "Frame / shot 1 · hook",
+        "text": "Phone or Canva: make {{problem}} visually clear for {{buyer}} using your own scene or assets."
+      },
+      {
+        "label": "Frame / shot 2 · contrast",
+        "text": "Phone or Canva: show the actual context of {{tried}}, without manufacturing a failure or result."
+      },
+      {
+        "label": "Frame / shot 3 · demonstration",
+        "text": "Phone or Canva: show {{product}} in a way that supports your verified {{promise}}."
+      },
+      {
+        "label": "Frame / shot 4 · action",
+        "text": "DaVinci Resolve or Canva: composite {{cta}} as readable text and keep the source credit with your recipe."
+      }
+    ]
+  },
+  "offer-graphic": {
+    "label": "Offer graphic",
+    "category": "Offer-led",
+    "why": [
+      "A clear offer graphic reduces the work needed to understand the product, the deal and the next step.",
+      "Choose it when the offer is genuinely useful and can be explained in a few words. The hierarchy does the selling, not decorative effects."
+    ],
+    "formula": [
+      {
+        "label": "Product",
+        "text": "An owned, recognizable image of {{product}}."
+      },
+      {
+        "label": "Value",
+        "text": "One genuine, clearly stated offer for {{buyer}}."
+      },
+      {
+        "label": "Terms",
+        "text": "The actual conditions, price and deadline, if any."
+      },
+      {
+        "label": "Action",
+        "text": "One clear instruction: {{cta}}."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Verify the actual offer",
+        "tool": "Your storefront + a brief document",
+        "instruction": "Confirm the price, eligibility, dates, shipping terms and destination. Remove urgency if there is no real deadline.",
+        "prompt": "Make an offer fact sheet for {{product}} aimed at {{buyer}}. I will provide actual price, offer, dates, eligibility and terms. Identify the single clearest value statement, required conditions and CTA {{cta}}. Do not invent discounts, savings, stock limits, countdowns, guarantees or prices. Keep {{promise}} within the supplied evidence.",
+        "good": "The offer is exactly what a buyer will find on the destination page."
+      },
+      {
+        "title": "Prepare your own product asset",
+        "tool": "Your camera or an image editor",
+        "instruction": "Photograph the real product or clean up your own pack shot. Preserve shape, quantity, label and colour. Keep essential text separate from the image.",
+        "good": "The image represents the actual item and bundle the buyer receives."
+      },
+      {
+        "title": "Build one clear hierarchy",
+        "tool": "Canva or Figma",
+        "instruction": "Place the product, a short offer headline, the actual terms and CTA in that order. Use editable typography; do not generate pricing text inside an image model.",
+        "prompt": "Layout brief for an ORIGINAL {{product}} offer graphic: one owned product image; the verified offer in the largest text; essential conditions in readable smaller text; exact CTA {{cta}}. Use whitespace, strong contrast and one accent colour. No source-ad layout tracing, fake price strikethrough, generated label text or fabricated deadline.",
+        "good": "The offer can be read at thumbnail size, with terms still readable when opened."
+      },
+      {
+        "title": "Check the destination and export",
+        "tool": "Your storefront + Canva or Figma",
+        "instruction": "Compare the final graphic with the live offer. Export 4:5 and square versions, checking safe margins and small text at actual phone size.",
+        "good": "Price, quantity, conditions and CTA agree across ad and destination."
+      }
+    ],
+    "estimate": {
+      "text": "Estimate: 30–90 minutes with an owned product photo and a verified offer. Software-only starting budget: US$0 using owned assets, existing equipment and a free editor; this is not a total production quote.",
+      "assumptions": "No AI generation is required. Add design software, photography and asset licensing only if needed; actual plan prices determine those costs.",
+      "sources": [
+        [
+          "DaVinci Resolve",
+          "https://www.blackmagicdesign.com/products/davinciresolve"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Transfer the offer hierarchy, not the source composition, product asset, wording or deal.",
+      "Use only real prices, deadlines, quantities and terms."
+    ],
+    "scriptSlots": [
+      {
+        "label": "Hook",
+        "text": "For {{buyer}}: {{problem}}."
+      },
+      {
+        "label": "Context",
+        "text": "The familiar starting point: {{tried}}."
+      },
+      {
+        "label": "Product",
+        "text": "Meet {{product}} — {{promise}} only if supported by your evidence."
+      },
+      {
+        "label": "CTA",
+        "text": "{{cta}}."
+      }
+    ],
+    "shotPlan": [
+      {
+        "label": "Frame / shot 1 · hook",
+        "text": "Phone or Canva: make {{problem}} visually clear for {{buyer}} using your own scene or assets."
+      },
+      {
+        "label": "Frame / shot 2 · contrast",
+        "text": "Phone or Canva: show the actual context of {{tried}}, without manufacturing a failure or result."
+      },
+      {
+        "label": "Frame / shot 3 · demonstration",
+        "text": "Phone or Canva: show {{product}} in a way that supports your verified {{promise}}."
+      },
+      {
+        "label": "Frame / shot 4 · action",
+        "text": "DaVinci Resolve or Canva: composite {{cta}} as readable text and keep the source credit with your recipe."
+      }
+    ]
+  },
+  "drama-scene": {
+    "label": "Drama scene",
+    "category": "Scene-led",
+    "why": [
+      "A short interaction can make the buyer’s problem visible through a situation rather than a lecture.",
+      "Use one small conflict and one believable turn. The product should enter naturally without resolving a life problem it cannot actually solve."
+    ],
+    "formula": [
+      {
+        "label": "Scene",
+        "text": "Two original characters in a familiar {{buyer}} situation."
+      },
+      {
+        "label": "Friction",
+        "text": "A short interaction makes {{problem}} visible."
+      },
+      {
+        "label": "Turn",
+        "text": "Introduce {{product}} as a relevant option, not a miracle."
+      },
+      {
+        "label": "Close",
+        "text": "A supported product point and {{cta}}."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Write a fresh two-person scene",
+        "tool": "ChatGPT or Claude",
+        "instruction": "Choose an everyday situation and keep the stakes proportionate. Actors play fictional roles; do not present them as real customers or copy the source characters.",
+        "prompt": "Write an ORIGINAL 20–40-second two-person scene for {{product}}. Buyer: {{buyer}}. Problem: {{problem}}. Previously tried: {{tried}}. Supportable promise: {{promise}}. CTA: {{cta}}. Use one everyday location, two new fictional characters, a brief moment of friction, a believable product introduction and a clear close. No humiliation, fabricated testimonial, source dialogue, copied character or unsupported transformation. Return dialogue and simple blocking.",
+        "good": "The conflict is understandable and the product’s role feels plausible rather than magical."
+      },
+      {
+        "title": "Plan the coverage",
+        "tool": "A shot list + consenting performers",
+        "instruction": "Film a wide master, one close-up per speaker and a real product insert. Use a consistent eyeline, lighting and room tone.",
+        "good": "The viewer always knows who is speaking and what they are reacting to."
+      },
+      {
+        "title": "Record original performances",
+        "tool": "Phone camera or camera + microphone",
+        "instruction": "Rehearse the timing, record two takes and capture the genuine product use separately. Keep any fictional portrayal or sponsorship disclosure clear where needed.",
+        "prompt": "Performance direction: play the scene conversationally, not as a testimonial. Make {{problem}} visible without shaming {{buyer}}. Introduce {{product}} naturally, state only {{promise}} if supported, and close on {{cta}}. Use original delivery, owned props and permissioned voices. No source-ad imitation.",
+        "good": "The interaction reads naturally and product facts stay intact across takes."
+      },
+      {
+        "title": "Edit the scene into one turn",
+        "tool": "DaVinci Resolve or CapCut",
+        "instruction": "Use reaction shots to clarify, not to fabricate someone’s experience. Add readable captions, an owned product end card and the exact CTA.",
+        "good": "The emotional turn and action are clear in one viewing, with no borrowed footage or misleading result."
+      }
+    ],
+    "estimate": {
+      "text": "Estimate: 2–4 hours for a simple two-person scene, excluding talent, location and approvals. Software-only starting budget: US$0 using owned assets, existing equipment and a free editor; this is not a total production quote.",
+      "assumptions": "Budget real performers, location and editing access. AI generation is optional; any generated clip or licensed voice usage is additional.",
+      "sources": [
+        [
+          "DaVinci Resolve",
+          "https://www.blackmagicdesign.com/products/davinciresolve"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Write a new scene with new characters and performances. Do not borrow the source dialogue or footage.",
+      "Do not manufacture customer testimony or imply a product fixes unsupported social or health outcomes."
+    ],
+    "scriptSlots": [
+      {
+        "label": "Hook",
+        "text": "For {{buyer}}: {{problem}}."
+      },
+      {
+        "label": "Context",
+        "text": "The familiar starting point: {{tried}}."
+      },
+      {
+        "label": "Product",
+        "text": "Meet {{product}} — {{promise}} only if supported by your evidence."
+      },
+      {
+        "label": "CTA",
+        "text": "{{cta}}."
+      }
+    ],
+    "shotPlan": [
+      {
+        "label": "Frame / shot 1 · hook",
+        "text": "Phone or Canva: make {{problem}} visually clear for {{buyer}} using your own scene or assets."
+      },
+      {
+        "label": "Frame / shot 2 · contrast",
+        "text": "Phone or Canva: show the actual context of {{tried}}, without manufacturing a failure or result."
+      },
+      {
+        "label": "Frame / shot 3 · demonstration",
+        "text": "Phone or Canva: show {{product}} in a way that supports your verified {{promise}}."
+      },
+      {
+        "label": "Frame / shot 4 · action",
+        "text": "DaVinci Resolve or Canva: composite {{cta}} as readable text and keep the source credit with your recipe."
+      }
+    ]
+  },
+  "product-shot": {
+    "label": "Product shot",
+    "category": "Product-led",
+    "why": [
+      "A well-staged product gives the viewer a fast, concrete answer to what is being sold.",
+      "Use this style when shape, texture, packaging or a simple demonstration is the most persuasive part of the message."
+    ],
+    "formula": [
+      {
+        "label": "Object",
+        "text": "A clear owned view of {{product}}."
+      },
+      {
+        "label": "Detail",
+        "text": "One real feature relevant to {{problem}}."
+      },
+      {
+        "label": "Use",
+        "text": "A simple demonstration for {{buyer}}."
+      },
+      {
+        "label": "Close",
+        "text": "The supportable promise {{promise}} and {{cta}}."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Choose one product feature to show",
+        "tool": "A product fact sheet + ChatGPT or Claude",
+        "instruction": "Select a feature the camera can actually demonstrate. Avoid listing every benefit or inventing a mechanism to make the shot more dramatic.",
+        "prompt": "Plan an ORIGINAL product-shot ad for {{product}} aimed at {{buyer}}. Problem: {{problem}}. Promise: {{promise}}. CTA: {{cta}}. Using only facts I supply, propose one hero shot, one detail shot, one real-use shot and an end card. State the factual job of each shot. No unsupported benefit, source-ad composition, copied packaging, invented ingredient effect or fake product performance.",
+        "good": "Each shot shows something real and contributes a distinct useful fact."
+      },
+      {
+        "title": "Capture accurate references",
+        "tool": "Your camera + a neutral background",
+        "instruction": "Shoot the real product from several angles with even light. Keep the actual packaging and dimensions; use your own assets as references for any generated environment.",
+        "good": "The label, shape, colour and quantity agree with the product the buyer can purchase."
+      },
+      {
+        "title": "Shoot or animate controlled motion",
+        "tool": "Camera and turntable; optional Kling image-to-video",
+        "instruction": "Use a slow reveal or one simple action. If generating motion, lock the product reference and add exact labels in the edit, never inside the generation.",
+        "prompt": "Create a short ORIGINAL product shot from my owned reference of {{product}}. Preserve its exact geometry and colours. Use soft directional light, a clean neutral environment and one slow camera move. No morphing, extra parts, generated writing, borrowed scene, invented physical property or new claim. Leave room for the verified line {{promise}} and the CTA {{cta}} to be composited later.",
+        "good": "The product stays consistent frame to frame and the shot works without exaggerated effects."
+      },
+      {
+        "title": "Compose the message and export",
+        "tool": "Canva, CapCut or DaVinci Resolve",
+        "instruction": "Use one brief factual line and an exact product end card. Caption any narration and keep essential label and CTA text readable on mobile.",
+        "good": "The viewer recognizes the product immediately and knows one honest reason to consider it."
+      }
+    ],
+    "estimate": {
+      "text": "Estimate: 1–3 hours for a simple owned-product shoot; generated environments, retakes and studio work are additional. Software-only starting budget: US$0 using owned assets, existing equipment and a free editor; this is not a total production quote.",
+      "assumptions": "Owned photography avoids per-generation charges. For optional motion, multiply requested seconds by the chosen model’s listed rate and budget retakes, subscriptions and compositing separately.",
+      "sources": [
+        [
+          "DaVinci Resolve",
+          "https://www.blackmagicdesign.com/products/davinciresolve"
+        ]
+      ]
+    },
+    "guardrails": [
+      "Use your own product, packaging references, shots and words. Do not copy the source scene or assets.",
+      "Keep appearance and demonstrated performance faithful to the actual product."
+    ],
+    "scriptSlots": [
+      {
+        "label": "Hook",
+        "text": "For {{buyer}}: {{problem}}."
+      },
+      {
+        "label": "Context",
+        "text": "The familiar starting point: {{tried}}."
+      },
+      {
+        "label": "Product",
+        "text": "Meet {{product}} — {{promise}} only if supported by your evidence."
+      },
+      {
+        "label": "CTA",
+        "text": "{{cta}}."
+      }
+    ],
+    "shotPlan": [
+      {
+        "label": "Frame / shot 1 · hook",
+        "text": "Phone or Canva: make {{problem}} visually clear for {{buyer}} using your own scene or assets."
+      },
+      {
+        "label": "Frame / shot 2 · contrast",
+        "text": "Phone or Canva: show the actual context of {{tried}}, without manufacturing a failure or result."
+      },
+      {
+        "label": "Frame / shot 3 · demonstration",
+        "text": "Phone or Canva: show {{product}} in a way that supports your verified {{promise}}."
+      },
+      {
+        "label": "Frame / shot 4 · action",
+        "text": "DaVinci Resolve or Canva: composite {{cta}} as readable text and keep the source credit with your recipe."
+      }
+    ]
+  }
+}

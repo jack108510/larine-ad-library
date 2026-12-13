@@ -16,6 +16,15 @@ for ad in data['ads']:
   ad['status']='unavailable';ad['note']='Public media could not be resolved on 2026-12-13; the original Meta ad link remains available.'
 data['updated']=datetime.datetime.now(datetime.timezone.utc).isoformat();data['available']={'videos':sum(a['type']=='video' and a['status']=='available' for a in data['ads']),'images':sum(a['type']=='image' and a['status']=='available' for a in data['ads'])}
 manifest.write_text(json.dumps(data,indent=2)+'\n')
-p=root/'formula.html';s=p.read_text();replacement='const availableMedia=new Set('+json.dumps(available)+');\nconst failed=new Set(ads.filter(ad=>!availableMedia.has(ad.id)).map(ad=>ad.id));'
-s=re.sub(r'const (?:availableMedia=new Set\([^\n]*\);\nconst failed=new Set\([^\n]*\);|failed=new Set\(\);)',lambda _:replacement,s)
-p.write_text(s);print(json.dumps(data['available']))
+catalog=root/'data/ads.json'
+if catalog.exists():
+ seed=json.loads(catalog.read_text())
+ for entry in seed['entries']:
+  ad=next((ad for ad in data['ads'] if ad['id']==entry['id']),None)
+  if not ad or ad['status']!='available':continue
+  details=json.loads(subprocess.check_output(['ffprobe','-v','quiet','-show_streams','-show_format','-of','json',str(root/ad['target'])],text=True))
+  stream=next(row for row in details['streams'] if row['codec_type']=='video')
+  entry['media']={'src':ad['target'],'poster':ad.get('poster_target',ad['target']),'width':stream['width'],'height':stream['height']}
+  if ad['type']=='video':entry['media']['duration']=float(details['format']['duration'])
+ catalog.write_text(json.dumps(seed,ensure_ascii=False,indent=2)+'\n')
+print(json.dumps(data['available']))
