@@ -1,0 +1,6 @@
+.DS_Store
+*.dump
+*.part
+*.ytdl
+*.download.mp4
+videos/*.jpg

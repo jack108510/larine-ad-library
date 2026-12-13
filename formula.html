@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ad formula library</title>
-<meta name="claude:search" content="A prototype gallery of 25 sample gum-brand ads, each shown as a card with an animated placeholder preview, credits for the brand, Page and creator, and the ad's formula broken into hook, angle, script structure, offer and call to action with a Copy formula button. Visitors filter by hook type, angle and format, switch to a Popular view, pause previews and open a mock Submit an ad form. It resembles a swipe file or prompt gallery for ads, like Foreplay or Meta Ad Library.">
+<meta name="claude:search" content="A prototype gallery of 25 sample gum-brand ads, each shown as a card that plays the ad's video or shows its image, credits for the brand, Page and creator, and the ad's formula broken into hook, angle, script structure, offer and call to action with a Copy formula button. Visitors filter by hook type, angle and format, switch to a Popular view, pause previews and open a mock Submit an ad form. It resembles a swipe file or prompt gallery for ads, like Foreplay or Meta Ad Library.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -92,9 +92,17 @@ dialog p{margin:0;color:var(--mute);font-size:14px}
 label{display:grid;gap:4px;font-size:14px;font-weight:500}
 label input,label textarea{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:10px 12px;font-size:16px}
 .ok{background:var(--soft);border-radius:10px;padding:12px;font-size:14px}
+.mv{position:relative;aspect-ratio:4/5;max-height:440px;width:100%;background:#0b0d14;overflow:hidden}
+.mv video,.mv img{display:block;width:100%;height:100%;object-fit:contain;background:#0b0d14}
+.mv .top{position:absolute;left:10px;right:10px;top:10px;display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:600;color:#fff;pointer-events:none;z-index:1}
+.mv .top span{background:rgba(0,0,0,.55);border-radius:999px;padding:4px 10px}
+.mv .top .rank{background:#fff;color:#0b0d14}
+.mv .cred{position:absolute;left:10px;bottom:52px;max-width:calc(100% - 20px);font-size:11px;color:#fff;background:rgba(0,0,0,.55);border-radius:8px;padding:3px 8px;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mv.img .cred{bottom:10px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:10}
 .toast.on{opacity:1}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.tools{position:static}}
+.preview-unavailable{position:absolute;top:48px;left:14px;color:#fff;font-size:12px;opacity:.8}.original-link{padding:12px 15px;border:1px solid #ffffff60;border-radius:999px;color:white;background:#0003;font-size:14px;font-weight:600}.media-summary{color:var(--mute);font-size:13px;margin:22px 0 0}
 </style>
 </head>
 <body>
@@ -120,8 +128,7 @@ label input,label textarea{min-height:44px;border:1px solid var(--line);border-r
 </div></section>
 
 <main class="band"><div class="wrap">
-  <p class="note"><b>Previews are placeholders.</b> The videos and images belong to the brands and stay on Meta, so each card links to the original ad instead. Real playback here would need ads that creators submit themselves, or the brand's permission.</p>
-  <div class="meta"><span id="count"></span><span id="sortnote"></span></div>
+  <p id="media-summary" class="media-summary"></p><div class="meta"><span id="count"></span><span id="sortnote"></span></div>
   <div class="grid" id="grid"></div>
 </div></main>
 
@@ -129,13 +136,13 @@ label input,label textarea{min-height:44px;border:1px solid var(--line);border-r
 
 <dialog id="dlg"><form id="sub" method="dialog">
   <h2>Submit an ad</h2>
-  <p>Paste a link to an ad you made or have the rights to share. Every submission is checked by hand before it goes live.</p>
+  <p>This is a demo form. Nothing is submitted or stored. You can preview the information a future submission would include.</p>
   <label>Link to the ad<input id="s-url" type="url" required placeholder="https://www.facebook.com/ads/library/?id=…"></label>
   <label>Brand<input id="s-brand" required placeholder="Brand name"></label>
   <label>Creator or Page to credit<input id="s-cr" placeholder="@handle or Page name"></label>
   <label>What makes it work (optional)<textarea id="s-why" rows="3" placeholder="The hook, the angle, why it converts"></textarea></label>
   <div id="s-ok" class="ok" hidden>Thanks. This is a prototype, so nothing was sent.</div>
-  <div class="r"><button class="btn pri" type="submit" id="s-go">Submit for review</button><button class="btn" type="button" id="s-close">Close</button></div>
+  <div class="r"><button class="btn pri" type="submit" id="s-go">Preview submission</button><button class="btn" type="button" id="s-close">Close</button></div>
 </form></dialog>
 <div class="toast" id="toast" role="status"></div>
 
@@ -206,16 +213,27 @@ $("nums").innerHTML=[[ads.length,"ad formulas"],[hooks.length,"hook types"],[ads
 function chips(el,key,label,list){
   el.innerHTML=`<span>${label}</span><button class="chip" data-k="${key}" data-val="" aria-pressed="${!st[key]}">All</button>`+list.map(v=>`<button class="chip" data-k="${key}" data-val="${esc(v)}" aria-pressed="${st[key]===v}">${esc(v)}<em>${ads.filter(a=>a[key]===v).length}</em></button>`).join("");
 }
+const availableMedia=new Set(["2128217131191314", "1081410214526765", "29653445364279607", "1869918490809740", "1497066502376380", "1664347438506242", "1721604948920014", "28677162158649852", "1835379531225230", "1478837617638170", "1780740149509017", "4595100574097538", "1132371479191955", "1611066643600175", "1805972387365639", "2364597510967360", "1064415596589616", "2645179189242306", "1887148059138485", "2136451053645070", "1625607896250795", "1892436065337755"]);
+const failed=new Set(ads.filter(ad=>!availableMedia.has(ad.id)).map(ad=>ad.id));
+$("media-summary").textContent=`${ads.filter(ad=>ad.fmt==="Video"&&availableMedia.has(ad.id)).length} playable videos · ${ads.filter(ad=>ad.fmt==="Image"&&availableMedia.has(ad.id)).length} image ads · ${failed.size} previews link to the original on Meta`;
+function ph(a,rank){
+  return `  <a class="pv k${hooks.indexOf(a.hook)%10}" href="${url(a)}" target="_blank" rel="noopener" aria-label="${a.fmt==="Video"?"Watch":"See"} this ad on Meta" style="--d:${Math.min(Math.max(secs(a.len),6),14)}s">
+    <span class="preview-unavailable">Preview unavailable</span>
+    <div class="top"><span>${esc(a.fmt)}${a.len?" · "+esc(a.len):""}</span>${st.v==="pop"&&rank<=10?`<span class="rank">#${rank} popular</span>`:`<span>${a.n>1?a.n+" copies":"1 ad"}</span>`}</div>
+    <div class="play"><span class="original-link">View original on Meta ↗</span></div>
+    <div><div class="cap">${esc(a.h)}</div></div>
+  </a>`;
+}
 function card(a){
   const rank=popRank.indexOf(a.id)+1;
   const f=formula(a);
+  const top=`<div class="top"><span>${esc(a.fmt)}${a.len?" · "+esc(a.len):""}</span>${st.v==="pop"&&rank<=10?`<span class="rank">#${rank} popular</span>`:`<span>${a.n>1?a.n+" copies":"1 ad"}</span>`}</div>`;
+  const cred=`<div class="cred">© ${esc(BRAND)} · ${esc(a.cr||a.page)}</div>`;
+  const media=a.fmt==="Video"
+    ?`<div class="mv" data-id="${esc(a.id)}">${top}<video src="videos/${esc(a.id)}.mp4" poster="posters/${esc(a.id)}.jpg" controls muted playsinline preload="metadata" aria-label="Ad video: ${esc(a.h)}"></video>${cred}</div>`
+    :`<div class="mv img" data-id="${esc(a.id)}">${top}<img src="images/${esc(a.id)}.jpg" alt="Ad image: ${esc(a.h)}" loading="lazy">${cred}</div>`;
   return `<article class="card">
-  <a class="pv k${hooks.indexOf(a.hook)%10}" href="${url(a)}" target="_blank" rel="noopener" aria-label="${a.fmt==="Video"?"Watch":"See"} this ad on Meta" style="--d:${Math.min(Math.max(secs(a.len),6),14)}s">
-    <i class="blob"></i>
-    <div class="top"><span>${esc(a.fmt)}${a.len?" · "+esc(a.len):""}</span>${st.v==="pop"&&rank<=10?`<span class="rank">#${rank} popular</span>`:`<span>${a.n>1?a.n+" copies":"1 ad"}</span>`}</div>
-    <div class="play"><i><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg></i></div>
-    <div><div class="cap">${esc(a.h)}</div>${a.fmt==="Video"?'<div class="bar"><u></u></div>':""}</div>
-  </a>
+  ${failed.has(a.id)?ph(a,rank):media}
   <div class="bd">
     <div class="cr"><div class="av">${esc(ini(a.cr||a.page))}</div><div><b>${esc(BRAND)}</b><small>Ran by ${esc(a.page)}${a.cr?`<br>${esc(a.crRole)}: ${esc(a.cr)}`:""}</small><small>Live since ${day(a.start)} · ${live(a)} days</small></div></div>
     <div class="tags"><span>${esc(a.hook)}</span><span>${esc(a.angle)}</span>${a.lang?`<span>${esc(a.lang)}</span>`:""}</div>
@@ -244,8 +262,12 @@ $("q").addEventListener("input",e=>{st.q=e.target.value;draw()});
 document.querySelector(".tools").addEventListener("click",e=>{const c=e.target.closest(".chip");if(c){st[c.dataset.k]=c.dataset.val;draw()}});
 $("grid").addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;const a=ads.find(x=>x.id===b.dataset.copy);
   copyText(formula(a).map(([k,v])=>k+": "+v).join("\n")+"\n\nCredit: "+credit(a)+"\nOriginal ad: "+url(a))});
+$("grid").addEventListener("error",e=>{const m=e.target.closest&&e.target.closest(".mv");if(!m||!(e.target.matches("video,img")))return;
+  if(e.target.tagName==="IMG"&&e.target.closest("video"))return;
+  failed.add(m.dataset.id);const a=ads.find(x=>x.id===m.dataset.id);const t=document.createElement("div");t.innerHTML=ph(a,popRank.indexOf(a.id)+1);m.replaceWith(t.firstElementChild)},true);
+$("grid").addEventListener("play",e=>{document.querySelectorAll("#grid video").forEach(v=>{if(v!==e.target)v.pause()})},true);
 const pb=$("pause");
-pb.addEventListener("click",()=>{const on=!document.body.classList.contains("paused");document.body.classList.toggle("paused",on);pb.setAttribute("aria-pressed",on);pb.textContent=on?"Play previews":"Pause previews"});
+pb.addEventListener("click",()=>{const on=!document.body.classList.contains("paused");document.body.classList.toggle("paused",on);pb.setAttribute("aria-pressed",on);pb.textContent=on?"Play previews":"Pause previews";if(on)document.querySelectorAll("#grid video").forEach(v=>v.pause())});
 const dlg=$("dlg");
 $("open-submit").addEventListener("click",()=>{$("s-ok").hidden=true;$("sub").reset();try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}});
 $("s-close").addEventListener("click",()=>dlg.close());
