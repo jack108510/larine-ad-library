@@ -27,7 +27,7 @@ npm test
 
 The tests start their own local HTTP server and run Chrome with Playwright. Google Chrome must be installed; `PLAYWRIGHT_CHANNEL` can select another installed channel. Set `SITE_URL=https://jack108510.github.io/larine-ad-library/` to test the deployed site. Screenshots and acceptance notes are in [reports/verification.md](reports/verification.md).
 
-Checks cover seed integrity, contextual filter counts and URL reloads, empty states, autoplay/pause/reduced motion, modal focus/Escape/deep links/prev-next, video controls, safe live substitution, source credit on copies and exports, and layouts at 1440, 768, 390 and 320 pixels.
+Checks cover seed integrity, contextual filter counts and URL reloads, empty states, autoplay/pause/reduced motion, persistent poster fallback under blocked video playback, modal focus/Escape/deep links/prev-next, video controls, safe live substitution, source credit on copies and exports, and layouts at 1440, 768, 390 and 320 pixels.
 
 ## Add a source or a style
 

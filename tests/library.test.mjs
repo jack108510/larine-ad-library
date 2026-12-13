@@ -69,3 +69,20 @@ test('responsive layouts fit phones and tablets; reduced motion never auto-plays
  assert.deepEqual(errors,[]);
  }finally{await context.close();}
 });
+
+test('gallery keeps real thumbnails visible when video loading and autoplay are blocked',async()=>{
+ const {p,context}=await page();try{
+  await p.addInitScript(()=>{HTMLMediaElement.prototype.play=function(){return Promise.reject(new DOMException('Autoplay blocked','NotAllowedError'));};});
+  await p.route('**/videos/*.mp4',route=>route.abort());
+  await gallery(p);
+  const tiles=p.locator('.tile-video');assert.equal(await tiles.count(),15);
+  for(let i=0;i<await tiles.count();i++){
+   const tile=tiles.nth(i);await tile.scrollIntoViewIfNeeded();
+   const image=tile.locator('.tile-poster');await image.evaluate(img=>img.complete&&img.naturalWidth>0?Promise.resolve():new Promise((resolve,reject)=>{img.addEventListener('load',resolve,{once:true});img.addEventListener('error',reject,{once:true});}));
+   assert.equal(await image.evaluate(img=>img.complete&&img.naturalWidth>0),true);
+   assert.equal(await tile.locator('video').evaluate(v=>getComputedStyle(v).opacity),'0');
+   assert.ok((await tile.boundingBox()).height>100);
+  }
+  assert.equal(await p.locator('#detail').evaluate(d=>d.open),false);
+ }finally{await context.close();}
+});

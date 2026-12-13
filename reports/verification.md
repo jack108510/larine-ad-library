@@ -44,7 +44,7 @@ Customize captures are scrolled to the form/live-output area to show the peach s
 
 ## Checks
 
-`npm test` passed all five suites. These use the real static app in Chrome, served by a local HTTP server, rather than mocked rendering functions.
+`npm test` passed all six check groups. These use the real static app in Chrome, served by a local HTTP server, rather than mocked rendering functions.
 
 | Area | Verified behavior |
 | --- | --- |
@@ -52,7 +52,7 @@ Customize captures are scrolled to the form/live-output area to show the peach s
 | Recipe depth | Eight distinct steps each for Singing cartoon, Confession story and 3D animation; four each for the remaining seven styles. Paste-ready prompts, output criteria, script planning slots, shot plans, estimates and guardrails. |
 | Gallery | Four masonry columns at desktop, two at tablet, one on phone. Natural media ratios, visible muted looping videos, credit rows and a submit slot. |
 | Filters and history | Combined style/angle/format filters; contextual counts; disabled zero-count choices; active-pill clearing; URL persistence/reload; sort; empty state. |
-| Motion | Multiple visible videos actually play simultaneously; Pause freezes them; reduced-motion contexts never autoplay the wall or detail video. |
+| Motion | Multiple visible videos actually play simultaneously; Pause freezes them; reduced-motion contexts never autoplay the wall or detail video. A separate real JPG thumbnail remains visible if autoplay is denied or video requests fail; all 15 video cards are checked under deliberately blocked playback. |
 | Detail | Slug deep link opens the correct native dialog; custom play/pause, mute and seek controls work; focus wraps inside the dialog; Escape closes; previous/next updates the source and URL. |
 | Copying | Individual prompts and complete formulas copy source credit and link. Feedback changes the pressed button in place; no toast is used. |
 | Customize | Six inputs update the complete output with highlighted substitutions. Copy and text export contain those values, production steps, credit and original source link. Input resembling HTML renders as text. |
