@@ -2,6 +2,8 @@
 
 **Learn cartoon, animation and demo ad styles. Make original work.**
 
+The product is the reference ad’s **style and vibe**, applied to completely different content. Recipes should specify the visual language—composition, palette, lighting, rendering, typography, texture and mood, plus pacing and movement for video—then give instructions for creating an original subject, message and assets in that style. The source brand, script, claims and offer are not the template. Earlier strategy-first direction is superseded.
+
 A Wildrose Automations library. The existing layout, typography and orange/black/white palette are preserved; the rose mark is the official asset from wildroseautomations.ca.
 
 A buildless static gallery with 39 visually selected references: cartoons, animation, product/app demos and designed graphics, with no realistic-looking people. Formal proof of AI generation is not required. Original generation tools remain unknown unless sourced. Excluded entries and assets remain archived; the shared visual-review gate controls gallery, detail and customization access.

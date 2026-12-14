@@ -1,5 +1,15 @@
 # Ad library requirements
 
+## Primary product rule — style and vibe
+
+- The transferable product is the ad’s visual style and vibe. The user’s content will always be different. This supersedes earlier strategy-first or business-content-adaptation guidance.
+- Describe composition, framing, colour, lighting, rendering/illustration treatment, typography, texture, mood and visual hierarchy; add camera movement, transitions, rhythm and pacing for video.
+- Prompts and steps must reproduce those characteristics with the user’s own subject, product, message, copy, claims and assets. Do not depend on the reference brand, topic, audience, script or offer to preserve the style. Do not copy its characters or assets.
+- Validate style instructions on unrelated subject matter. Success means a recognizable visual language and mood with completely original content; source-content similarity is not a success criterion.
+- Strategy notes are optional supporting context. They must not displace the style recipe as the product.
+
+## Reference eligibility and implementation
+
 - Select cartoons, animation, product/app demos, motion graphics and designed ad graphics by visual inspection. The owner clarified that formal proof of AI generation is not required.
 - Exclude anything with realistic-looking people, including AI-generated realistic people, portraits in graphics, human close-ups and mixed videos. Cartoon people are eligible. Do not approve an entire video from its opening thumbnail.
 - Ordinary photographic scene ads and influencer-led endorsements remain outside the collection. An ad for an AI product does not qualify solely because of its subject matter.
