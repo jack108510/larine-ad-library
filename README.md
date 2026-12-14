@@ -1,10 +1,10 @@
 # Wildrose Ad Library
 
-**Study the selling strategy. Adapt it to your business.**
+**Learn AI-generated ad styles. Make original work.**
 
 A Wildrose Automations library. The existing layout, typography and orange/black/white palette are preserved; the rose mark is the official asset from wildroseautomations.ca.
 
-A buildless static curator gallery with 74 public references across 18 brands, read from Meta’s US Ad Library on December 12–14, 2026. The 52 new inspected stills carry structured selling-strategy notes and source evidence. The original 25-entry Larine archive retains 22 public entries. No sales, spend, ROAS or profitability has been verified. The UI takes visual inspiration from Prompt Motion without using its branding or assets.
+A buildless static gallery restricted to AI-generated advertising references. All 74 previously public references are now held for AI provenance verification; no source creative currently has sufficient recorded evidence for publication. The original archive, recipes and separate generation case study are retained. Prior expansion counts describe a historical release, not the current public gallery.
 
 - `index.html` and `formula.html`: the same reference wall, with all published ads interleaved by brand and deep-linked detail guides. The introduction, lead-guide shelf and filter bar have been removed.
 - `customize.html?ad=<slug>`: live recipe customization with highlighted substitutions, copying and text export.
@@ -41,7 +41,7 @@ Guide text supports six named variables: `{{product}}`, `{{buyer}}`, `{{problem}
 
 ## Evidence and limitations
 
-- The public wall contains 15 playable videos and 59 image ads. The three original influencer-led Creator entries remain hidden, including direct detail/customization URLs. New video candidates remain research-only pending full review.
+- The public wall currently has zero eligible references. The retained archive contains 15 playable videos and 59 previously public image ads. The three original influencer-led Creator entries remain hidden, including direct detail/customization URLs. New video candidates remain research-only pending full review.
 - Activity and copy counts reflect dated observations, not live metrics. Unknown copy counts are `null` in data and omitted in the UI. Day counts compute from the stated start date; they do not prove uninterrupted delivery. Brands are interleaved for browsing, with observed copy count used only within a brand.
 - The three cartoon sources are tagged Comic / cartoon. The Singing cartoon guide is explicitly a proposed original musical adaptation; the source audio has not been verified as singing. Customized output is labelled Untested.
 - Recipes are reverse-engineered editorial instructions, not the advertiser's actual production files or promised performance. Transfer mechanics, not source characters, music, scripts, claims or assets.
@@ -74,3 +74,7 @@ See [redesign verification and screenshots](reports/redesign/verification.md).
 - **Suggested · verify first:** the exact recommendation/model is not substantiated. Hedra Character-3 remains in this category; related Avatar documentation is not proof of Character-3 availability or singing quality.
 
 The catalogued tool recommendations have not been promoted from their recorded documentation status. A separate [Kling consumer-app motion pilot](reports/style-pilot-01/video-test/README.md) records one real five-second generation costing 30 bonus credits. It is not a completed ad, a fal endpoint test, or a reliability comparison. Manual camera/interview/review steps and unnamed alternatives remain editorial advice. Do not populate test records from browser/protocol tests. Source evidence about Larine ad delivery remains separate from this tool evidence. See [tool-evidence verification](reports/tool-evidence/verification.md).
+
+## AI-only publication gate — December 14, 2026
+
+The creative itself must be AI-generated. Being an AI company, advertising an AI feature, using animation, or looking AI-made does not qualify. Public entries require both `publication.status: "published"` and `aiProvenance.status: "verified"`, plus at least one HTTPS evidence source with `kind` (`creator-disclosure`, `brand-disclosure` or `production-record`), `statement` and ISO `checkedAt` date. Curators must check that the source substantiates generation of this specific creative; the structural gate cannot validate source truth. Tool names should only be recorded when supported. Influencer exclusions still apply. Unverified candidates remain in the archive and are blocked from gallery, detail and customization routes.

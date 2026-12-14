@@ -8,7 +8,9 @@ import {createReadStream} from 'node:fs';
 import {chromium} from 'playwright';
 const root=path.resolve(import.meta.dirname,'..');
 const seed=JSON.parse(await readFile(path.join(root,'data/ads.json'),'utf8'));
-const publicEntries=seed.entries.filter(a=>a.publication?.status==='published'&&a.contentType!=='influencer-led');
+// Synthetic eligibility fixtures exercise existing UI only; none asserts real AI provenance.
+const fixtureSeed={...seed,entries:seed.entries.map(a=>({...a,publication:{...a.publication,status:a.publication.previousStatus||a.publication.status},aiProvenance:{status:'verified',sources:[{kind:'production-record',url:'https://example.test/synthetic-record',statement:'Synthetic UI test fixture, not real provenance.',checkedAt:'2026-12-14'}]}}))};
+const publicEntries=fixtureSeed.entries.filter(a=>a.publication?.status==='published'&&a.contentType!=='influencer-led');
 const recipes=JSON.parse(await readFile(path.join(root,'data/recipes.json'),'utf8'));
 let browser,server,base=process.env.SITE_URL;
 const errors=[];
@@ -17,7 +19,7 @@ before(async()=>{
  if(!base.endsWith('/'))base+='/';browser=await chromium.launch({headless:true,channel:process.env.PLAYWRIGHT_CHANNEL||'chrome'});
 });
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r));});
-async function page(options={}){const context=await browser.newContext({viewport:{width:1440,height:1000},...options});await context.addInitScript(()=>{window.__copied='';Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.__copied=text;}}});});const p=await context.newPage();p.setDefaultTimeout(12000);p.on('pageerror',e=>errors.push(e.message));return {p,context};}
+async function page(options={}){const {actualCatalog=false,...browserOptions}=options;const context=await browser.newContext({viewport:{width:1440,height:1000},...browserOptions});await context.addInitScript(()=>{window.__copied='';Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.__copied=text;}}});});const p=await context.newPage();if(!actualCatalog)await p.route('**/data/ads.json?*',route=>route.fulfill({json:fixtureSeed}));p.setDefaultTimeout(12000);p.on('pageerror',e=>errors.push(e.message));return {p,context};}
 const gallery=async p=>{await p.goto(base+'formula.html');await p.locator('.gallery-card').first().waitFor();};
 const slug=style=>seed.entries.find(a=>a.styleId===style).slug;
 
@@ -37,7 +39,7 @@ test('reference wall opens first without filters, shows every published ad and r
   assert.equal(await p.locator('.intro,.guide-shelf,.discovery,[data-filter],#sort,#start-customize').count(),0);
   assert.equal(await p.locator('main > :first-child').getAttribute('class'),'wall-heading');
   assert.ok((await p.locator('.gallery').boundingBox()).y<300,'wall begins near the top');
-  assert.equal(await p.getByRole('heading',{level:1}).innerText(),'Learn how brands sell.');
+  assert.equal(await p.getByRole('heading',{level:1}).innerText(),'Learn from AI-generated ads.');
   await p.waitForFunction(()=>{const vs=[...document.querySelectorAll('.gallery video')].filter(v=>{const r=v.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;});return vs.length>=1&&vs.every(v=>!v.paused&&v.muted&&v.loop&&!v.controls);});
   await p.locator('#pause-previews').click();
   assert.equal(await p.locator('#pause-previews').getAttribute('aria-pressed'),'true');
@@ -104,7 +106,7 @@ test('publication excludes influencer-led entries from gallery and direct custom
  const source=await readFile(path.join(root,'assets/app.js'),'utf8');
  const fn=source.match(/function isPublicEntry\(ad\)\{[^\n]+\}/)[0];
  const allowed=vm.runInNewContext(fn+';isPublicEntry');
- assert.equal(allowed({publication:{status:'published'},contentType:'app-walkthrough',productCategory:'micro-saas',creator:'AI artist'}),true);
+ const evidence=fixtureSeed.entries[0].aiProvenance;assert.equal(allowed({publication:{status:'published'},contentType:'app-walkthrough',productCategory:'micro-saas',creator:'AI artist'}),false);assert.equal(allowed({publication:{status:'published'},contentType:'app-walkthrough',aiProvenance:evidence}),true);assert.equal(allowed({publication:{status:'published'},contentType:'animation',aiProvenance:{status:'verified',sources:[]}}),false);for(const bad of [{kind:'visual-guess'},{url:'javascript:alert(1)'},{statement:''},{checkedAt:''}])assert.equal(allowed({publication:{status:'published'},contentType:'animation',aiProvenance:{status:'verified',sources:[{...evidence.sources[0],...bad}]}}),false);assert.equal(allowed({publication:{status:'published'},contentType:'influencer-led',aiProvenance:evidence}),false);
  assert.equal(allowed({publication:{status:'published'},contentType:'influencer-led'}),false);
  assert.equal(allowed({publication:{status:'draft'},contentType:'app-walkthrough'}),false);
  assert.equal(allowed({contentType:'app-walkthrough'}),false);
@@ -189,5 +191,21 @@ test('expanded references expose honest strategy notes, omit unknown copy counts
  await gallery(p);await p.locator('.gallery img').evaluateAll(imgs=>{for(const img of imgs)img.loading='eager';});await p.waitForFunction(()=>[...document.querySelectorAll('.gallery img')].every(img=>img.complete&&img.naturalWidth>0));await p.goto(base+'formula.html?ad='+unknown.slug);await p.locator('.strategy-notes').waitFor();assert.match(await p.locator('.strategy-notes').innerText(),/HOW THIS AD SELLS/);assert.match(await p.locator('.evidence-strip').innerText(),/Sales, spend and profitability are not verified/);assert.doesNotMatch(await p.locator('.metadata').innerText(),/null|undefined/);assert.equal(await p.locator('.metadata th').filter({hasText:/^Copies$/}).count(),0);
  await p.locator('[data-copy-recipe]').click();const text=await p.evaluate(()=>window.__copied);assert.match(text,/STRATEGY NOTES/);assert.ok(text.includes(unknown.strategy.hook));assert.ok(text.includes('Credit: '+unknown.brand));assert.ok(text.includes(unknown.source));
  for(const width of [1440,390]){await p.setViewportSize({width,height:900});assert.equal(await p.locator('#detail').evaluate(d=>d.scrollWidth>d.clientWidth),false);}
+ }finally{await context.close();}
+});
+
+
+test('actual catalog quarantines every unverified reference across gallery and direct routes',async()=>{
+ assert.equal(seed.eligibilityPolicy.aiGeneratedRequired,true);
+ assert.equal(seed.entries.filter(a=>a.publication.status==='pending-ai-verification').length,74);
+ assert.equal(seed.entries.filter(a=>a.publication.status==='published').length,0);
+ const {p,context}=await page({actualCatalog:true,reducedMotion:'reduce'});try{
+ await p.goto(base+'formula.html');await p.getByText('AI-generated ad references are being verified.',{exact:true}).waitFor();assert.equal(await p.locator('.gallery-card').count(),0);assert.equal(await p.locator('.gallery img,.gallery video').count(),0);
+ for(const a of [seed.entries.find(a=>a.brand==='Larine'&&a.contentType!=='influencer-led'),seed.entries.find(a=>a.brand==='HubSpot')]){
+ await p.goto(base+'formula.html?ad='+a.slug);await p.locator('.empty').waitFor();assert.equal(await p.locator('#detail').evaluate(d=>d.open),false);
+ await p.goto(base+'customize.html?ad='+a.slug);await p.getByRole('heading',{name:'This guide isn’t in the collection.'}).waitFor();assert.equal(await p.locator('#custom-form').count(),0);
+ }
+ await p.goto(base+'index.html');await p.locator('.empty').waitFor();await p.locator('[data-submit]').first().click();await p.getByLabel('AI-generation evidence link').waitFor();assert.equal(await p.getByLabel('AI-generation evidence link').getAttribute('required'),'');
+ await p.keyboard.press('Escape');await p.setViewportSize({width:390,height:844});assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  }finally{await context.close();}
 });

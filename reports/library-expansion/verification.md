@@ -1,5 +1,7 @@
 # Library expansion — December 14, 2026
 
+**Superseded by the AI-only publication policy.** All 74 references in this historical release were subsequently held for AI provenance review. These results do not establish AI generation or current public eligibility.
+
 ## Outcome
 
 Expanded the public wall from 22 Larine references to **74 references across 18 brands**. Added 52 fully inspected still creatives, local thumbnails, explicit matching fields, strategy notes and original source attribution. The site remains static and free to browse, without a visual builder, login, paid generation infrastructure or an AI company scanner.
