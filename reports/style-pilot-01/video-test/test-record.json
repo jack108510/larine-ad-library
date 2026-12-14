@@ -1,0 +1,44 @@
+{
+  "status": "completed",
+  "submittedAtUtc": "2026-12-14T17:06:00Z",
+  "timestampPrecision": "approximate; queued status inspected at 17:06:52 UTC",
+  "provider": "Kling consumer web app",
+  "modelLabel": "Kling 3.0",
+  "mode": "Keyframes / image-to-video",
+  "requestedSeconds": 5,
+  "resolution": "720p",
+  "nativeAudio": false,
+  "multiShot": false,
+  "outputCount": 1,
+  "creditsBefore": 66,
+  "quotedCredits": 30,
+  "creditsAfterSubmission": 36,
+  "paidPurchase": false,
+  "startFrame": "start-frame.png",
+  "startFramePreparation": "Built-in image generation isolated/recreated the left panel of reference-guided.png as a separate portrait image. It is not an exact pixel crop. Underlying image model/version not exposed.",
+  "prompt": "Preserve the hand-inked 2D cartoon style. The commuter glances down at a small coffee spill and raises one eyebrow. Small head and hand movements. Locked camera. Preserve character identity, dark ink outlines and flat colours. No dialogue, music or new objects.",
+  "sourceCredit": {
+    "brand": "Larine",
+    "page": "Oral Health Tip",
+    "url": "https://www.facebook.com/ads/library/?id=1869918490809740"
+  },
+  "result": {
+    "file": "kling-3-motion-test.mp4",
+    "durationSeconds": 5.041667,
+    "width": 784,
+    "height": 1176,
+    "fps": 24,
+    "hasAudio": false,
+    "bytes": 6073260,
+    "watermark": "Kling AI 3.0 watermark retained",
+    "generationAttempts": 1,
+    "findings": {
+      "style": "Promising in this shot: the original character identity, hand-inked contours, muted flat colours and static camera remain recognizable throughout the sampled clip.",
+      "motion": "Partial prompt adherence: head/eyes/hand move, but the bus departs and coffee continues spilling more prominently than requested; the single-eyebrow gesture is understated.",
+      "limits": "One silent shot; not a full ad, independent-shot consistency test or model comparison. Source-style match still depends on the earlier still-image interpretation."
+    },
+    "inspection": "Full duration sampled at 2 frames/second through Video Understanding; metadata independently checked with ffprobe."
+  },
+  "creditsAfterCompletion": 36,
+  "completedByUtc": "2026-12-14T17:10:50Z"
+}

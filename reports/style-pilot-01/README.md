@@ -33,3 +33,7 @@ Reduce paper texture, generate three shots independently from one original chara
 The original appears before the three labelled results. Each result has a full-resolution link, an expandable exact prompt and a credit-preserving copy action. The page includes a controlled original-video player and a complete ZIP download. No media autoplays.
 
 Chrome checks cover desktop, 390px and 320px layouts, all four primary images, prompt loading/copying, source credit and download links. Axe-core 4.14.1 reported no selected WCAG A/AA violations in the scanned desktop and phone states; this is not a full accessibility certification. Local screenshots: [desktop original](page-checks/desktop-original.png), [desktop result](page-checks/desktop-result.png), [phone original](page-checks/phone-original.png), [phone result](page-checks/phone-result.png).
+
+## Motion follow-up
+
+A real Kling 3.0 run is now available in [video-test](video-test/README.md). One requested five-second 720p image-to-video generation with no audio cost 30 bonus credits; 36 remained. The character and drawing style held up in this one clip, but the bus/spill action was stronger than requested and the eyebrow gesture was understated. This is a single-shot test, not a full ad or reliability result.
