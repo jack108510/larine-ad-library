@@ -1,0 +1,289 @@
+{
+  "readDate": "2026-12-14",
+  "interpretationPolicy": "Matching fields are editorial interpretations, not targeting or performance data. Current offers and prices must be checked before use.",
+  "brands": [
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "category": "Home & furniture",
+      "officialUrl": "https://www.ikea.com/",
+      "officialProductUrl": "https://www.ikea.com/us/en/cat/beds-bm003/",
+      "sourceTitle": "Beds - IKEA",
+      "observedFacts": [
+        "Official catalog sells bed frames and other household furnishings.",
+        "Official IKEA UK channel publishes the four listed films."
+      ],
+      "audienceInterpretation": "People furnishing, organizing or making shared living spaces more comfortable.",
+      "currentOfferPolicy": "Do not reuse present-day catalog discounts as offers in these historical films."
+    },
+    {
+      "id": "liquid-death",
+      "name": "Liquid Death",
+      "category": "Beverages",
+      "officialUrl": "https://liquiddeath.com/",
+      "officialProductUrl": "https://liquiddeath.com/collections/beverages",
+      "sourceTitle": "Beverages - Liquid Death",
+      "observedFacts": [
+        "Official navigation lists mountain water, sparkling drinks, iced tea and energy drinks.",
+        "The four films are published by Liquid Death\u2019s own channel."
+      ],
+      "audienceInterpretation": "Drink buyers who enjoy irreverent humour and a nontraditional beverage identity.",
+      "currentOfferPolicy": "Product availability and historical flavor/nutrition descriptions require current product confirmation."
+    },
+    {
+      "id": "old-spice",
+      "name": "Old Spice",
+      "category": "Personal care",
+      "officialUrl": "https://oldspice.com/",
+      "officialProductUrl": "https://oldspice.com/shop-at-retailers/body/",
+      "sourceTitle": "BODY - Old Spice",
+      "observedFacts": [
+        "Official product catalog lists body wash and bar soap.",
+        "Official navigation directs buyers to retailers; the listed films are brand-published."
+      ],
+      "audienceInterpretation": "Body-care shoppers and people buying grooming products for someone else.",
+      "currentOfferPolicy": "No historical promotion, price or original ad destination is inferred from the current catalog."
+    },
+    {
+      "id": "dr-squatch",
+      "name": "Dr. Squatch",
+      "category": "Personal care",
+      "officialUrl": "https://www.drsquatch.com/",
+      "officialProductUrl": "https://www.drsquatch.com/collections/bar-soaps",
+      "sourceTitle": "Natural Bar Soap for Men - Dr. Squatch",
+      "observedFacts": [
+        "Official shop offers bar soaps, deodorants and other grooming products.",
+        "Raindrop\u2019s own case-story page embeds the selected brand commercials and identifies its actor-led creative collaboration."
+      ],
+      "audienceInterpretation": "Men comparing their everyday grooming products with more distinctive scents and formats.",
+      "currentOfferPolicy": "Some older film-specific products or URLs may have changed or been discontinued."
+    },
+    {
+      "name": "Airbnb",
+      "productUrl": "https://www.airbnb.com/",
+      "category": "Travel accommodation marketplace",
+      "audience": [
+        "Families travelling with children",
+        "Groups of friends",
+        "Travellers with pets",
+        "Nature-focused travellers"
+      ],
+      "problem": "Finding a stay with the space, privacy or setting a particular trip needs.",
+      "offer": "Search and book homes and other travel stays.",
+      "buyingMotivation": [
+        "Space",
+        "Privacy",
+        "Shared experiences",
+        "Location"
+      ],
+      "facts": [
+        "The official homepage offers destination, date and guest search for stays.",
+        "The campaign descriptions contrast specific home amenities with hotel constraints."
+      ],
+      "sources": [
+        {
+          "url": "https://www.airbnb.com/",
+          "title": "Airbnb: Holiday Rentals, Cabins, Beach Houses, Unique Homes & Experiences"
+        }
+      ],
+      "id": "airbnb",
+      "matchingBasis": "Audience, problem and buying motivations are editorial interpretations of the cited official product pages, not verified targeting settings."
+    },
+    {
+      "name": "GEICO",
+      "productUrl": "https://www.geico.com/",
+      "category": "Insurance and insurance agency services",
+      "audience": [
+        "Vehicle owners",
+        "Homeowners",
+        "Households comparing or bundling policies"
+      ],
+      "problem": "Finding insurance coverage and managing several protection needs.",
+      "offer": "Get insurance quotes; home coverage is offered through partner carriers via GEICO Insurance Agency.",
+      "buyingMotivation": [
+        "Financial protection",
+        "Convenience",
+        "Potential savings"
+      ],
+      "facts": [
+        "The official site lists vehicle, property, personal and commercial insurance categories.",
+        "The home insurance page describes shopping across partner carriers."
+      ],
+      "sources": [
+        {
+          "url": "https://www.geico.com/",
+          "title": "An Insurance Company For Your Car And More"
+        },
+        {
+          "url": "https://www.geico.com/homeowners-insurance/",
+          "title": "Homeowners Insurance Quotes From Multiple Carriers"
+        }
+      ],
+      "id": "geico",
+      "matchingBasis": "Audience, problem and buying motivations are editorial interpretations of the cited official product pages, not verified targeting settings."
+    },
+    {
+      "name": "Uber",
+      "productUrl": "https://www.uber.com/",
+      "category": "Ride booking service",
+      "audience": [
+        "People needing local transport",
+        "Airport travellers",
+        "People scheduling time-sensitive trips"
+      ],
+      "problem": "Arranging a ride when driving is inconvenient or a planned pickup matters.",
+      "offer": "Request rides or reserve eligible trips in advance.",
+      "buyingMotivation": [
+        "Convenience",
+        "Planning",
+        "Reduced travel uncertainty"
+      ],
+      "facts": [
+        "The homepage explains entering a destination and getting matched with a driver.",
+        "Reserve supports booking ahead; availability and acceptance are subject to location and terms."
+      ],
+      "sources": [
+        {
+          "url": "https://www.uber.com/",
+          "title": "Explore the Uber Platform"
+        },
+        {
+          "url": "https://www.uber.com/us/en/ride/how-it-works/reserve/",
+          "title": "Schedule Uber Rides in Advance | Uber Reserve"
+        }
+      ],
+      "id": "uber",
+      "matchingBasis": "Audience, problem and buying motivations are editorial interpretations of the cited official product pages, not verified targeting settings."
+    },
+    {
+      "name": "Slack",
+      "productUrl": "https://slack.com/",
+      "category": "Team communication software",
+      "productFacts": "Channels connect team conversations, apps and agents.",
+      "audience": "Teams coordinating work",
+      "problem": "Fragmented conversations",
+      "offer": "Collaborative workspace",
+      "motivation": "Shared context and simpler coordination",
+      "buyingMotivation": "Shared context and simpler coordination",
+      "sources": [
+        {
+          "url": "https://slack.com/",
+          "title": "Slack product site"
+        }
+      ]
+    },
+    {
+      "name": "Notion",
+      "productUrl": "https://www.notion.com/product",
+      "category": "Knowledge and project workspace",
+      "productFacts": "Docs, projects, meetings and tools share team context.",
+      "audience": "Knowledge workers and small teams",
+      "problem": "Scattered plans and information",
+      "offer": "Flexible connected workspace",
+      "motivation": "Keep meaningful work organized",
+      "buyingMotivation": "Keep meaningful work organized",
+      "sources": [
+        {
+          "url": "https://www.notion.com/product",
+          "title": "Notion product site"
+        }
+      ]
+    },
+    {
+      "name": "Canva",
+      "productUrl": "https://www.canva.com/",
+      "category": "Visual communication software",
+      "productFacts": "Design tools include docs, presentations, whiteboards, websites and print.",
+      "audience": "Teams making visual content",
+      "problem": "Design work split between tools",
+      "offer": "Visual design suite",
+      "motivation": "Create and collaborate with less friction",
+      "buyingMotivation": "Create and collaborate with less friction",
+      "sources": [
+        {
+          "url": "https://www.canva.com/",
+          "title": "Canva product site"
+        }
+      ]
+    },
+    {
+      "name": "Mailchimp",
+      "productUrl": "https://mailchimp.com/features/",
+      "category": "Marketing automation software",
+      "productFacts": "Email, SMS, audience tools and automation connect marketing activity.",
+      "audience": "Small-business and mid-market marketers",
+      "problem": "Turning customer data into relevant campaigns",
+      "offer": "Marketing and audience tools",
+      "motivation": "Reach customers with more relevant messages",
+      "buyingMotivation": "Reach customers with more relevant messages",
+      "sources": [
+        {
+          "url": "https://mailchimp.com/features/",
+          "title": "Mailchimp product site"
+        }
+      ]
+    },
+    {
+      "name": "monday.com",
+      "productUrl": "https://monday.com/",
+      "category": "Work management software",
+      "productFacts": "Workspaces combine boards, dashboards, docs, forms, automations and agents.",
+      "audience": "Teams managing processes",
+      "problem": "Disconnected workflows",
+      "offer": "Configurable work platform",
+      "motivation": "Coordinate work in one place",
+      "buyingMotivation": "Coordinate work in one place",
+      "sources": [
+        {
+          "url": "https://monday.com/",
+          "title": "monday.com product site"
+        }
+      ]
+    },
+    {
+      "name": "HubSpot",
+      "category": "CRM and marketing software",
+      "productUrl": "https://www.hubspot.com/",
+      "audience": "Business marketing and sales teams",
+      "problem": "Disconnected customer information and marketing tasks",
+      "offer": "Connected CRM, marketing tools and educational resources",
+      "buyingMotivation": "Simplify customer-facing work"
+    },
+    {
+      "name": "Dropbox",
+      "category": "File collaboration software",
+      "productUrl": "https://www.dropbox.com/",
+      "audience": "Teams sharing and organizing work",
+      "problem": "Scattered files and collaboration friction",
+      "offer": "File sharing, organization and connected AI context",
+      "buyingMotivation": "Keep shared work accessible"
+    },
+    {
+      "name": "Grammarly",
+      "category": "Writing software",
+      "productUrl": "https://www.grammarly.com/",
+      "audience": "People writing work messages",
+      "problem": "Unclear or incorrect writing",
+      "offer": "Writing assistance",
+      "buyingMotivation": "Communicate clearly"
+    },
+    {
+      "name": "Adobe",
+      "category": "Creative and document software",
+      "productUrl": "https://www.adobe.com/",
+      "audience": "Creative professionals, students and business teams",
+      "problem": "Time-consuming visual and document tasks",
+      "offer": "Creative and document tools",
+      "buyingMotivation": "Produce and share polished work"
+    },
+    {
+      "name": "Wistia",
+      "category": "Video marketing software",
+      "productUrl": "https://wistia.com/",
+      "audience": "Business video and webinar marketers",
+      "problem": "Disconnected video engagement and marketing follow-up",
+      "offer": "Video and webinar tools",
+      "buyingMotivation": "Connect content to the next marketing action"
+    }
+  ]
+}

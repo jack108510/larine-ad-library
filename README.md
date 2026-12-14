@@ -4,12 +4,14 @@
 
 A Wildrose Automations library. The existing layout, typography and orange/black/white palette are preserved; the rose mark is the official asset from wildroseautomations.ca.
 
-A buildless static curator gallery, using 22 public entries from the existing 25 Larine source ads read in Meta's Ad Library on December 12, 2026. The intended product is brand-strategy research and adaptation. Current entries contain reference ads and production recipes; they do not yet establish verified winning strategies or ad performance. Creative generation and visual recreation are secondary. The UI takes visual inspiration from Prompt Motion without using its branding or assets.
+A buildless static curator gallery with 74 public references across 18 brands, read from Meta’s US Ad Library on December 12–14, 2026. The 52 new inspected stills carry structured selling-strategy notes and source evidence. The original 25-entry Larine archive retains 22 public entries. No sales, spend, ROAS or profitability has been verified. The UI takes visual inspiration from Prompt Motion without using its branding or assets.
 
-- `index.html` and `formula.html`: the same reference wall, with all published ads in evidence-based order and deep-linked detail guides. The introduction, lead-guide shelf and filter bar have been removed.
+- `index.html` and `formula.html`: the same reference wall, with all published ads interleaved by brand and deep-linked detail guides. The introduction, lead-guide shelf and filter bar have been removed.
 - `customize.html?ad=<slug>`: live recipe customization with highlighted substitutions, copying and text export.
-- `data/ads.json`: source credits, dated evidence, media, slugs, style assignments and reference framing.
-- `data/recipes.json`: 10 stored production guides, nine currently public. Comic/cartoon (optional musical adaptation), Confession story and 3D animation each have 8 distinct production steps.
+- `data/ads.json`: source credits, dated evidence, media, slugs, style assignments, reference framing and per-ad `strategy` matching fields.
+- `data/brands.json`: sourced business profiles and editorial matching context for the new brands.
+- `data/research/`: candidate campaigns and Meta curation records; research candidates are not automatically public entries.
+- `data/recipes.json`: 13 stored production guides, with active public styles determined by the entries. Comic/cartoon (optional musical adaptation), Confession story and 3D animation each have 8 distinct production steps.
 - `assets/app.js` and `assets/app.css`: shared static behavior and presentation. No API keys, account, build or paid generation service is used by the site.
 
 ## Run locally
@@ -33,14 +35,14 @@ Checks cover seed integrity, the wall-first homepage, legacy URLs, autoplay/paus
 
 ## Add a source or a style
 
-Add an entry to `data/ads.json` using an existing entry's schema and point `styleId` to a guide in `data/recipes.json`. Classify `contentType` and explicitly set `publication.status` to `published` after review. Influencer-led ads use `contentType: "influencer-led"` and remain hidden. App walkthroughs are eligible, including software walkthroughs; a creator credit alone never disqualifies an entry. Missing publication/classification stays unpublished. Include the actual brand, Page, creator where known, original source link, evidence read date, copies observed and launch date. Never infer sales or ROAS from delivery signals. An unknown creator is omitted, not invented. Recipe key order in `data/recipes.json` controls filter order; no markup or JavaScript edit is needed for a new brand or style.
+Add an entry to `data/ads.json` using an existing entry's schema and point `styleId` to a guide in `data/recipes.json`. Classify `contentType` and explicitly set `publication.status` to `published` after review. Influencer-led ads use `contentType: "influencer-led"` and remain hidden. App walkthroughs are eligible, including software walkthroughs; a creator credit alone never disqualifies an entry. Missing publication/classification stays unpublished. Include the actual brand, Page, creator where known, original source link, evidence read date, copies only when explicitly observed (otherwise `null`), and the stated start date. Never infer sales or ROAS from delivery signals. An unknown creator is omitted, not invented. No markup edit is needed for a new brand or style. For new entries include audience, problem, offer, buying motivation, hook, evidence shown, CTA, destination, adaptation and inspection scope under `strategy`. Keep source observations separate from editorial interpretations.
 
 Guide text supports six named variables: `{{product}}`, `{{buyer}}`, `{{problem}}`, `{{tried}}`, `{{promise}}` and `{{cta}}`. User values are rendered as escaped text, not HTML. Credit is attached centrally to every copy and export.
 
 ## Evidence and limitations
 
-- The public view contains 12 playable videos, 7 image ads, and 3 original-link-only video entries. Three influencer-led Creator entries are hidden from the application, including direct detail/customization URLs; the full 25-entry source archive and its media remain in the repository. Unavailable-video IDs are `1118753404269078`, `1180226684955046` and `29899745329711713`. Hidden influencer-entry IDs are `2128217131191314`, `4595100574097538` and `1611066643600175`. The gallery and detail state preview unavailability honestly.
-- Counts reflect the December 12 sample, not live advertising metrics. Day counts compute from the launch date at render time and are labelled **days since start**, not proof of uninterrupted delivery. Popular sorts by observed copy count, then age.
+- The public wall contains 15 playable videos and 59 image ads. The three original influencer-led Creator entries remain hidden, including direct detail/customization URLs. New video candidates remain research-only pending full review.
+- Activity and copy counts reflect dated observations, not live metrics. Unknown copy counts are `null` in data and omitted in the UI. Day counts compute from the stated start date; they do not prove uninterrupted delivery. Brands are interleaved for browsing, with observed copy count used only within a brand.
 - The three cartoon sources are tagged Comic / cartoon. The Singing cartoon guide is explicitly a proposed original musical adaptation; the source audio has not been verified as singing. Customized output is labelled Untested.
 - Recipes are reverse-engineered editorial instructions, not the advertiser's actual production files or promised performance. Transfer mechanics, not source characters, music, scripts, claims or assets.
 - Suno/Kling budget components link to listed provider rates checked December 13, 2026. Hedra Character-3 availability/rates are not verified on its current public selector and are not assigned an invented price. Confirm model availability before a paid workflow.

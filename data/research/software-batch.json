@@ -1,0 +1,1180 @@
+{
+  "schemaVersion": 1,
+  "researchedAt": "2026-12-14",
+  "scope": "Software/business-tool brands; public campaign references, not a winning-ads dataset",
+  "inspectionWarning": "No complete video playback performed. Matching descriptions are bounded to source text/metadata. Actual first-frame hooks, screen contents and creator-role eligibility need media review.",
+  "brandProfiles": {
+    "Slack": {
+      "productUrl": "https://slack.com/",
+      "category": "Team communication software",
+      "productFacts": "Channels connect team conversations, apps and agents.",
+      "audience": "Teams coordinating work",
+      "problem": "Fragmented conversations",
+      "offer": "Collaborative workspace",
+      "motivation": "Shared context and simpler coordination"
+    },
+    "Notion": {
+      "productUrl": "https://www.notion.com/product",
+      "category": "Knowledge and project workspace",
+      "productFacts": "Docs, projects, meetings and tools share team context.",
+      "audience": "Knowledge workers and small teams",
+      "problem": "Scattered plans and information",
+      "offer": "Flexible connected workspace",
+      "motivation": "Keep meaningful work organized"
+    },
+    "Canva": {
+      "productUrl": "https://www.canva.com/",
+      "category": "Visual communication software",
+      "productFacts": "Design tools include docs, presentations, whiteboards, websites and print.",
+      "audience": "Teams making visual content",
+      "problem": "Design work split between tools",
+      "offer": "Visual design suite",
+      "motivation": "Create and collaborate with less friction"
+    },
+    "Mailchimp": {
+      "productUrl": "https://mailchimp.com/features/",
+      "category": "Marketing automation software",
+      "productFacts": "Email, SMS, audience tools and automation connect marketing activity.",
+      "audience": "Small-business and mid-market marketers",
+      "problem": "Turning customer data into relevant campaigns",
+      "offer": "Marketing and audience tools",
+      "motivation": "Reach customers with more relevant messages"
+    },
+    "monday.com": {
+      "productUrl": "https://monday.com/",
+      "category": "Work management software",
+      "productFacts": "Workspaces combine boards, dashboards, docs, forms, automations and agents.",
+      "audience": "Teams managing processes",
+      "problem": "Disconnected workflows",
+      "offer": "Configurable work platform",
+      "motivation": "Coordinate work in one place"
+    }
+  },
+  "entries": [
+    {
+      "id": "slack-tried",
+      "brand": "Slack",
+      "sourceTitle": "So Yeah, We Tried Slack…",
+      "primarySourceUrl": "https://www.youtube.com/watch?v=B6zVzWU95Sw",
+      "publisher": "Slack",
+      "creator": null,
+      "officialProductUrl": "https://slack.com/",
+      "category": "Team communication software",
+      "audience": {
+        "text": "Teams coordinating work",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Fragmented conversations",
+      "offer": "Collaborative workspace",
+      "buyingMotivation": {
+        "text": "Shared context and simpler coordination",
+        "basis": "editorial interpretation"
+      },
+      "hook": "A skeptical video team adopts the tool.",
+      "proofShown": {
+        "text": "Brand description recounts the Sandwich team’s adoption.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": "Try Slack",
+      "destination": {
+        "url": "https://slack.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Agency adoption story",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": "B6zVzWU95Sw",
+        "thumbnail": "https://i.ytimg.com/vi/B6zVzWU95Sw/hqdefault.jpg",
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      }
+    },
+    {
+      "id": "slack-animals",
+      "brand": "Slack",
+      "sourceTitle": "Teams Do Amazing Things — Animals!",
+      "primarySourceUrl": "https://www.youtube.com/watch?v=x6sSa5NpqUI",
+      "publisher": "Slack",
+      "creator": null,
+      "officialProductUrl": "https://slack.com/",
+      "category": "Team communication software",
+      "audience": {
+        "text": "Teams coordinating work",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Fragmented conversations",
+      "offer": "Collaborative workspace",
+      "buyingMotivation": {
+        "text": "Shared context and simpler coordination",
+        "basis": "editorial interpretation"
+      },
+      "hook": "An animal team attempts an ambitious task.",
+      "proofShown": {
+        "text": "Description links fewer emails and meetings with teamwork.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": "Get started",
+      "destination": {
+        "url": "https://slack.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Animated team metaphor",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": "x6sSa5NpqUI",
+        "thumbnail": "https://i.ytimg.com/vi/x6sSa5NpqUI/hqdefault.jpg",
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      }
+    },
+    {
+      "id": "slack-big-meeting",
+      "brand": "Slack",
+      "sourceTitle": "The Big Meeting",
+      "primarySourceUrl": "https://www.youtube.com/watch?v=a-uFTOioy8s",
+      "publisher": "Slack",
+      "creator": null,
+      "officialProductUrl": "https://slack.com/",
+      "category": "Team communication software",
+      "audience": {
+        "text": "Teams coordinating work",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Fragmented conversations",
+      "offer": "Collaborative workspace",
+      "buyingMotivation": {
+        "text": "Shared context and simpler coordination",
+        "basis": "editorial interpretation"
+      },
+      "hook": "An ordinary meeting becomes a big production.",
+      "proofShown": {
+        "text": "Description names huddles and AI summaries.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://slack.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Acted workplace musical",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": "a-uFTOioy8s",
+        "thumbnail": "https://i.ytimg.com/vi/a-uFTOioy8s/hqdefault.jpg",
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      }
+    },
+    {
+      "id": "slack-what-is",
+      "brand": "Slack",
+      "sourceTitle": "What is Slack?",
+      "primarySourceUrl": "https://www.youtube.com/watch?v=q19RtuCHt1Q",
+      "publisher": "Slack",
+      "creator": null,
+      "officialProductUrl": "https://slack.com/",
+      "category": "Team communication software",
+      "audience": {
+        "text": "Teams coordinating work",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Fragmented conversations",
+      "offer": "Collaborative workspace",
+      "buyingMotivation": {
+        "text": "Shared context and simpler coordination",
+        "basis": "editorial interpretation"
+      },
+      "hook": "Introduce a digital headquarters.",
+      "proofShown": {
+        "text": "Description chapters cover organization, focus and teamwork.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": "Try for free",
+      "destination": {
+        "url": "https://slack.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Product explainer",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": "q19RtuCHt1Q",
+        "thumbnail": "https://i.ytimg.com/vi/q19RtuCHt1Q/hqdefault.jpg",
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      }
+    },
+    {
+      "id": "notion-search",
+      "brand": "Notion",
+      "sourceTitle": "The Search | For your life’s work",
+      "primarySourceUrl": "https://www.youtube.com/watch?v=vO9YGI5Gf4s",
+      "publisher": "Notion",
+      "creator": "Instrument; campaign credits corroborated by writer Nina Austin and creative Jack De Caluwé portfolios",
+      "officialProductUrl": "https://www.notion.com/product",
+      "category": "Knowledge and project workspace",
+      "audience": {
+        "text": "Knowledge workers and small teams",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Scattered plans and information",
+      "offer": "Flexible connected workspace",
+      "buyingMotivation": {
+        "text": "Keep meaningful work organized",
+        "basis": "editorial interpretation"
+      },
+      "hook": "A founder balances hiring with personal routines.",
+      "proofShown": {
+        "text": "Brand page identifies a hiring scenario.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": "Get started for free",
+      "destination": {
+        "url": "https://www.notion.com/product",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Acted day-in-the-life story",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": "vO9YGI5Gf4s",
+        "thumbnail": "https://i.ytimg.com/vi/vO9YGI5Gf4s/hqdefault.jpg",
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      },
+      "corroboratingSources": [
+        "https://www.notion.com/blog/for-your-lifes-work-notions-first-brand-campaign"
+      ],
+      "creatorSources": [
+        "https://www.byninaaustin.com/for-your-lifes-work",
+        "https://vimeo.com/867527166"
+      ]
+    },
+    {
+      "id": "notion-next",
+      "brand": "Notion",
+      "sourceTitle": "Next Chapter | For your life’s work",
+      "primarySourceUrl": "https://www.youtube.com/watch?v=8BETOsW4Y8g",
+      "publisher": "Notion",
+      "creator": "Instrument; campaign credits corroborated by writer Nina Austin and creative Jack De Caluwé portfolios",
+      "officialProductUrl": "https://www.notion.com/product",
+      "category": "Knowledge and project workspace",
+      "audience": {
+        "text": "Knowledge workers and small teams",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Scattered plans and information",
+      "offer": "Flexible connected workspace",
+      "buyingMotivation": {
+        "text": "Keep meaningful work organized",
+        "basis": "editorial interpretation"
+      },
+      "hook": "A new father changes career.",
+      "proofShown": {
+        "text": "Brand page describes a bootcamp and childcare.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": "Get started for free",
+      "destination": {
+        "url": "https://www.notion.com/product",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Acted day-in-the-life story",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": "8BETOsW4Y8g",
+        "thumbnail": "https://i.ytimg.com/vi/8BETOsW4Y8g/hqdefault.jpg",
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      },
+      "corroboratingSources": [
+        "https://www.notion.com/blog/for-your-lifes-work-notions-first-brand-campaign"
+      ],
+      "creatorSources": [
+        "https://www.byninaaustin.com/for-your-lifes-work",
+        "https://vimeo.com/867527166"
+      ]
+    },
+    {
+      "id": "notion-family",
+      "brand": "Notion",
+      "sourceTitle": "Family Business | For your life’s work",
+      "primarySourceUrl": "https://www.youtube.com/watch?v=Mf1-De_TWAk",
+      "publisher": "Notion",
+      "creator": "Instrument; campaign credits corroborated by writer Nina Austin and creative Jack De Caluwé portfolios",
+      "officialProductUrl": "https://www.notion.com/product",
+      "category": "Knowledge and project workspace",
+      "audience": {
+        "text": "Knowledge workers and small teams",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Scattered plans and information",
+      "offer": "Flexible connected workspace",
+      "buyingMotivation": {
+        "text": "Keep meaningful work organized",
+        "basis": "editorial interpretation"
+      },
+      "hook": "A student helps run the family bakery.",
+      "proofShown": {
+        "text": "Brand page describes school and bakery responsibilities.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": "Get started for free",
+      "destination": {
+        "url": "https://www.notion.com/product",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Acted day-in-the-life story",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": "Mf1-De_TWAk",
+        "thumbnail": "https://i.ytimg.com/vi/Mf1-De_TWAk/hqdefault.jpg",
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      },
+      "corroboratingSources": [
+        "https://www.notion.com/blog/for-your-lifes-work-notions-first-brand-campaign"
+      ],
+      "creatorSources": [
+        "https://www.byninaaustin.com/for-your-lifes-work",
+        "https://vimeo.com/867527166"
+      ]
+    },
+    {
+      "id": "notion-think",
+      "brand": "Notion",
+      "sourceTitle": "Think it. Make it.",
+      "primarySourceUrl": "https://www.notion.com/blog/the-thinking-behind-our-latest-brand-campaign",
+      "publisher": "Notion",
+      "creator": "Notion with BUCK; illustration Roman Muradov",
+      "officialProductUrl": "https://www.notion.com/product",
+      "category": "Knowledge and project workspace",
+      "audience": {
+        "text": "Knowledge workers and small teams",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Scattered plans and information",
+      "offer": "Flexible connected workspace",
+      "buyingMotivation": {
+        "text": "Keep meaningful work organized",
+        "basis": "editorial interpretation"
+      },
+      "hook": "Close-up illustrated minds visualize ideas becoming work.",
+      "proofShown": {
+        "text": "Official page documents bold headlines and illustration-led outdoor ads.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://www.notion.com/product",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Illustrated concept campaign",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": null,
+        "thumbnail": null,
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      },
+      "format": "Static outdoor campaign; not a video"
+    },
+    {
+      "id": "canva-docs-decks",
+      "brand": "Canva",
+      "sourceTitle": "Docs to Decks",
+      "primarySourceUrl": "https://public.canva.site/what-will-you-design-today-campaign-showcase",
+      "publisher": "Canva campaign showcase (Canva-hosted public site)",
+      "creator": "Canva in-house campaign team; individual spot credits unknown",
+      "officialProductUrl": "https://www.canva.com/",
+      "category": "Visual communication software",
+      "audience": {
+        "text": "Teams making visual content",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Design work split between tools",
+      "offer": "Visual design suite",
+      "buyingMotivation": {
+        "text": "Create and collaborate with less friction",
+        "basis": "editorial interpretation"
+      },
+      "hook": "A document becomes a presentation.",
+      "proofShown": {
+        "text": "Showcase describes a 30-second document-to-slide TVC.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://www.canva.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Product capability vignette",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": null,
+        "thumbnail": null,
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      },
+      "mediaStatus": "Named execution verified in showcase; playable media URL unresolved",
+      "interpretationNote": "Hook inferred from named product and source description; actual opening not watched."
+    },
+    {
+      "id": "canva-visual-suite",
+      "brand": "Canva",
+      "sourceTitle": "Introducing Canva’s Visual Worksuite",
+      "primarySourceUrl": "https://public.canva.site/what-will-you-design-today-campaign-showcase",
+      "publisher": "Canva campaign showcase (Canva-hosted public site)",
+      "creator": "Canva in-house campaign team; individual spot credits unknown",
+      "officialProductUrl": "https://www.canva.com/",
+      "category": "Visual communication software",
+      "audience": {
+        "text": "Teams making visual content",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Design work split between tools",
+      "offer": "Visual design suite",
+      "buyingMotivation": {
+        "text": "Create and collaborate with less friction",
+        "basis": "editorial interpretation"
+      },
+      "hook": "One suite handles varied visual work.",
+      "proofShown": {
+        "text": "Showcase names a distinct 30-second suite TVC.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://www.canva.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Product capability vignette",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": null,
+        "thumbnail": null,
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      },
+      "mediaStatus": "Named execution verified in showcase; playable media URL unresolved",
+      "interpretationNote": "Hook inferred from named product and source description; actual opening not watched."
+    },
+    {
+      "id": "canva-whiteboards",
+      "brand": "Canva",
+      "sourceTitle": "Whiteboards — 15-second TVC",
+      "primarySourceUrl": "https://public.canva.site/what-will-you-design-today-campaign-showcase",
+      "publisher": "Canva campaign showcase (Canva-hosted public site)",
+      "creator": "Canva in-house campaign team; individual spot credits unknown",
+      "officialProductUrl": "https://www.canva.com/",
+      "category": "Visual communication software",
+      "audience": {
+        "text": "Teams making visual content",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Design work split between tools",
+      "offer": "Visual design suite",
+      "buyingMotivation": {
+        "text": "Create and collaborate with less friction",
+        "basis": "editorial interpretation"
+      },
+      "hook": "A team develops ideas on a shared canvas.",
+      "proofShown": {
+        "text": "Showcase lists a distinct whiteboards product spot.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://www.canva.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Product capability vignette",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": null,
+        "thumbnail": null,
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      },
+      "mediaStatus": "Named execution verified in showcase; playable media URL unresolved",
+      "interpretationNote": "Hook inferred from named product and source description; actual opening not watched."
+    },
+    {
+      "id": "canva-websites",
+      "brand": "Canva",
+      "sourceTitle": "Websites — 15-second TVC",
+      "primarySourceUrl": "https://public.canva.site/what-will-you-design-today-campaign-showcase",
+      "publisher": "Canva campaign showcase (Canva-hosted public site)",
+      "creator": "Canva in-house campaign team; individual spot credits unknown",
+      "officialProductUrl": "https://www.canva.com/",
+      "category": "Visual communication software",
+      "audience": {
+        "text": "Teams making visual content",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Design work split between tools",
+      "offer": "Visual design suite",
+      "buyingMotivation": {
+        "text": "Create and collaborate with less friction",
+        "basis": "editorial interpretation"
+      },
+      "hook": "Design work becomes a website.",
+      "proofShown": {
+        "text": "Showcase lists a distinct websites product spot.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://www.canva.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Product capability vignette",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": null,
+        "thumbnail": null,
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      },
+      "mediaStatus": "Named execution verified in showcase; playable media URL unresolved",
+      "interpretationNote": "Hook inferred from named product and source description; actual opening not watched."
+    },
+    {
+      "id": "monday-workos",
+      "brand": "monday.com",
+      "sourceTitle": "monday.com — Work Without Limits",
+      "primarySourceUrl": "https://www.youtube.com/watch?v=yjOU3KTYHhw",
+      "publisher": "monday.com",
+      "creator": null,
+      "officialProductUrl": "https://monday.com/",
+      "category": "Work management software",
+      "audience": {
+        "text": "Teams managing processes",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Disconnected workflows",
+      "offer": "Configurable work platform",
+      "buyingMotivation": {
+        "text": "Coordinate work in one place",
+        "basis": "editorial interpretation"
+      },
+      "hook": "Organizations build tools around their work.",
+      "proofShown": {
+        "text": "Official description explains configurable applications and integrations.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://monday.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Product platform explainer",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": "yjOU3KTYHhw",
+        "thumbnail": "https://i.ytimg.com/vi/yjOU3KTYHhw/hqdefault.jpg",
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      }
+    },
+    {
+      "id": "monday-biggame",
+      "brand": "monday.com",
+      "sourceTitle": "Work without Limits — Big Game commercial",
+      "primarySourceUrl": "https://monday.com/p/press-release/monday-com-debuts-first-big-game-commercial/",
+      "publisher": "monday.com",
+      "creator": "Mustache Agency (brand release)",
+      "officialProductUrl": "https://monday.com/",
+      "category": "Work management software",
+      "audience": {
+        "text": "Teams managing processes",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Disconnected workflows",
+      "offer": "Configurable work platform",
+      "buyingMotivation": {
+        "text": "Coordinate work in one place",
+        "basis": "editorial interpretation"
+      },
+      "hook": "A workplace escapes physical limits.",
+      "proofShown": {
+        "text": "Brand release identifies acrobatics illustrating work flexibility.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://monday.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Acted surreal workplace commercial",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": null,
+        "thumbnail": null,
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      },
+      "mediaStatus": "Brand release verifies commercial; historical YouTube ID T_qoDa3eXag returned oEmbed 403 and is not treated as playable"
+    },
+    {
+      "id": "monday-processes",
+      "brand": "monday.com",
+      "sourceTitle": "Stay on top of processes like it’s nobody’s business",
+      "primarySourceUrl": "https://www.youtube.com/watch?v=KLan3gTeYM4",
+      "publisher": "monday.com",
+      "creator": null,
+      "officialProductUrl": "https://monday.com/",
+      "category": "Work management software",
+      "audience": {
+        "text": "Teams managing processes",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Disconnected workflows",
+      "offer": "Configurable work platform",
+      "buyingMotivation": {
+        "text": "Coordinate work in one place",
+        "basis": "editorial interpretation"
+      },
+      "hook": "Turn workflow ideas into a team workspace.",
+      "proofShown": {
+        "text": "Official description discusses configuration and AI changes.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": "Try for free",
+      "destination": {
+        "url": "https://monday.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Work platform promotion",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": "KLan3gTeYM4",
+        "thumbnail": "https://i.ytimg.com/vi/KLan3gTeYM4/hqdefault.jpg",
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      }
+    },
+    {
+      "id": "monday-ai-workspace",
+      "brand": "monday.com",
+      "sourceTitle": "Welcome your AI agents to the team — The AI Workspace",
+      "primarySourceUrl": "https://www.youtube.com/watch?v=gG_B6QEgxUU",
+      "publisher": "monday.com",
+      "creator": null,
+      "officialProductUrl": "https://monday.com/",
+      "category": "Work management software",
+      "audience": {
+        "text": "Teams managing processes",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Disconnected workflows",
+      "offer": "Configurable work platform",
+      "buyingMotivation": {
+        "text": "Coordinate work in one place",
+        "basis": "editorial interpretation"
+      },
+      "hook": "People and agents work as one team.",
+      "proofShown": {
+        "text": "Official description names task assignment, permissions and progress.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://monday.com/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "AI workspace product launch",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": "gG_B6QEgxUU",
+        "thumbnail": "https://i.ytimg.com/vi/gG_B6QEgxUU/hqdefault.jpg",
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      }
+    },
+    {
+      "id": "mailchimp-guess",
+      "brand": "Mailchimp",
+      "sourceTitle": "Guess Less, Sell More",
+      "primarySourceUrl": "https://mailchimp.com/newsroom/guesswork-campaign-launch/",
+      "publisher": "Mailchimp",
+      "creator": "Wink Creative; SMUGGLER; director Björn Rühmann",
+      "officialProductUrl": "https://mailchimp.com/features/",
+      "category": "Marketing automation software",
+      "audience": {
+        "text": "Small-business and mid-market marketers",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Turning customer data into relevant campaigns",
+      "offer": "Marketing and audience tools",
+      "buyingMotivation": {
+        "text": "Reach customers with more relevant messages",
+        "basis": "editorial interpretation"
+      },
+      "hook": "Strange object combinations embody marketing uncertainty.",
+      "proofShown": {
+        "text": "Brand release describes hybrid-object campaign visuals.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://mailchimp.com/features/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Surreal visual metaphor",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": null,
+        "thumbnail": null,
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      }
+    },
+    {
+      "id": "mailchimp-clustomer",
+      "brand": "Mailchimp",
+      "sourceTitle": "Turn Clustomers Into Customers",
+      "primarySourceUrl": "https://mailchimp.com/newsroom/clustomer-campaign-launch/",
+      "publisher": "Mailchimp",
+      "creator": "Wink Creative; PRETTYBIRD; director Calmatic; Breakfast for Dinner",
+      "officialProductUrl": "https://mailchimp.com/features/",
+      "category": "Marketing automation software",
+      "audience": {
+        "text": "Small-business and mid-market marketers",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Turning customer data into relevant campaigns",
+      "offer": "Marketing and audience tools",
+      "buyingMotivation": {
+        "text": "Reach customers with more relevant messages",
+        "basis": "editorial interpretation"
+      },
+      "hook": "Customers become a tangled human ball.",
+      "proofShown": {
+        "text": "Brand release contrasts tangled and separated audiences.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://mailchimp.com/features/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Literal problem metaphor",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": null,
+        "thumbnail": null,
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      }
+    },
+    {
+      "id": "mailchimp-popup",
+      "brand": "Mailchimp",
+      "sourceTitle": "Popup Like It’s Hot",
+      "primarySourceUrl": "https://mailchimp.com/newsroom/mailchimp-popup-forms/",
+      "publisher": "Mailchimp",
+      "creator": "Wink Creative",
+      "officialProductUrl": "https://mailchimp.com/features/",
+      "category": "Marketing automation software",
+      "audience": {
+        "text": "Small-business and mid-market marketers",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Turning customer data into relevant campaigns",
+      "offer": "Marketing and audience tools",
+      "buyingMotivation": {
+        "text": "Reach customers with more relevant messages",
+        "basis": "editorial interpretation"
+      },
+      "hook": "A remixed song introduces popup forms.",
+      "proofShown": {
+        "text": "Brand release identifies a product campaign using an original-to-campaign remix.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://mailchimp.com/features/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Product feature music ad",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": null,
+        "thumbnail": null,
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "research reference; inspect actual media before gallery publication"
+      },
+      "rightsNote": "Reference uses licensed/remixed music; transfer musical structure only, never the track or lyrics."
+    },
+    {
+      "id": "mailchimp-email-dead",
+      "brand": "Mailchimp",
+      "sourceTitle": "Email is Dead | the Design Museum and Intuit Mailchimp Exhibit",
+      "primarySourceUrl": "https://www.youtube.com/watch?v=vClmk2InnSc",
+      "publisher": "Mailchimp",
+      "creator": "Wink; Something Special Studios",
+      "officialProductUrl": "https://mailchimp.com/features/",
+      "category": "Marketing automation software",
+      "audience": {
+        "text": "Small-business and mid-market marketers",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Turning customer data into relevant campaigns",
+      "offer": "Marketing and audience tools",
+      "buyingMotivation": {
+        "text": "Reach customers with more relevant messages",
+        "basis": "editorial interpretation"
+      },
+      "hook": "Challenge the idea that email is obsolete.",
+      "proofShown": {
+        "text": "Official video describes an immersive communication exhibition.",
+        "basis": "source page/description, not video playback; not performance proof"
+      },
+      "CTA": null,
+      "destination": {
+        "url": "https://mailchimp.com/features/",
+        "basis": "official product destination; original ad click-through not verified"
+      },
+      "style": "Brand campaign documentary",
+      "inspection": {
+        "level": "primary page text and/or official video metadata only",
+        "videoWatched": false
+      },
+      "media": {
+        "youtubeId": "vClmk2InnSc",
+        "thumbnail": "https://i.ytimg.com/vi/vClmk2InnSc/hqdefault.jpg",
+        "directVideoUrl": null
+      },
+      "evidence": {
+        "kind": "published brand campaign reference",
+        "readDate": "2026-12-14",
+        "active": null,
+        "liveSince": null,
+        "copies": null,
+        "spend": null,
+        "profitability": null
+      },
+      "eligibility": {
+        "influencerLed": false,
+        "basis": "Brand-published campaign, acted narrative or product explainer; no influencer endorsement described by inspected source",
+        "publicationRecommendation": "Hold: campaign documentary, not confirmed paid advertisement; use only if editorial scope includes brand campaign films."
+      }
+    }
+  ],
+  "counts": {
+    "brands": 5,
+    "references": 20,
+    "strictAdOrPromotionCandidates": 19,
+    "documentaryHold": 1
+  },
+  "blockers": [
+    "No active-delivery or profitability evidence collected.",
+    "Four Canva spots are named on a campaign showcase but direct playable URLs remain unresolved.",
+    "Notion Think it. Make it. is a verified static campaign, not a video.",
+    "Mailchimp fourth reference is an official campaign documentary and held for scope review.",
+    "Historical monday Big Game YouTube embed not currently verified playable."
+  ]
+}

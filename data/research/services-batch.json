@@ -1,0 +1,1149 @@
+{
+  "version": 1,
+  "readDate": "2026-12-14",
+  "purpose": "Research-only service-brand references for company-to-relevant-campaign matching. Not imported into the public canonical library.",
+  "requestedCount": 20,
+  "verifiedCount": 16,
+  "status": "Authentic subset; four remaining slots not fabricated.",
+  "inspectionPolicy": "Platform metadata, official descriptions, primary campaign text and available thumbnails only. No full-video watch or audio inspection in this batch. Published campaign is not winning proof.",
+  "brands": [
+    {
+      "name": "Airbnb",
+      "productUrl": "https://www.airbnb.com/",
+      "category": "Travel accommodation marketplace",
+      "audience": [
+        "Families travelling with children",
+        "Groups of friends",
+        "Travellers with pets",
+        "Nature-focused travellers"
+      ],
+      "problem": "Finding a stay with the space, privacy or setting a particular trip needs.",
+      "offer": "Search and book homes and other travel stays.",
+      "buyingMotivation": [
+        "Space",
+        "Privacy",
+        "Shared experiences",
+        "Location"
+      ],
+      "facts": [
+        "The official homepage offers destination, date and guest search for stays.",
+        "The campaign descriptions contrast specific home amenities with hotel constraints."
+      ],
+      "sources": [
+        {
+          "url": "https://www.airbnb.com/",
+          "title": "Airbnb: Holiday Rentals, Cabins, Beach Houses, Unique Homes & Experiences"
+        }
+      ],
+      "id": "airbnb",
+      "matchingBasis": "Audience, problem and buying motivations are editorial interpretations of the cited official product pages, not verified targeting settings."
+    },
+    {
+      "name": "GEICO",
+      "productUrl": "https://www.geico.com/",
+      "category": "Insurance and insurance agency services",
+      "audience": [
+        "Vehicle owners",
+        "Homeowners",
+        "Households comparing or bundling policies"
+      ],
+      "problem": "Finding insurance coverage and managing several protection needs.",
+      "offer": "Get insurance quotes; home coverage is offered through partner carriers via GEICO Insurance Agency.",
+      "buyingMotivation": [
+        "Financial protection",
+        "Convenience",
+        "Potential savings"
+      ],
+      "facts": [
+        "The official site lists vehicle, property, personal and commercial insurance categories.",
+        "The home insurance page describes shopping across partner carriers."
+      ],
+      "sources": [
+        {
+          "url": "https://www.geico.com/",
+          "title": "An Insurance Company For Your Car And More"
+        },
+        {
+          "url": "https://www.geico.com/homeowners-insurance/",
+          "title": "Homeowners Insurance Quotes From Multiple Carriers"
+        }
+      ],
+      "id": "geico",
+      "matchingBasis": "Audience, problem and buying motivations are editorial interpretations of the cited official product pages, not verified targeting settings."
+    },
+    {
+      "name": "Uber",
+      "productUrl": "https://www.uber.com/",
+      "category": "Ride booking service",
+      "audience": [
+        "People needing local transport",
+        "Airport travellers",
+        "People scheduling time-sensitive trips"
+      ],
+      "problem": "Arranging a ride when driving is inconvenient or a planned pickup matters.",
+      "offer": "Request rides or reserve eligible trips in advance.",
+      "buyingMotivation": [
+        "Convenience",
+        "Planning",
+        "Reduced travel uncertainty"
+      ],
+      "facts": [
+        "The homepage explains entering a destination and getting matched with a driver.",
+        "Reserve supports booking ahead; availability and acceptance are subject to location and terms."
+      ],
+      "sources": [
+        {
+          "url": "https://www.uber.com/",
+          "title": "Explore the Uber Platform"
+        },
+        {
+          "url": "https://www.uber.com/us/en/ride/how-it-works/reserve/",
+          "title": "Schedule Uber Rides in Advance | Uber Reserve"
+        }
+      ],
+      "id": "uber",
+      "matchingBasis": "Audience, problem and buying motivations are editorial interpretations of the cited official product pages, not verified targeting settings."
+    },
+    {
+      "name": "Wise",
+      "productUrl": "https://wise.com/",
+      "category": "International money transfer and account services",
+      "audience": [
+        "People sending money internationally",
+        "Travellers spending in other currencies",
+        "Businesses paying or receiving money internationally"
+      ],
+      "problem": "Costs and administrative friction when money crosses currencies or borders.",
+      "offer": "International transfers, multi-currency account services and cards, subject to regional availability.",
+      "buyingMotivation": [
+        "Transparent costs",
+        "Convenience",
+        "Simpler international payments"
+      ],
+      "facts": [
+        "The official personal site offers sending, receiving and card services.",
+        "The business page offers payments, receiving money and team spending controls."
+      ],
+      "sources": [
+        {
+          "url": "https://wise.com/",
+          "title": "Wise: The international account | Money without borders"
+        },
+        {
+          "url": "https://wise.com/gb/business/",
+          "title": "Wise Business: Grow with the international business account"
+        }
+      ],
+      "id": "wise",
+      "matchingBasis": "Audience, problem and buying motivations are editorial interpretations of the cited official product pages, not verified targeting settings."
+    },
+    {
+      "name": "Taskrabbit",
+      "productUrl": "https://www.taskrabbit.com/",
+      "category": "Local household services marketplace",
+      "audience": [
+        "People moving home",
+        "Renters and homeowners",
+        "Households with assembly, cleaning, mounting or repair projects"
+      ],
+      "problem": "Home tasks that need time, equipment or practical skills the customer lacks.",
+      "offer": "Choose and book local Taskers by price, skills and reviews.",
+      "buyingMotivation": [
+        "Time saved",
+        "Practical help",
+        "Relief during life changes"
+      ],
+      "facts": [
+        "The official homepage lists assembly, mounting, moving, cleaning and home repairs.",
+        "Its booking explanation says to choose a Tasker, schedule, then chat and pay through the platform."
+      ],
+      "sources": [
+        {
+          "url": "https://www.taskrabbit.com/",
+          "title": "Taskrabbit: Same Day Handyman, Moving & Mounting Services"
+        }
+      ],
+      "id": "taskrabbit",
+      "matchingBasis": "Audience, problem and buying motivations are editorial interpretations of the cited official product pages, not verified targeting settings."
+    }
+  ],
+  "entries": [
+    {
+      "id": "services-airbnb-middle-of-nowhere",
+      "brand": "Airbnb",
+      "brandId": "airbnb",
+      "title": "The Middle of Nowhere",
+      "category": "Nature stays",
+      "audience": "Travellers looking for a remote setting",
+      "problem": "A standard room may not provide the desired outdoor setting.",
+      "offer": "Book a stay in a remote setting.",
+      "buyingMotivation": "Escape and access to nature",
+      "hook": "A remote cabin setting makes the travel benefit concrete.",
+      "proofShown": "Thumbnail shows a cabin beside water and mountains; this is illustration, not a verified listing.",
+      "CTA": null,
+      "destination": "https://www.airbnb.com/",
+      "style": "Animated destination vignette",
+      "productUrl": "https://www.airbnb.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=6KSQAd8WLvw",
+        "title": "The Middle of Nowhere",
+        "publisher": "Airbnb",
+        "creator": null,
+        "mediaUrl": "https://www.youtube.com/watch?v=6KSQAd8WLvw",
+        "youtubeId": "6KSQAd8WLvw",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/6KSQAd8WLvw/hqdefault.jpg",
+        "mediaPublisher": "Airbnb",
+        "mediaPublisherUrl": "https://www.youtube.com/@airbnb",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": [
+        "Title and publisher verified with YouTube oEmbed. No exact end-card or spoken CTA inspection.",
+        "Animation creator for this specific film was not verified; other Airbnb campaign credits are not assumed to apply."
+      ]
+    },
+    {
+      "id": "services-airbnb-pool",
+      "brand": "Airbnb",
+      "brandId": "airbnb",
+      "title": "Pool",
+      "category": "Group accommodation",
+      "audience": "Friends travelling together",
+      "problem": "Sharing a crowded hotel pool.",
+      "offer": "Find a home with a private pool.",
+      "buyingMotivation": "Privacy and togetherness",
+      "hook": "Compare a shared facility with a private one.",
+      "proofShown": "Description names a private pool; thumbnail shows a miniature house and pool.",
+      "CTA": "Get an Airbnb",
+      "destination": "https://www.airbnb.com/",
+      "style": "Animated amenity comparison",
+      "productUrl": "https://www.airbnb.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=RR6elIxJyvM",
+        "title": "Pool",
+        "publisher": "Airbnb",
+        "creator": "BUCK (credited in official description)",
+        "mediaUrl": "https://www.youtube.com/watch?v=RR6elIxJyvM",
+        "youtubeId": "RR6elIxJyvM",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/RR6elIxJyvM/hqdefault.jpg",
+        "mediaPublisher": "Airbnb",
+        "mediaPublisherUrl": "https://www.youtube.com/@airbnb",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": []
+    },
+    {
+      "id": "services-airbnb-bedtime",
+      "brand": "Airbnb",
+      "brandId": "airbnb",
+      "title": "Bedtime",
+      "category": "Family accommodation",
+      "audience": "Parents travelling with a child",
+      "problem": "Sharing a child’s early bedtime in one hotel room.",
+      "offer": "Choose accommodation with separate space.",
+      "buyingMotivation": "Adult downtime on a family trip",
+      "hook": "A child’s bedtime becomes a limitation on the whole trip.",
+      "proofShown": "Official description identifies the bedtime constraint; thumbnail shows a multi-room miniature interior.",
+      "CTA": "Get an Airbnb",
+      "destination": "https://www.airbnb.com/",
+      "style": "Animated problem/alternative comparison",
+      "productUrl": "https://www.airbnb.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=GFM_3D8GdXs",
+        "title": "Bedtime",
+        "publisher": "Airbnb",
+        "creator": "BUCK (credited in official description)",
+        "mediaUrl": "https://www.youtube.com/watch?v=GFM_3D8GdXs",
+        "youtubeId": "GFM_3D8GdXs",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/GFM_3D8GdXs/hqdefault.jpg",
+        "mediaPublisher": "Airbnb",
+        "mediaPublisherUrl": "https://www.youtube.com/@airbnb",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": []
+    },
+    {
+      "id": "services-airbnb-puppy",
+      "brand": "Airbnb",
+      "brandId": "airbnb",
+      "title": "Puppy",
+      "category": "Pet-friendly accommodation",
+      "audience": "People travelling with dogs",
+      "problem": "A pet-friendly label may not provide enough usable space.",
+      "offer": "Choose a stay suited to travelling with a dog.",
+      "buyingMotivation": "Comfort for the pet and owner",
+      "hook": "Question what pet-friendly actually means for the traveller.",
+      "proofShown": "Description contrasts dog-friendly stays; thumbnail shows a miniature home with a yard.",
+      "CTA": "Get an Airbnb",
+      "destination": "https://www.airbnb.com/",
+      "style": "Animated category reframing",
+      "productUrl": "https://www.airbnb.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=WLkbFQfBr5g",
+        "title": "Puppy",
+        "publisher": "Airbnb",
+        "creator": "BUCK (credited in official description)",
+        "mediaUrl": "https://www.youtube.com/watch?v=WLkbFQfBr5g",
+        "youtubeId": "WLkbFQfBr5g",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/WLkbFQfBr5g/hqdefault.jpg",
+        "mediaPublisher": "Airbnb",
+        "mediaPublisherUrl": "https://www.youtube.com/@airbnb",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": []
+    },
+    {
+      "id": "services-geico-happy-not-hump-day",
+      "brand": "GEICO",
+      "brandId": "geico",
+      "title": "GEICO | Happy Not Hump Day",
+      "category": "Insurance",
+      "audience": "People comparing insurance",
+      "problem": "Insurance shopping competes with everyday distractions.",
+      "offer": "Insurance savings proposition, subject to quote and eligibility.",
+      "buyingMotivation": "Potential savings",
+      "hook": "Connect a familiar calendar joke to an insurance savings message.",
+      "proofShown": "Thumbnail shows a winter miniature scene with a camel; description credits actors and promotes savings.",
+      "CTA": "Get a quote",
+      "destination": "https://www.geico.com/",
+      "style": "Scripted mascot comedy",
+      "productUrl": "https://www.geico.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=F8Jg6DfZvSY",
+        "title": "GEICO | Happy Not Hump Day",
+        "publisher": "GEICO Insurance",
+        "creator": "GEICO; actor and voice credits in the official description",
+        "mediaUrl": "https://www.youtube.com/watch?v=F8Jg6DfZvSY",
+        "youtubeId": "F8Jg6DfZvSY",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/F8Jg6DfZvSY/hqdefault.jpg",
+        "mediaPublisher": "GEICO Insurance",
+        "mediaPublisherUrl": "https://www.youtube.com/@geico",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": [
+        "The advertised percentage is not recorded as a guaranteed saving."
+      ]
+    },
+    {
+      "id": "services-geico-multitasking",
+      "brand": "GEICO",
+      "brandId": "geico",
+      "title": "We All Do It | Multitasking",
+      "category": "Insurance",
+      "audience": "People managing several responsibilities",
+      "problem": "Feeling overloaded while managing multiple tasks.",
+      "offer": "Insurance services framed around having less to juggle.",
+      "buyingMotivation": "Convenience",
+      "hook": "An everyday multitasking situation supports the juggling metaphor.",
+      "proofShown": "Thumbnail shows a person with objects in a public setting; description positions GEICO around juggling less.",
+      "CTA": "Get a quote",
+      "destination": "https://www.geico.com/",
+      "style": "Scripted everyday comedy",
+      "productUrl": "https://www.geico.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=9N_-gGOFI5M",
+        "title": "We All Do It | Multitasking",
+        "publisher": "GEICO Insurance",
+        "creator": "GEICO; named professional on-camera and voice talent in description",
+        "mediaUrl": "https://www.youtube.com/watch?v=9N_-gGOFI5M",
+        "youtubeId": "9N_-gGOFI5M",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/9N_-gGOFI5M/hqdefault.jpg",
+        "mediaPublisher": "GEICO Insurance",
+        "mediaPublisherUrl": "https://www.youtube.com/@geico",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": []
+    },
+    {
+      "id": "services-geico-one-trip",
+      "brand": "GEICO",
+      "brandId": "geico",
+      "title": "We All Do It | One Trip",
+      "category": "Insurance bundling",
+      "audience": "Households with several insurance needs",
+      "problem": "Managing multiple protection needs separately.",
+      "offer": "Bundle insurance policies where eligible.",
+      "buyingMotivation": "Convenience and potential savings",
+      "hook": "A one-trip everyday situation acts as a bundling analogy.",
+      "proofShown": "Thumbnail combines a domestic outdoor scene with the One Trip title; description explicitly discusses bundling.",
+      "CTA": "Get a quote",
+      "destination": "https://www.geico.com/",
+      "style": "Scripted visual analogy",
+      "productUrl": "https://www.geico.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=kuXWDnZYI9M",
+        "title": "We All Do It | One Trip",
+        "publisher": "GEICO Insurance",
+        "creator": "GEICO; named professional cast in description",
+        "mediaUrl": "https://www.youtube.com/watch?v=kuXWDnZYI9M",
+        "youtubeId": "kuXWDnZYI9M",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/kuXWDnZYI9M/hqdefault.jpg",
+        "mediaPublisher": "GEICO Insurance",
+        "mediaPublisherUrl": "https://www.youtube.com/@geico",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": []
+    },
+    {
+      "id": "services-geico-couch",
+      "brand": "GEICO",
+      "brandId": "geico",
+      "title": "Couch | GEICO Works For You | GEICO",
+      "category": "Home insurance agency services",
+      "audience": "Homeowners comparing cover",
+      "problem": "Shopping for suitable home insurance.",
+      "offer": "GEICO Insurance Agency helps find home insurance through partner carriers.",
+      "buyingMotivation": "Less shopping effort",
+      "hook": "Put the familiar mascot into a home-insurance service situation.",
+      "proofShown": "Thumbnail shows the Gecko holding a cushion on a couch; description states the home-insurance proposition.",
+      "CTA": "Get a quote",
+      "destination": "https://www.geico.com/homeowners-insurance/",
+      "style": "Scripted mascot service comedy",
+      "productUrl": "https://www.geico.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=U46diBVMibM",
+        "title": "Couch | GEICO Works For You | GEICO",
+        "publisher": "GEICO Insurance",
+        "creator": "GEICO; Jake Wood, Andrew Anthony, Kristen Ariza and Matt Lowe credited as talent",
+        "mediaUrl": "https://www.youtube.com/watch?v=U46diBVMibM",
+        "youtubeId": "U46diBVMibM",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/U46diBVMibM/hqdefault.jpg",
+        "mediaPublisher": "GEICO Insurance",
+        "mediaPublisherUrl": "https://www.youtube.com/@geico",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": []
+    },
+    {
+      "id": "services-uber-elevator",
+      "brand": "Uber",
+      "brandId": "uber",
+      "title": "Elevator - Reserve on Uber | Uber",
+      "category": "Scheduled airport rides",
+      "audience": "Airport travellers worried about running late",
+      "problem": "Last-minute delays before an airport pickup.",
+      "offer": "Reserve airport rides ahead, with extra wait time as described in the source.",
+      "buyingMotivation": "Planning and reduced stress",
+      "hook": "A confined elevator situation accompanies the running-late proposition.",
+      "proofShown": "Thumbnail shows a woman between other elevator passengers; description promotes advance reservation.",
+      "CTA": "Learn more",
+      "destination": "https://www.uber.com/us/en/ride/how-it-works/reserve/",
+      "style": "Scripted travel-friction commercial",
+      "productUrl": "https://www.uber.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=xQTOI6OHeKk",
+        "title": "Elevator - Reserve on Uber | Uber",
+        "publisher": "Uber",
+        "creator": null,
+        "mediaUrl": "https://www.youtube.com/watch?v=xQTOI6OHeKk",
+        "youtubeId": "xQTOI6OHeKk",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/xQTOI6OHeKk/hqdefault.jpg",
+        "mediaPublisher": "Uber",
+        "mediaPublisherUrl": "https://www.youtube.com/@Uber",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": []
+    },
+    {
+      "id": "services-uber-reserve-your-ride",
+      "brand": "Uber",
+      "brandId": "uber",
+      "title": "Reserve Your Ride | Uber",
+      "category": "Scheduled airport rides",
+      "audience": "Travellers planning an airport trip",
+      "problem": "Transport uncertainty before a flight.",
+      "offer": "Reserve an Uber ride ahead.",
+      "buyingMotivation": "Peace of mind",
+      "hook": "Introduce advance reservation as a response to airport-trip stress.",
+      "proofShown": "Description identifies airport reservation; thumbnail shows two people in a domestic interior.",
+      "CTA": "Learn more",
+      "destination": "https://www.uber.com/us/en/ride/how-it-works/reserve/",
+      "style": "Scripted planning commercial",
+      "productUrl": "https://www.uber.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=KYK4_ire1KA",
+        "title": "Reserve Your Ride | Uber",
+        "publisher": "Uber",
+        "creator": null,
+        "mediaUrl": "https://www.youtube.com/watch?v=KYK4_ire1KA",
+        "youtubeId": "KYK4_ire1KA",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/KYK4_ire1KA/hqdefault.jpg",
+        "mediaPublisher": "Uber",
+        "mediaPublisherUrl": "https://www.youtube.com/@Uber",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": [
+        "No claim about the actors’ relationship or exact storyline is inferred from the thumbnail."
+      ]
+    },
+    {
+      "id": "services-uber-in-good-time",
+      "brand": "Uber",
+      "brandId": "uber",
+      "title": "In Good Time | Uber",
+      "category": "Local rides",
+      "audience": "People making local trips, including suburban riders",
+      "problem": "Driving is not always the right way to make a trip.",
+      "offer": "Request a ride from nearby drivers, subject to availability.",
+      "buyingMotivation": "Convenience and connection",
+      "hook": "Frame ride availability through a love-story premise.",
+      "proofShown": "Official description connects local love stories to local drivers; thumbnail shows a couple.",
+      "CTA": "Learn more",
+      "destination": "https://www.uber.com/",
+      "style": "Scripted narrative brand film",
+      "productUrl": "https://www.uber.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=CafQC20v8Kw",
+        "title": "In Good Time | Uber",
+        "publisher": "Uber",
+        "creator": "Mother / MJZ; director Michael Spiccia (production portfolio)",
+        "mediaUrl": "https://www.youtube.com/watch?v=CafQC20v8Kw",
+        "youtubeId": "CafQC20v8Kw",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/CafQC20v8Kw/hqdefault.jpg",
+        "mediaPublisher": "Uber",
+        "mediaPublisherUrl": "https://www.youtube.com/@Uber",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": [
+        "Production credits also appear at https://vimeo.com/1126369868. Full story was not watched in this research pass."
+      ]
+    },
+    {
+      "id": "services-uber-tired-dog",
+      "brand": "Uber",
+      "brandId": "uber",
+      "title": "Uber - There Are Drivers In Your Area: Tired Dog",
+      "category": "Local rides",
+      "audience": "People needing transport during an everyday outing",
+      "problem": "An outing may require an unplanned ride.",
+      "offer": "Uber local rides.",
+      "buyingMotivation": "Convenient backup transport",
+      "hook": "The title situates the service around a tired dog.",
+      "proofShown": "Agency video title verifies a Tired Dog spot; returned thumbnail is a generic Vimeo image and is omitted.",
+      "CTA": null,
+      "destination": "https://www.uber.com/",
+      "style": "Short scripted everyday vignette",
+      "productUrl": "https://www.uber.com/",
+      "source": {
+        "url": "https://vimeo.com/1132252717",
+        "title": "Uber - There Are Drivers In Your Area: Tired Dog",
+        "publisher": "Mother Family (Global)",
+        "creator": "Mother Family (Global)",
+        "mediaUrl": "https://vimeo.com/1132252717",
+        "youtubeId": null,
+        "vimeoId": "1132252717",
+        "thumbnailUrl": null,
+        "mediaPublisher": "Mother Family (Global)",
+        "mediaPublisherUrl": "https://vimeo.com/user215873997",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": false,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": [
+        "Only title, agency publisher and Vimeo metadata inspected. Scene details, CTA and exact service/ride type unknown; keep as research-only until media review."
+      ]
+    },
+    {
+      "id": "services-taskrabbit-sarah-henry",
+      "brand": "Taskrabbit",
+      "brandId": "taskrabbit",
+      "title": "When Life Happens: Meet Sarah and Henry",
+      "category": "Local household help",
+      "audience": "Households dealing with major life changes",
+      "problem": "Home projects add work during an already busy transition.",
+      "offer": "Book a Tasker for household projects.",
+      "buyingMotivation": "Relief and practical help",
+      "hook": "Named characters make a broad life-transition proposition personal.",
+      "proofShown": "Thumbnail shows two adults holding baby bedding in a home; brand campaign release describes support during life changes.",
+      "CTA": "Book a Tasker today",
+      "destination": "https://www.taskrabbit.com/",
+      "style": "Scripted life-stage narrative",
+      "productUrl": "https://www.taskrabbit.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=_HeGahp-TtY",
+        "title": "When Life Happens: Meet Sarah and Henry",
+        "publisher": "Taskrabbit",
+        "creator": null,
+        "mediaUrl": "https://www.youtube.com/watch?v=_HeGahp-TtY",
+        "youtubeId": "_HeGahp-TtY",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/_HeGahp-TtY/hqdefault.jpg",
+        "mediaPublisher": "Taskrabbit",
+        "mediaPublisherUrl": "https://www.youtube.com/@Taskrabbit",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": [
+        "Campaign context: https://www.taskrabbit.com/press/release/taskrabbit-tackles-the-messy-reality-of-lifes-chaotic-chapters-in-new-global-when-life-happens-campaign",
+        "No more specific plot, household identity or actual customer testimonial inferred from the thumbnail."
+      ]
+    },
+    {
+      "id": "services-taskrabbit-billy",
+      "brand": "Taskrabbit",
+      "brandId": "taskrabbit",
+      "title": "When Life Happens: Meet Billy",
+      "category": "Local household help",
+      "audience": "People facing home projects during life changes",
+      "problem": "Household work can become difficult to handle alone.",
+      "offer": "Book a Tasker for household projects.",
+      "buyingMotivation": "Time saved and relief",
+      "hook": "A named character anchors the When Life Happens campaign.",
+      "proofShown": "Thumbnail shows people in a living room with furnishings and scattered belongings; source description advertises home-project help.",
+      "CTA": "Book a Tasker today",
+      "destination": "https://www.taskrabbit.com/",
+      "style": "Scripted domestic problem/solution",
+      "productUrl": "https://www.taskrabbit.com/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=mDjfY5Fj7dM",
+        "title": "When Life Happens: Meet Billy",
+        "publisher": "Taskrabbit",
+        "creator": null,
+        "mediaUrl": "https://www.youtube.com/watch?v=mDjfY5Fj7dM",
+        "youtubeId": "mDjfY5Fj7dM",
+        "vimeoId": null,
+        "thumbnailUrl": "https://i.ytimg.com/vi/mDjfY5Fj7dM/hqdefault.jpg",
+        "mediaPublisher": "Taskrabbit",
+        "mediaPublisherUrl": "https://www.youtube.com/@Taskrabbit",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": [
+        "Campaign context: https://www.taskrabbit.com/press/release/taskrabbit-tackles-the-messy-reality-of-lifes-chaotic-chapters-in-new-global-when-life-happens-campaign",
+        "A breakup or move is not assigned to this specific film without full-video review."
+      ]
+    },
+    {
+      "id": "services-wise-gone-international",
+      "brand": "Wise",
+      "brandId": "wise",
+      "title": "Wise - Gone International - 30 (1)",
+      "category": "International personal money services",
+      "audience": "People sending or spending money across currencies",
+      "problem": "International payments can feel complicated.",
+      "offer": "Send and spend in different currencies.",
+      "buyingMotivation": "Convenience across borders",
+      "hook": "Turn an everyday payment into an exaggerated international experience.",
+      "proofShown": "Agency relationship page describes multi-currency sending; inspected thumbnail shows a colourful theatrical scene.",
+      "CTA": "Unknown; full video not inspected",
+      "destination": "https://wise.com/",
+      "style": "Surreal scripted international montage",
+      "productUrl": "https://wise.com/",
+      "source": {
+        "url": "https://aufi.com/projects/wise",
+        "title": "WISE x AUFI: Campaign, TV & OOH Creative Concepts by BIGSMALL.",
+        "publisher": "AUFI",
+        "creator": "BigSmall; director Kinopravda; editor Flaura Atkinson",
+        "mediaUrl": "https://vimeo.com/946209676",
+        "youtubeId": null,
+        "vimeoId": "946209676",
+        "thumbnailUrl": "https://i.vimeocdn.com/video/1852147198-da2f4d50fb6c8dafffaf82c20aa1ab8e5c60fae84734130bccb9021383f785ac-d_295x166?region=us",
+        "mediaPublisher": "NICK",
+        "mediaPublisherUrl": "https://vimeo.com/user124913140",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": [
+        "Vimeo upload is labelled NICK; its media ID is embedded on the primary AUFI campaign page. Publisher identity is not represented as the brand.",
+        "Supporting editor portfolio: https://www.edit.church/work/wise-tina-goes-international",
+        "No source character, music or scenes should be copied as reusable assets."
+      ]
+    },
+    {
+      "id": "services-wise-business-hero",
+      "brand": "Wise",
+      "brandId": "wise",
+      "title": "Wise Business / Hero Film",
+      "category": "International business account services",
+      "audience": "Small business owners managing international finances",
+      "problem": "Cross-border finance adds administrative stress.",
+      "offer": "Manage international business payments in one service.",
+      "buyingMotivation": "Less administration and clearer international payments",
+      "hook": "Dramatize workplace overload, then contrast it with calm.",
+      "proofShown": "Agency case study describes the tonal shift; thumbnail shows a person using the Wise dashboard on a laptop.",
+      "CTA": null,
+      "destination": "https://wise.com/gb/business/",
+      "style": "Scripted chaos-to-calm service demonstration",
+      "productUrl": "https://wise.com/",
+      "source": {
+        "url": "https://thedca.co/work/wise-business",
+        "title": "Wise Business by NUSA STUDIOS | Creative Work | DCA",
+        "publisher": "NUSA STUDIOS portfolio on DCA",
+        "creator": "NUSA STUDIOS",
+        "mediaUrl": "https://vimeo.com/1038671943",
+        "youtubeId": null,
+        "vimeoId": "1038671943",
+        "thumbnailUrl": "https://i.vimeocdn.com/video/1971963144-185fd5c8bed03e190bea7ecdbbd36a073da014a7b7d013599ada19c1e08c0816-d_295x166?region=us",
+        "mediaPublisher": "NUSA STUDIOS",
+        "mediaPublisherUrl": "https://vimeo.com/nusastudios",
+        "inspectionLevel": "Primary page/description, platform metadata and available thumbnail; full video not inspected.",
+        "thumbnailInspected": true,
+        "fullVideoInspected": false,
+        "readDate": "2026-12-14"
+      },
+      "matchingBasis": {
+        "category": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "audience": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "problem": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "buyingMotivation": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "hook": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "style": "Editorial interpretation of cited description and/or inspected thumbnail, not actual ad targeting or measured effectiveness.",
+        "offer": "Brand proposition from the cited source; not a guarantee or current promotion.",
+        "proofShown": "Only the explicitly described or thumbnail-visible evidence; no full-video verification.",
+        "CTA": "Description/page CTA if present; otherwise unknown.",
+        "destination": "Verified official product destination for relevance; exact paid-ad clickthrough not verified."
+      },
+      "evidence": {
+        "label": "Published brand campaign; winning performance unverified",
+        "winningVerified": false,
+        "activeStatus": null,
+        "liveSince": null,
+        "copiesRunning": null,
+        "spend": null,
+        "views": null,
+        "profitability": null,
+        "performanceResults": null,
+        "metaAdId": null
+      },
+      "notes": [
+        "The page lists nine additional proof-point videos, but their individual titles/media were not verified; not counted as separate entries."
+      ]
+    }
+  ],
+  "blockers": [
+    {
+      "brand": "Wise",
+      "needed": 2,
+      "reason": "Only two distinct suitable campaigns verified. Don T. Overpay is creator-first and excluded. Nine Business proof-point deliverables are named only as a count, without distinct inspected assets."
+    },
+    {
+      "brand": "Taskrabbit",
+      "needed": 2,
+      "reason": "Two distinct official narrative ads verified. Alternate agency uploads appear to duplicate those films. Other discoveries included creator-led work or tutorials, not verified distinct eligible ads."
+    }
+  ],
+  "excluded": [
+    {
+      "brand": "Wise",
+      "campaign": "Don T. Overpay",
+      "reason": "Explicitly creator-first/influencer-led campaign.",
+      "source": "https://www.mediapost.com/publications/article/410983/wise-offers-money-smarts-with-don-t-overpay.html?edition=140750"
+    },
+    {
+      "brand": "Uber",
+      "campaign": "Airport Dad creator collaborations",
+      "reason": "Creator interpretations excluded; do not confuse with separately produced scripted brand commercials.",
+      "source": "https://www.catherineleclair.com/uber"
+    }
+  ]
+}

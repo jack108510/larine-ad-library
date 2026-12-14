@@ -1,0 +1,1753 @@
+{
+  "schemaVersion": 1,
+  "researchedAt": "2026-12-14T19:26:05.994504+00:00",
+  "scope": "Five new physical-product/ecommerce brands; four primary brand-published campaign/product films each. Candidate references, not verified winning ads.",
+  "inspectionPolicy": "Only public primary pages, official upload metadata and exact thumbnails were inspected. Full videos were not watched. Field interpretations are explicitly separated from source observations.",
+  "metricsPolicy": "No active dates, copies, ad spend, sales, profitability, ROAS, view counts or winning status inferred. Upload dates are labelled separately.",
+  "brands": [
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "category": "Home & furniture",
+      "officialUrl": "https://www.ikea.com/",
+      "officialProductUrl": "https://www.ikea.com/us/en/cat/beds-bm003/",
+      "sourceTitle": "Beds - IKEA",
+      "observedFacts": [
+        "Official catalog sells bed frames and other household furnishings.",
+        "Official IKEA UK channel publishes the four listed films."
+      ],
+      "audienceInterpretation": "People furnishing, organizing or making shared living spaces more comfortable.",
+      "currentOfferPolicy": "Do not reuse present-day catalog discounts as offers in these historical films."
+    },
+    {
+      "id": "liquid-death",
+      "name": "Liquid Death",
+      "category": "Beverages",
+      "officialUrl": "https://liquiddeath.com/",
+      "officialProductUrl": "https://liquiddeath.com/collections/beverages",
+      "sourceTitle": "Beverages - Liquid Death",
+      "observedFacts": [
+        "Official navigation lists mountain water, sparkling drinks, iced tea and energy drinks.",
+        "The four films are published by Liquid Death’s own channel."
+      ],
+      "audienceInterpretation": "Drink buyers who enjoy irreverent humour and a nontraditional beverage identity.",
+      "currentOfferPolicy": "Product availability and historical flavor/nutrition descriptions require current product confirmation."
+    },
+    {
+      "id": "old-spice",
+      "name": "Old Spice",
+      "category": "Personal care",
+      "officialUrl": "https://oldspice.com/",
+      "officialProductUrl": "https://oldspice.com/shop-at-retailers/body/",
+      "sourceTitle": "BODY - Old Spice",
+      "observedFacts": [
+        "Official product catalog lists body wash and bar soap.",
+        "Official navigation directs buyers to retailers; the listed films are brand-published."
+      ],
+      "audienceInterpretation": "Body-care shoppers and people buying grooming products for someone else.",
+      "currentOfferPolicy": "No historical promotion, price or original ad destination is inferred from the current catalog."
+    },
+    {
+      "id": "dr-squatch",
+      "name": "Dr. Squatch",
+      "category": "Personal care",
+      "officialUrl": "https://www.drsquatch.com/",
+      "officialProductUrl": "https://www.drsquatch.com/collections/bar-soaps",
+      "sourceTitle": "Natural Bar Soap for Men - Dr. Squatch",
+      "observedFacts": [
+        "Official shop offers bar soaps, deodorants and other grooming products.",
+        "Raindrop’s own case-story page embeds the selected brand commercials and identifies its actor-led creative collaboration."
+      ],
+      "audienceInterpretation": "Men comparing their everyday grooming products with more distinctive scents and formats.",
+      "currentOfferPolicy": "Some older film-specific products or URLs may have changed or been discontinued."
+    },
+    {
+      "id": "who-gives-a-crap",
+      "name": "Who Gives A Crap",
+      "category": "Household essentials",
+      "officialUrl": "https://us.whogivesacrap.org/",
+      "officialProductUrl": "https://us.whogivesacrap.org/products/premium-100-bamboo-toilet-paper-double-length-rolls",
+      "sourceTitle": "100% Bamboo Toilet Paper - Who Gives A Crap USA",
+      "observedFacts": [
+        "Official shop sells bamboo toilet paper with one-time purchase and recurring-delivery options.",
+        "The brand states that it donates 50% of profits to water and sanitation nonprofits."
+      ],
+      "audienceInterpretation": "Households seeking convenient paper supplies and a purchase connected to an environmental/social mission.",
+      "currentOfferPolicy": "Limited editions in the films are historical releases, not a guarantee of present stock."
+    }
+  ],
+  "entries": [
+    {
+      "id": "youtube-EzMoLFE0bRQ",
+      "brandId": "ikea",
+      "brand": "IKEA",
+      "title": "IKEA - Hooray! To the Wonderful Everyday - TV Advert 60” #WonderfulEveryday",
+      "product": "Home furnishings",
+      "category": "Home & furniture",
+      "audience": "People making a family home more enjoyable",
+      "problem": "Ordinary small wins can feel unremarkable",
+      "offer": "Ideas and household products for everyday living",
+      "buyingMotivation": "Making routine home life feel worth celebrating",
+      "hook": "The title and description turn small family achievements into a reason for a large celebration.",
+      "proofShown": "Thumbnail shows a family interior; the description identifies a family celebration, not a product-performance test.",
+      "style": "Celebration montage",
+      "officialProductUrl": "https://www.ikea.com/us/en/cat/beds-bm003/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=EzMoLFE0bRQ",
+        "title": "IKEA - Hooray! To the Wonderful Everyday - TV Advert 60” #WonderfulEveryday",
+        "publisher": "IKEA UK",
+        "publisherUrl": "https://www.youtube.com/@ikeauk",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "EzMoLFE0bRQ",
+        "watchUrl": "https://www.youtube.com/watch?v=EzMoLFE0bRQ",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/EzMoLFE0bRQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/EzMoLFE0bRQ/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 60,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2020-01-20",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Explore IKEA’s everyday-home ideas",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "http://www.ikea.co.uk/ie",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "creator": {
+        "director": "Patrick Daughters",
+        "basis": "Credited in the official upload description."
+      }
+    },
+    {
+      "id": "youtube-nZ7flk1Kv5w",
+      "brandId": "ikea",
+      "brand": "IKEA",
+      "title": "IKEA - The Nightclub - TV Advert 20” #WonderfulEveryday",
+      "product": "Beds and bedding",
+      "category": "Home & furniture",
+      "audience": "People furnishing bedrooms and reconsidering their bedtime routine",
+      "problem": "Nightlife and waking activity crowd out attention to sleep",
+      "offer": "Sleep-oriented home furnishing ideas",
+      "buyingMotivation": "Comfort and a more appealing bedtime ritual",
+      "hook": "The nightclub title and vivid night-time image frame sleep like a special night out.",
+      "proofShown": "Thumbnail supplies a neon theatrical setting; the official description connects the campaign to sleep.",
+      "style": "Surreal scene",
+      "officialProductUrl": "https://www.ikea.com/us/en/cat/beds-bm003/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=nZ7flk1Kv5w",
+        "title": "IKEA - The Nightclub - TV Advert 20” #WonderfulEveryday",
+        "publisher": "IKEA UK",
+        "publisherUrl": "https://www.youtube.com/@ikeauk",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "nZ7flk1Kv5w",
+        "watchUrl": "https://www.youtube.com/watch?v=nZ7flk1Kv5w",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/nZ7flk1Kv5w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nZ7flk1Kv5w/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 20,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2019-01-15",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Explore IKEA’s sleep/home ideas",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "http://www.ikea.co.uk/wonderfuleveryday",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "creator": {
+        "director": "Juan Cabral",
+        "basis": "Credited in the official upload description."
+      }
+    },
+    {
+      "id": "youtube-wGgcYNlH02g",
+      "brandId": "ikea",
+      "brand": "IKEA",
+      "title": "IKEA – Every home should be a haven - TV Advert 60 #WonderfulEveryday",
+      "product": "Home furnishings",
+      "category": "Home & furniture",
+      "audience": "Households seeking a home that feels restful and protected",
+      "problem": "Work and everyday stresses intrude on home life",
+      "offer": "Home-furnishing ideas positioned around comfort",
+      "buyingMotivation": "Feeling safe and at ease at home",
+      "hook": "Two oversized teddy-bear figures stand outside a home in the thumbnail; the description frames home as a refuge.",
+      "proofShown": "The image establishes fictional characters and a domestic setting, not measured wellbeing outcomes.",
+      "style": "Mascot-led scene",
+      "officialProductUrl": "https://www.ikea.com/us/en/cat/beds-bm003/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=wGgcYNlH02g",
+        "title": "IKEA – Every home should be a haven - TV Advert 60 #WonderfulEveryday",
+        "publisher": "IKEA UK",
+        "publisherUrl": "https://www.youtube.com/@ikeauk",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "wGgcYNlH02g",
+        "watchUrl": "https://www.youtube.com/watch?v=wGgcYNlH02g",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/wGgcYNlH02g",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wGgcYNlH02g/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 60,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2021-10-04",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Explore IKEA home ideas",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "http://www.ikea.co.uk",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "creator": {
+        "director": "Tom Noakes",
+        "basis": "Credited in the official upload description."
+      }
+    },
+    {
+      "id": "youtube-dza3pGPioQU",
+      "brandId": "ikea",
+      "brand": "IKEA",
+      "title": "BESTÅ FELT drawer divider",
+      "product": "BESTÅ FELT drawer divider",
+      "category": "Home & organization",
+      "audience": "People organizing remote controls and living-room storage",
+      "problem": "Small everyday items become hard to find",
+      "offer": "A named drawer-divider product",
+      "buyingMotivation": "Convenient organization in an existing room",
+      "hook": "An overhead drawer view makes the organization job concrete.",
+      "proofShown": "The thumbnail visibly shows divided storage with remotes and media cases.",
+      "style": "Product demonstration",
+      "officialProductUrl": "https://www.ikea.com/us/en/cat/beds-bm003/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=dza3pGPioQU",
+        "title": "BESTÅ FELT drawer divider",
+        "publisher": "IKEA UK",
+        "publisherUrl": "https://www.youtube.com/@ikeauk",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "dza3pGPioQU",
+        "watchUrl": "https://www.youtube.com/watch?v=dza3pGPioQU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/dza3pGPioQU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/dza3pGPioQU/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 15,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2016-01-15",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Explore storage ideas",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "http://www.ikea.co.uk/wonderfuleveryday",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "creator": {
+        "directors": [
+          "Tom Kingsley",
+          "Chris Bristow"
+        ],
+        "basis": "Credited in the official upload description."
+      },
+      "notes": [
+        "Historical named product; current exact-product availability was not verified."
+      ]
+    },
+    {
+      "id": "youtube-jqtWWWhIMas",
+      "brandId": "liquid-death",
+      "brand": "Liquid Death",
+      "title": "Liquid Death ‘Safe For Work’ Big Game Commercial",
+      "product": "Water, sparkling drinks and iced tea",
+      "category": "Beverages",
+      "audience": "Adults who want a non-alcoholic canned drink with irreverent presentation",
+      "problem": "A wholesome drink can feel socially dull",
+      "offer": "The beverage range; no price offer verified",
+      "buyingMotivation": "Identity and participation in social occasions",
+      "hook": "A professional medical setting contrasts with the provocative brand and the safe-for-work title.",
+      "proofShown": "The thumbnail shows a scripted medical scene and the can; it is not clinical evidence.",
+      "style": "Workplace parody",
+      "officialProductUrl": "https://liquiddeath.com/collections/beverages",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=jqtWWWhIMas",
+        "title": "Liquid Death ‘Safe For Work’ Big Game Commercial",
+        "publisher": "Liquid Death",
+        "publisherUrl": "https://www.youtube.com/@liquiddeath2793",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "jqtWWWhIMas",
+        "watchUrl": "https://www.youtube.com/watch?v=jqtWWWhIMas",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/jqtWWWhIMas",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jqtWWWhIMas/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 30,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2025-02-09",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Learn about the drinks",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "https://bit.ly/4jLAyvh",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      }
+    },
+    {
+      "id": "youtube-qQwt4rzmVxY",
+      "brandId": "liquid-death",
+      "brand": "Liquid Death",
+      "title": "Liquid Death Big Game Commercial With Kids Hydrating at a Party",
+      "product": "Mountain water",
+      "category": "Beverages",
+      "audience": "Households and partygoers considering canned water",
+      "problem": "Water lacks the visual excitement associated with party drinks",
+      "offer": "Canned mountain water",
+      "buyingMotivation": "Social fun and hydration as a familiar ritual",
+      "hook": "The official title puts children at a party with tall cans, creating an intentional category mismatch.",
+      "proofShown": "The thumbnail shows a child holding a can; the description identifies the product as water.",
+      "style": "Expectation reversal",
+      "officialProductUrl": "https://liquiddeath.com/collections/beverages",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=qQwt4rzmVxY",
+        "title": "Liquid Death Big Game Commercial With Kids Hydrating at a Party",
+        "publisher": "Liquid Death",
+        "publisherUrl": "https://www.youtube.com/@liquiddeath2793",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "qQwt4rzmVxY",
+        "watchUrl": "https://www.youtube.com/watch?v=qQwt4rzmVxY",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/qQwt4rzmVxY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/qQwt4rzmVxY/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 30,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2022-02-13",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Explore Liquid Death water",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "http://www.liquiddeath.com",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      }
+    },
+    {
+      "id": "youtube-5rYmWVGrDgs",
+      "brandId": "liquid-death",
+      "brand": "Liquid Death",
+      "title": "Chest Blaster Commercial by Liquid Death",
+      "product": "Chest Blaster promotional device / water campaign",
+      "category": "Beverages",
+      "audience": "People who enjoy absurd fitness-product humour",
+      "problem": "An intentionally exaggerated exercise-device premise",
+      "offer": "A novelty promotional concept; no current sale verified",
+      "buyingMotivation": "Entertainment and brand participation",
+      "hook": "The thumbnail presents a can-based apparatus as a serious-looking workout challenge.",
+      "proofShown": "Visible apparatus and a challenge framing; no fitness benefit or record is independently validated.",
+      "style": "Infomercial parody",
+      "officialProductUrl": "https://liquiddeath.com/collections/beverages",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=5rYmWVGrDgs",
+        "title": "Chest Blaster Commercial by Liquid Death",
+        "publisher": "Liquid Death",
+        "publisherUrl": "https://www.youtube.com/@liquiddeath2793",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "5rYmWVGrDgs",
+        "watchUrl": "https://www.youtube.com/watch?v=5rYmWVGrDgs",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/5rYmWVGrDgs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/5rYmWVGrDgs/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 53,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2023-10-17",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Visit the campaign page",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "http://liquiddeath.com/chestblaster",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "notes": [
+        "Treat the promotional device and challenge as parody; do not reuse any numeric claim as factual proof."
+      ]
+    },
+    {
+      "id": "youtube-cXdZpsf5BI8",
+      "brandId": "liquid-death",
+      "brand": "Liquid Death",
+      "title": "Liquid Death Iced Tea - Your Grandma’s Energy Drink",
+      "product": "Iced tea",
+      "category": "Beverages",
+      "audience": "Iced-tea buyers open to a less conventional product identity",
+      "problem": "A new iced tea needs a memorable point of difference",
+      "offer": "The upload introduces three iced-tea flavors",
+      "buyingMotivation": "Novelty and a familiar drink in a distinctive brand world",
+      "hook": "An older performer appears beside the tea range, contrasting the title’s energy-drink framing.",
+      "proofShown": "The thumbnail shows the product lineup; nutrition statements in the description are historical brand claims, not independently tested.",
+      "style": "Unexpected persona",
+      "officialProductUrl": "https://liquiddeath.com/collections/beverages",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=cXdZpsf5BI8",
+        "title": "Liquid Death Iced Tea - Your Grandma’s Energy Drink",
+        "publisher": "Liquid Death",
+        "publisherUrl": "https://www.youtube.com/@liquiddeath2793",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "cXdZpsf5BI8",
+        "watchUrl": "https://www.youtube.com/watch?v=cXdZpsf5BI8",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/cXdZpsf5BI8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cXdZpsf5BI8/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 79,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2023-03-01",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Try the iced tea on Amazon",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "https://amzn.to/3IRX319",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "creator": {
+        "director": "Jeff Tremaine",
+        "basis": "Credited in the official upload description."
+      }
+    },
+    {
+      "id": "youtube-owGykVbfgUE",
+      "brandId": "old-spice",
+      "brand": "Old Spice",
+      "title": "Old Spice | The Man Your Man Could Smell Like",
+      "product": "Body wash",
+      "category": "Personal care",
+      "audience": "Body-wash buyers and partners shopping for them",
+      "problem": "Body wash can be an undifferentiated routine purchase",
+      "offer": "Old Spice body wash; no sale verified",
+      "buyingMotivation": "Scent and a playful aspirational identity",
+      "hook": "A directly addressed bathroom spokesperson anchors an exaggerated aspirational premise.",
+      "proofShown": "The thumbnail shows a scripted spokesperson; it provides no product performance measurement.",
+      "style": "Surreal spokesperson",
+      "officialProductUrl": "https://oldspice.com/shop-at-retailers/body/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=owGykVbfgUE",
+        "title": "Old Spice | The Man Your Man Could Smell Like",
+        "publisher": "Old Spice",
+        "publisherUrl": "https://www.youtube.com/@oldspice",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "owGykVbfgUE",
+        "watchUrl": "https://www.youtube.com/watch?v=owGykVbfgUE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/owGykVbfgUE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/owGykVbfgUE/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 32,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2010-02-05",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "destination": {
+        "url": "https://oldspice.com/shop-at-retailers/body/",
+        "basis": "Current official product/category page for business matching; not asserted to be the original ad click destination."
+      }
+    },
+    {
+      "id": "youtube-uLTIowBF0kE",
+      "brandId": "old-spice",
+      "brand": "Old Spice",
+      "title": "Old Spice | Questions",
+      "product": "Body wash",
+      "category": "Personal care",
+      "audience": "Body-wash shoppers and partners",
+      "problem": "The category needs a distinctive reason to be remembered",
+      "offer": "Old Spice body wash; no sale verified",
+      "buyingMotivation": "Scent and playful self-presentation",
+      "hook": "A spokesperson holds the product against a beach setting while the description poses a provocative question.",
+      "proofShown": "Visible product and performer only; the full scene transitions were not watched.",
+      "style": "Direct-address escalation",
+      "officialProductUrl": "https://oldspice.com/shop-at-retailers/body/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=uLTIowBF0kE",
+        "title": "Old Spice | Questions",
+        "publisher": "Old Spice",
+        "publisherUrl": "https://www.youtube.com/@oldspice",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "uLTIowBF0kE",
+        "watchUrl": "https://www.youtube.com/watch?v=uLTIowBF0kE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/uLTIowBF0kE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uLTIowBF0kE/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 32,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2010-06-29",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Visit the brand on Facebook",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "http://www.facebook.com/OldSpice",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      }
+    },
+    {
+      "id": "youtube-poMDjgrRSMQ",
+      "brandId": "old-spice",
+      "brand": "Old Spice",
+      "title": "Mom Song :30: The End of Adolescents | Old Spice",
+      "product": "Body spray / grooming range",
+      "category": "Personal care",
+      "audience": "People navigating an adult grooming routine",
+      "problem": "Moving beyond a youthful personal-care identity",
+      "offer": "A grooming proposition; exact product variant not verified",
+      "buyingMotivation": "Self-expression and growing independence",
+      "hook": "An acted mother character and musical title frame a life-stage transition.",
+      "proofShown": "Thumbnail and short brand description only; lyrics and full musical execution were not inspected.",
+      "style": "Musical character scene",
+      "officialProductUrl": "https://oldspice.com/shop-at-retailers/body/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=poMDjgrRSMQ",
+        "title": "Mom Song :30: The End of Adolescents | Old Spice",
+        "publisher": "Old Spice",
+        "publisherUrl": "https://www.youtube.com/@oldspice",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "poMDjgrRSMQ",
+        "watchUrl": "https://www.youtube.com/watch?v=poMDjgrRSMQ",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/poMDjgrRSMQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/poMDjgrRSMQ/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 30,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2026-02-13",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "destination": {
+        "url": "https://oldspice.com/shop-at-retailers/body/",
+        "basis": "Current official product/category page for business matching; not asserted to be the original ad click destination."
+      },
+      "notes": [
+        "No lyrics or melody are transcribed; the musical label is based on the official title."
+      ]
+    },
+    {
+      "id": "youtube-j3P5YaPD20U",
+      "brandId": "old-spice",
+      "brand": "Old Spice",
+      "title": "Tub Time | Old Spice Super Hydration Body Wash",
+      "product": "Gentleman’s Super Hydration Body Wash",
+      "category": "Personal care",
+      "audience": "Household body-wash buyers",
+      "problem": "Two people want the same shower product",
+      "offer": "A named body-wash range; no priced offer verified",
+      "buyingMotivation": "Enjoyable routine and scent",
+      "hook": "A performer in a bathtub holding the product supports the description’s household-sharing joke.",
+      "proofShown": "Product visible in the thumbnail; moisturization efficacy was not tested.",
+      "style": "Domestic comedy",
+      "officialProductUrl": "https://oldspice.com/shop-at-retailers/body/",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=j3P5YaPD20U",
+        "title": "Tub Time | Old Spice Super Hydration Body Wash",
+        "publisher": "Old Spice",
+        "publisherUrl": "https://www.youtube.com/@oldspice",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "j3P5YaPD20U",
+        "watchUrl": "https://www.youtube.com/watch?v=j3P5YaPD20U",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/j3P5YaPD20U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/j3P5YaPD20U/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 15,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2024-02-02",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "destination": {
+        "url": "https://oldspice.com/shop-at-retailers/body/",
+        "basis": "Current official product/category page for business matching; not asserted to be the original ad click destination."
+      },
+      "notes": [
+        "Scripted brand-commercial scene, not a claim of independent actor endorsement."
+      ]
+    },
+    {
+      "id": "youtube-cjEK7qQKRDY",
+      "brandId": "dr-squatch",
+      "brand": "Dr. Squatch",
+      "title": "Dr. Squatch - Natural Soap for Men",
+      "product": "Bar soap",
+      "category": "Personal care",
+      "audience": "Men comparing their everyday soap with specialty bars",
+      "problem": "A generic shower routine feels interchangeable",
+      "offer": "Men’s bar soap",
+      "buyingMotivation": "Scent variety and a more enjoyable grooming ritual",
+      "hook": "A scripted outdoor spokesperson addresses a male consumer directly.",
+      "proofShown": "Thumbnail shows two performers; full ingredient or efficacy claims were not inspected.",
+      "style": "Comic spokesperson pitch",
+      "officialProductUrl": "https://www.drsquatch.com/collections/bar-soaps",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=cjEK7qQKRDY",
+        "title": "Dr. Squatch - Natural Soap for Men",
+        "publisher": "Dr. Squatch",
+        "publisherUrl": "https://www.youtube.com/@DrSquatch",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "cjEK7qQKRDY",
+        "watchUrl": "https://www.youtube.com/watch?v=cjEK7qQKRDY",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/cjEK7qQKRDY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cjEK7qQKRDY/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 190,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2018-05-21",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Visit Dr. Squatch",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "http://drsquatch.com",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "creator": {
+        "writerAndPerformer": "James Schrader",
+        "agency": "Raindrop",
+        "basis": "Writer/performer credited in the official description; agency publishes the exact embed."
+      },
+      "additionalPrimarySources": [
+        {
+          "url": "https://raindrop.agency/dr-squatch/",
+          "title": "The Dr. Squatch Case Story",
+          "publisher": "Raindrop",
+          "basis": "The agency’s own portfolio embeds this exact upload; portfolio text identifies its actor-led collaboration."
+        }
+      ]
+    },
+    {
+      "id": "youtube-unFxhCZC9Nk",
+      "brandId": "dr-squatch",
+      "brand": "Dr. Squatch",
+      "title": "Dr. Squatch Natural Deodorant For Men",
+      "product": "Natural deodorant",
+      "category": "Personal care",
+      "audience": "Men considering a different deodorant format or scent",
+      "problem": "The underarm routine needs a product choice",
+      "offer": "The historical description introduces three named deodorant scents",
+      "buyingMotivation": "Scent and personal-care preference",
+      "hook": "A close-up comic character gives a familiar body-care problem a playful face.",
+      "proofShown": "Thumbnail and product description only; odor-control efficacy is not established.",
+      "style": "Comic spokesperson pitch",
+      "officialProductUrl": "https://www.drsquatch.com/collections/bar-soaps",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=unFxhCZC9Nk",
+        "title": "Dr. Squatch Natural Deodorant For Men",
+        "publisher": "Dr. Squatch",
+        "publisherUrl": "https://www.youtube.com/@DrSquatch",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "unFxhCZC9Nk",
+        "watchUrl": "https://www.youtube.com/watch?v=unFxhCZC9Nk",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/unFxhCZC9Nk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/unFxhCZC9Nk/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 189,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2020-11-19",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Shop the deodorant range",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "https://drsquatch.com/collections/deodorant",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "creator": {
+        "agency": "Raindrop",
+        "basis": "Primary agency portfolio embeds this exact upload."
+      },
+      "additionalPrimarySources": [
+        {
+          "url": "https://raindrop.agency/dr-squatch/",
+          "title": "The Dr. Squatch Case Story",
+          "publisher": "Raindrop",
+          "basis": "The agency’s own portfolio embeds this exact upload; portfolio text identifies its actor-led collaboration."
+        }
+      ]
+    },
+    {
+      "id": "youtube-U3xz1-KPrXA",
+      "brandId": "dr-squatch",
+      "brand": "Dr. Squatch",
+      "title": "Dr Squatch Natural Toothpaste for Men",
+      "product": "Natural toothpaste",
+      "category": "Personal care",
+      "audience": "Men considering branded oral-care products",
+      "problem": "Toothpaste is a routine, easily overlooked purchase",
+      "offer": "A named toothpaste product; current exact availability unverified",
+      "buyingMotivation": "Making a routine purchase feel more considered",
+      "hook": "The familiar outdoor spokesperson introduces an oral-care product in the official title and description.",
+      "proofShown": "Thumbnail shows the spokesperson; no dental outcome, ingredient claim or demonstration was verified.",
+      "style": "Comic product explanation",
+      "officialProductUrl": "https://www.drsquatch.com/collections/bar-soaps",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=U3xz1-KPrXA",
+        "title": "Dr Squatch Natural Toothpaste for Men",
+        "publisher": "Dr. Squatch",
+        "publisherUrl": "https://www.youtube.com/@DrSquatch",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "U3xz1-KPrXA",
+        "watchUrl": "https://www.youtube.com/watch?v=U3xz1-KPrXA",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/U3xz1-KPrXA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/U3xz1-KPrXA/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 148,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2020-07-31",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Shop the toothpaste",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "https://drsquatch.com/products/toothpaste",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "creator": {
+        "agency": "Raindrop",
+        "basis": "Primary agency portfolio embeds this exact upload."
+      },
+      "additionalPrimarySources": [
+        {
+          "url": "https://raindrop.agency/dr-squatch/",
+          "title": "The Dr. Squatch Case Story",
+          "publisher": "Raindrop",
+          "basis": "The agency’s own portfolio embeds this exact upload; portfolio text identifies its actor-led collaboration."
+        }
+      ]
+    },
+    {
+      "id": "youtube-eRIbF34yusY",
+      "brandId": "dr-squatch",
+      "brand": "Dr. Squatch",
+      "title": "Dr. Squatch Bay Rum Candle",
+      "product": "Bay Rum Candle",
+      "category": "Home fragrance",
+      "audience": "People buying fragrance for their living space",
+      "problem": "The home atmosphere needs a more distinctive scent",
+      "offer": "A historical candle launch; current availability unverified",
+      "buyingMotivation": "Relaxation and a different home atmosphere",
+      "hook": "A labelled multi-person bathtub tableau creates an unexpected scene around the fragrance product.",
+      "proofShown": "Thumbnail provides a comic scene; the description supplies a scent proposition, not measured effects.",
+      "style": "Social scene comedy",
+      "officialProductUrl": "https://www.drsquatch.com/collections/bar-soaps",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=eRIbF34yusY",
+        "title": "Dr. Squatch Bay Rum Candle",
+        "publisher": "Dr. Squatch",
+        "publisherUrl": "https://www.youtube.com/@DrSquatch",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "eRIbF34yusY",
+        "watchUrl": "https://www.youtube.com/watch?v=eRIbF34yusY",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/eRIbF34yusY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/eRIbF34yusY/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 34,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2019-08-29",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Visit the historical product page",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "https://drsquatch.com/shop/product/2338127926",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "creator": {
+        "agency": "Raindrop",
+        "basis": "Primary agency portfolio embeds this exact upload."
+      },
+      "additionalPrimarySources": [
+        {
+          "url": "https://raindrop.agency/dr-squatch/",
+          "title": "The Dr. Squatch Case Story",
+          "publisher": "Raindrop",
+          "basis": "The agency’s own portfolio embeds this exact upload; portfolio text identifies its actor-led collaboration."
+        }
+      ],
+      "notes": [
+        "The actor-led scene is staged brand comedy; not an independent customer testimonial."
+      ]
+    },
+    {
+      "id": "youtube-nTWN2wS04IE",
+      "brandId": "who-gives-a-crap",
+      "brand": "Who Gives A Crap",
+      "title": "The Parks Edition: An Adventure on Every Roll",
+      "product": "Parks Edition bamboo toilet paper",
+      "category": "Household essentials",
+      "audience": "Households attracted to illustrated packaging and outdoor themes",
+      "problem": "A routine paper purchase feels disconnected from the buyer’s interests",
+      "offer": "A historical Parks Project limited edition",
+      "buyingMotivation": "Packaging enjoyment and affinity with national parks",
+      "hook": "An adventure-themed product title places an ordinary bathroom item in a larger imaginative world.",
+      "proofShown": "Thumbnail shows a staged interior; the primary description identifies the park-themed wrappers.",
+      "style": "Product-world narrative",
+      "officialProductUrl": "https://us.whogivesacrap.org/products/premium-100-bamboo-toilet-paper-double-length-rolls",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=nTWN2wS04IE",
+        "title": "The Parks Edition: An Adventure on Every Roll",
+        "publisher": "Who Gives A Crap",
+        "publisherUrl": "https://www.youtube.com/@WhoGivesACrapTP",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "nTWN2wS04IE",
+        "watchUrl": "https://www.youtube.com/watch?v=nTWN2wS04IE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/nTWN2wS04IE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nTWN2wS04IE/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 30,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2026-08-10",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Explore the limited edition",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "https://www.whogivesacrap.org",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "notes": [
+        "Limited-edition availability and environmental claims require current verification; no present stock is asserted."
+      ]
+    },
+    {
+      "id": "youtube-btaTyuC0lx4",
+      "brandId": "who-gives-a-crap",
+      "brand": "Who Gives A Crap",
+      "title": "Dive into the Splash Limited Edition",
+      "product": "Splash Edition toilet paper",
+      "category": "Household essentials",
+      "audience": "Households interested in playful packaging and a social mission",
+      "problem": "A practical household purchase can lack a memorable story",
+      "offer": "A historical water-themed limited edition",
+      "buyingMotivation": "Playful design and alignment with the brand mission",
+      "hook": "A mermaid-like fictional persona appears beside the product in the official thumbnail.",
+      "proofShown": "The thumbnail shows character and product; donation/impact statements remain brand statements, not ad-performance evidence.",
+      "style": "Fantasy character scene",
+      "officialProductUrl": "https://us.whogivesacrap.org/products/premium-100-bamboo-toilet-paper-double-length-rolls",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=btaTyuC0lx4",
+        "title": "Dive into the Splash Limited Edition",
+        "publisher": "Who Gives A Crap",
+        "publisherUrl": "https://www.youtube.com/@WhoGivesACrapTP",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "btaTyuC0lx4",
+        "watchUrl": "https://www.youtube.com/watch?v=btaTyuC0lx4",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/btaTyuC0lx4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/btaTyuC0lx4/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 30,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2026-05-20",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Explore the limited edition",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "https://www.whogivesacrap.org",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      }
+    },
+    {
+      "id": "youtube-x-BnmJ3cJkA",
+      "brandId": "who-gives-a-crap",
+      "brand": "Who Gives A Crap",
+      "title": "The Dream Limited Edition Toilet Paper",
+      "product": "Dream Edition toilet paper",
+      "category": "Household essentials",
+      "audience": "Households interested in illustrated glow-in-the-dark wrappers",
+      "problem": "A night-time bathroom routine can feel uninviting",
+      "offer": "A historical glow-in-the-dark wrapper edition",
+      "buyingMotivation": "Novelty, design enjoyment and a social mission",
+      "hook": "A dark bathroom setting and a bright wrapper turn product packaging into the focal point.",
+      "proofShown": "The thumbnail shows luminous packaging; the brand’s own release retrospective describes the wrapper feature.",
+      "style": "Night-time product reveal",
+      "officialProductUrl": "https://us.whogivesacrap.org/products/premium-100-bamboo-toilet-paper-double-length-rolls",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=x-BnmJ3cJkA",
+        "title": "The Dream Limited Edition Toilet Paper",
+        "publisher": "Who Gives A Crap",
+        "publisherUrl": "https://www.youtube.com/@WhoGivesACrapTP",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "x-BnmJ3cJkA",
+        "watchUrl": "https://www.youtube.com/watch?v=x-BnmJ3cJkA",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/x-BnmJ3cJkA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/x-BnmJ3cJkA/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 73,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2025-06-24",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Shop the historical edition",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "https://cr.app/6IhPp",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      },
+      "additionalPrimarySources": [
+        {
+          "url": "https://blog.whogivesacrap.org/home/limited-edition-toilet-paper",
+          "title": "Limited Edition Toilet Paper: A Look Back at Who Gives A Crap’s Favourite Releases",
+          "publisher": "Who Gives A Crap",
+          "basis": "The brand’s retrospective describes the Dream Edition."
+        }
+      ]
+    },
+    {
+      "id": "youtube-3IaSv8z0PnM",
+      "brandId": "who-gives-a-crap",
+      "brand": "Who Gives A Crap",
+      "title": "Uncrap The World With Who Gives A Crap",
+      "product": "Recycled or bamboo toilet paper",
+      "category": "Household essentials",
+      "audience": "Households choosing how to buy recurring paper supplies",
+      "problem": "A necessary household purchase is disconnected from environmental and sanitation concerns",
+      "offer": "Recycled or bamboo rolls offered by the brand",
+      "buyingMotivation": "Connecting a regular purchase with a mission",
+      "hook": "A single wrapped roll and a concise mission-led title focus attention on the product choice.",
+      "proofShown": "Thumbnail shows the wrapped roll; environmental and donation statements are brand claims, not verified campaign results.",
+      "style": "Mission-led product pitch",
+      "officialProductUrl": "https://us.whogivesacrap.org/products/premium-100-bamboo-toilet-paper-double-length-rolls",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=3IaSv8z0PnM",
+        "title": "Uncrap The World With Who Gives A Crap",
+        "publisher": "Who Gives A Crap",
+        "publisherUrl": "https://www.youtube.com/@WhoGivesACrapTP",
+        "type": "official_brand_youtube_upload",
+        "verification": "YouTube public oEmbed metadata matches the brand publisher; full public upload metadata and thumbnail also retrieved."
+      },
+      "media": {
+        "type": "youtube",
+        "youtubeId": "3IaSv8z0PnM",
+        "watchUrl": "https://www.youtube.com/watch?v=3IaSv8z0PnM",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/3IaSv8z0PnM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3IaSv8z0PnM/hqdefault.jpg",
+        "thumbnailWidth": 480,
+        "thumbnailHeight": 360,
+        "thumbnailVerified": true,
+        "durationSeconds": 30,
+        "playbackVerified": false
+      },
+      "inspection": {
+        "pageText": true,
+        "uploadMetadata": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false,
+        "method": "Primary upload title/description and public metadata; visual inspection of the exact official thumbnail in a contact sheet. No full-video playback or transcript analysis."
+      },
+      "matchingFieldBasis": {
+        "category": "editorial grouping grounded in the official product catalog",
+        "audience": "interpretation; no verified targeting data",
+        "problem": "interpretation of the upload description and thumbnail",
+        "offer": "observed product proposition, not a verified current sale",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "interpretation based on title/description/thumbnail, not verified opening seconds",
+        "proofShown": "limited to thumbnail and explicit primary description; no product efficacy established",
+        "style": "provisional editorial label; full motion/pacing not inspected"
+      },
+      "evidence": {
+        "status": "published_brand_campaign",
+        "winningStatus": "unverified",
+        "note": "Publication by the brand establishes a real reference, not effectiveness, active delivery or profitability. No copies, spend, ROAS, conversion, view-count or current-active claims are recorded."
+      },
+      "eligibility": {
+        "brandRun": true,
+        "influencerEndorsement": false,
+        "basis": "Official brand commercial/product-launch film. People depicted are treated as scripted performers or fictional personas, not independent customer endorsements."
+      },
+      "unknowns": [
+        "Current paid-ad status and ad start date",
+        "Copies running, spend and profitability",
+        "Full-video wording, opening timing and end-card CTA unless explicitly stated below",
+        "Current availability and terms of historical offers"
+      ],
+      "uploadDate": "2023-05-01",
+      "dateMeaning": "YouTube upload metadata only; not an ad-live date.",
+      "CTA": {
+        "text": "Shop the toilet-paper range",
+        "basis": "The primary upload description explicitly invites this action; paraphrased."
+      },
+      "destination": {
+        "url": "https://whogivesacrap.org/shop",
+        "basis": "URL present in the primary upload description; current redirect/destination availability not verified."
+      }
+    }
+  ],
+  "blockers": [
+    "No exact Meta Ad Library IDs captured in this independent research pass.",
+    "YouTube embed playback and original redirect destinations were not tested.",
+    "Most style/hook/audience fields need full-video review before being treated as an observed breakdown.",
+    "Historical offers, product variants and promotional URLs may be obsolete."
+  ]
+}

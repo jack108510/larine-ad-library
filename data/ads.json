@@ -823,6 +823,2607 @@
       "publication": {
         "status": "published"
       }
+    },
+    {
+      "id": "1999294437692920",
+      "slug": "ikea-1999294437692920",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Static service scene with delivery boxes",
+      "brand": "IKEA",
+      "page": "IKEA",
+      "angle": "Convenience",
+      "format": "Image",
+      "start": "2026-11-02",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1999294437692920",
+      "media": {
+        "src": "posters/expansion-1999294437692920.jpg",
+        "poster": "posters/expansion-1999294437692920.jpg",
+        "width": 450,
+        "height": 600
+      },
+      "reference": {
+        "product": "IKEA",
+        "buyer": "People planning household purchases",
+        "problem": "Transporting home purchases is inconvenient",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Home & furniture",
+        "audience": "People planning household purchases",
+        "problem": "Transporting home purchases is inconvenient",
+        "offer": "Delivery and collection services",
+        "buyingMotivation": "Shopping with less logistical effort",
+        "hook": "A room full of delivery boxes frames the convenience of click-and-collect.",
+        "proofShown": "Image shows branded boxes in a home; no delivery-time test is shown.",
+        "CTA": "Learn More",
+        "destination": "https://www.ikea.com/us/en/campaigns/ease-and-convenience-pub7f4f9da0/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the convenience mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1119227083910307",
+      "slug": "ikea-1119227083910307",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Styled product-in-room photograph",
+      "brand": "IKEA",
+      "page": "IKEA",
+      "angle": "Small-space utility",
+      "format": "Image",
+      "start": "2026-10-20",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1119227083910307",
+      "media": {
+        "src": "posters/expansion-1119227083910307.jpg",
+        "poster": "posters/expansion-1119227083910307.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "IKEA",
+        "buyer": "People furnishing a small living space",
+        "problem": "A compact work surface is missing",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Home & furniture",
+        "audience": "People furnishing a small living space",
+        "problem": "A compact work surface is missing",
+        "offer": "A named VITTSJ\u00d6 laptop stand",
+        "buyingMotivation": "Practical improvement without a full room redesign",
+        "hook": "A compact table beside a sofa connects the product to a concrete use case.",
+        "proofShown": "Visible stand, laptop and room styling; no numerical product-performance proof.",
+        "CTA": "Shop Now",
+        "destination": "https://www.ikea.com/us/en/p/vittsjoe-laptop-stand-black-brown-glass-00250249/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the small-space utility mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1881889356124209",
+      "slug": "ikea-1881889356124209",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Safety-message product scenario",
+      "brand": "IKEA",
+      "page": "IKEA",
+      "angle": "Home safety",
+      "format": "Image",
+      "start": "2026-09-01",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1881889356124209",
+      "media": {
+        "src": "posters/expansion-1881889356124209.jpg",
+        "poster": "posters/expansion-1881889356124209.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "IKEA",
+        "buyer": "Caregivers and household furniture owners",
+        "problem": "Unsecured furniture can pose a household safety risk",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Home & furniture",
+        "audience": "Caregivers and household furniture owners",
+        "problem": "Unsecured furniture can pose a household safety risk",
+        "offer": "Furniture-anchoring information",
+        "buyingMotivation": "Making the home safer",
+        "hook": "A tipping-furniture scenario draws attention to anchoring.",
+        "proofShown": "The image illustrates furniture safety; it is not a controlled safety test.",
+        "CTA": "Learn More",
+        "destination": "https://www.ikea.com/us/en/customer-service/creating-safer-homes-together-pub8fa27050/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the home safety mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1620319846248457",
+      "slug": "ikea-1620319846248457",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Softly lit bedroom product photograph",
+      "brand": "IKEA",
+      "page": "IKEA",
+      "angle": "Bedroom comfort",
+      "format": "Image",
+      "start": "2026-10-20",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1620319846248457",
+      "media": {
+        "src": "posters/expansion-1620319846248457.jpg",
+        "poster": "posters/expansion-1620319846248457.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "IKEA",
+        "buyer": "People refreshing a bedroom",
+        "problem": "The bedroom needs a comfortable visual refresh",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Home & furniture",
+        "audience": "People refreshing a bedroom",
+        "problem": "The bedroom needs a comfortable visual refresh",
+        "offer": "Named \u00c4NGSLILJA bedding",
+        "buyingMotivation": "Comfort and a calmer-looking room",
+        "hook": "An uncluttered bedroom puts the bedding into an aspirational everyday setting.",
+        "proofShown": "The bedding and furnished room are visible; no sleep or comfort outcome is independently tested.",
+        "CTA": "Shop Now",
+        "destination": "https://www.ikea.com/us/en/p/aengslilja-duvet-cover-and-pillowcase-s-white-00318541/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the bedroom comfort mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1288403139602929",
+      "slug": "liquid-death-1288403139602929",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Side-by-side product comparison graphic",
+      "brand": "Liquid Death",
+      "page": "Liquid Death",
+      "angle": "Lower-sugar alternative",
+      "format": "Image",
+      "start": "2026-05-19",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1288403139602929",
+      "media": {
+        "src": "posters/expansion-1288403139602929.jpg",
+        "poster": "posters/expansion-1288403139602929.jpg",
+        "width": 337,
+        "height": 600
+      },
+      "reference": {
+        "product": "Liquid Death",
+        "buyer": "People comparing sparkling drinks with soda",
+        "problem": "The buyer wants a soda-like drink with less sugar",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Beverages",
+        "audience": "People comparing sparkling drinks with soda",
+        "problem": "The buyer wants a soda-like drink with less sugar",
+        "offer": "A soda-flavored sparkling-water proposition",
+        "buyingMotivation": "Taste preference with different nutritional positioning",
+        "hook": "A brand can faces a generic soda silhouette with a comparison table between them.",
+        "proofShown": "The graphic presents brand comparison claims; the figures are not independently verified here.",
+        "CTA": "Shop Now",
+        "destination": "https://ampd.to/?retailer=amazon&route=amazon.com%2FLiquid-Death-Soda-Flavored-Sparkling-Water%2Fdp%2FB0GWFS4CF8&unq=af0",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the lower-sugar alternative mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "26521200650892001",
+      "slug": "liquid-death-26521200650892001",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Packshot against a mountain landscape",
+      "brand": "Liquid Death",
+      "page": "Liquid Death",
+      "angle": "Water identity",
+      "format": "Image",
+      "start": "2026-06-12",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=26521200650892001",
+      "media": {
+        "src": "posters/expansion-26521200650892001.jpg",
+        "poster": "posters/expansion-26521200650892001.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "Liquid Death",
+        "buyer": "People choosing canned water",
+        "problem": "Ordinary water packaging feels undifferentiated",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Beverages",
+        "audience": "People choosing canned water",
+        "problem": "Ordinary water packaging feels undifferentiated",
+        "offer": "Canned mountain water",
+        "buyingMotivation": "Hydration plus a distinctive brand identity",
+        "hook": "Two cans appear against a dramatic mountain background.",
+        "proofShown": "Cans and mountain imagery are visible; sourcing/recyclability statements remain advertiser claims.",
+        "CTA": "Shop Now",
+        "destination": "https://ampd.to/?retailer=amazon&route=amazon.com%2FLiquid-Death-Mountain-Infinitely-Recyclable%2Fdp%2FB0DPXVV3SY&unq=af0",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the water identity mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1583717270469113",
+      "slug": "old-spice-1583717270469113",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Fragrance-range hero image",
+      "brand": "Old Spice",
+      "page": "Old Spice",
+      "angle": "Fragrance upgrade",
+      "format": "Image",
+      "start": "2026-12-01",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1583717270469113",
+      "media": {
+        "src": "posters/expansion-1583717270469113.jpg",
+        "poster": "posters/expansion-1583717270469113.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "Old Spice",
+        "buyer": "People comparing body-wash scent options",
+        "problem": "A daily body-care product feels basic",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Personal care",
+        "audience": "People comparing body-wash scent options",
+        "problem": "A daily body-care product feels basic",
+        "offer": "Cashmere & Vanilla Wood product range",
+        "buyingMotivation": "A more distinctive scent experience",
+        "hook": "A large labeled bottle and a red palette frame the scent as a more elevated routine choice.",
+        "proofShown": "Packaging is visible; cologne-inspired positioning is an advertiser statement, not a comparative test.",
+        "CTA": "Shop Now",
+        "destination": "https://ampd.to/?retailer=amazon&route=amazon.com%2Fdp%2FB0FXY83ZC1&unq=af0",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the fragrance upgrade mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1697465168659487",
+      "slug": "old-spice-1697465168659487",
+      "styleId": "offer-graphic",
+      "observedStyle": "Gift-range product graphic",
+      "brand": "Old Spice",
+      "page": "Old Spice",
+      "angle": "Gift shopping",
+      "format": "Image",
+      "start": "2026-12-01",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1697465168659487",
+      "media": {
+        "src": "posters/expansion-1697465168659487.jpg",
+        "poster": "posters/expansion-1697465168659487.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Old Spice",
+        "buyer": "People buying a grooming gift or a multiproduct set",
+        "problem": "Selecting a suitable practical gift is difficult",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Personal care",
+        "audience": "People buying a grooming gift or a multiproduct set",
+        "problem": "Selecting a suitable practical gift is difficult",
+        "offer": "Holiday grooming gift packs",
+        "buyingMotivation": "Easy gifting and matching a scent to the recipient",
+        "hook": "Multiple colorful gift packs make choosing a grooming present the main task.",
+        "proofShown": "The pictured range supports product variety, not verified gift satisfaction.",
+        "CTA": "Shop Now",
+        "destination": "https://go.oldspice.com/vf8px",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose one real offer for your buyer; pair your own product asset with the exact terms and one next action. Transfer the gift shopping mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "2633199150457161",
+      "slug": "dr-squatch-2633199150457161",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Limited-edition licensed-product graphic",
+      "brand": "Dr. Squatch",
+      "page": "Dr. Squatch",
+      "angle": "Fandom affinity",
+      "format": "Image",
+      "start": "2026-12-03",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2633199150457161",
+      "media": {
+        "src": "posters/expansion-2633199150457161.jpg",
+        "poster": "posters/expansion-2633199150457161.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Dr. Squatch",
+        "buyer": "Fans considering a themed grooming purchase",
+        "problem": "Routine soap lacks a personally relevant product story",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Personal care",
+        "audience": "Fans considering a themed grooming purchase",
+        "problem": "Routine soap lacks a personally relevant product story",
+        "offer": "Limited-edition Sands of Arrakis soap",
+        "buyingMotivation": "Fandom and novelty in an everyday product",
+        "hook": "A named Dune soap and themed packaging combine a grooming item with franchise recognition.",
+        "proofShown": "The product pack is visible; scarcity and scent statements are advertiser claims.",
+        "CTA": "Shop Now",
+        "destination": "https://www.drsquatch.com/products/sands-of-arrakis-3-pack",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the fandom affinity mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "2122686968455093",
+      "slug": "dr-squatch-2122686968455093",
+      "styleId": "offer-graphic",
+      "observedStyle": "Bundle-and-discount product graphic",
+      "brand": "Dr. Squatch",
+      "page": "Dr. Squatch",
+      "angle": "Trial offer",
+      "format": "Image",
+      "start": "2026-10-27",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2122686968455093",
+      "media": {
+        "src": "posters/expansion-2122686968455093.jpg",
+        "poster": "posters/expansion-2122686968455093.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Dr. Squatch",
+        "buyer": "People trying several grooming scents or formats",
+        "problem": "A buyer wants a lower-commitment product trial",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get offer"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Personal care",
+        "audience": "People trying several grooming scents or formats",
+        "problem": "A buyer wants a lower-commitment product trial",
+        "offer": "Mini soap, deodorant and cologne sampler with a bag; advertised discount",
+        "buyingMotivation": "Trying multiple products in one purchase",
+        "hook": "A mini-product bundle, bag and discount badge make the entry offer the visual focus.",
+        "proofShown": "The graphic shows the bundle and advertises savings; actual checkout savings were not verified.",
+        "CTA": "Get offer",
+        "destination": "https://www.drsquatch.com/products/scent-flight-061-nco",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose one real offer for your buyer; pair your own product asset with the exact terms and one next action. Transfer the trial offer mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1202278005699252",
+      "slug": "dr-squatch-1202278005699252",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Single-product packshot on white",
+      "brand": "Dr. Squatch",
+      "page": "Dr. Squatch",
+      "angle": "Scent discovery",
+      "format": "Image",
+      "start": "2026-11-16",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1202278005699252",
+      "media": {
+        "src": "posters/expansion-1202278005699252.jpg",
+        "poster": "posters/expansion-1202278005699252.jpg",
+        "width": 600,
+        "height": 338
+      },
+      "reference": {
+        "product": "Dr. Squatch",
+        "buyer": "People comparing scented bar soaps",
+        "problem": "The buyer wants a different everyday soap scent",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Personal care",
+        "audience": "People comparing scented bar soaps",
+        "problem": "The buyer wants a different everyday soap scent",
+        "offer": "Grapefruit IPA bar-soap variant in this captured version",
+        "buyingMotivation": "Scent preference and product discovery",
+        "hook": "A close-up of the soap and its named packaging gives one scent its own spotlight.",
+        "proofShown": "The product pack and bar are visible; ingredient and review claims in copy are not independently validated.",
+        "CTA": "Shop Now",
+        "destination": "https://www.drsquatch.com/products/grapefruit-ipa",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the scent discovery mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "949454824801269",
+      "slug": "dr-squatch-949454824801269",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Licensed-character product launch graphic",
+      "brand": "Dr. Squatch",
+      "page": "Dr. Squatch",
+      "angle": "Collectible grooming",
+      "format": "Image",
+      "start": "2026-12-10",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=949454824801269",
+      "media": {
+        "src": "posters/expansion-949454824801269.jpg",
+        "poster": "posters/expansion-949454824801269.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Dr. Squatch",
+        "buyer": "Franchise fans considering themed grooming products",
+        "problem": "A routine purchase offers little connection to personal interests",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "brand_product_creative",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Personal care",
+        "audience": "Franchise fans considering themed grooming products",
+        "problem": "A routine purchase offers little connection to personal interests",
+        "offer": "Avengers-inspired soap and deodorant launch",
+        "buyingMotivation": "Fandom, novelty and collecting a themed range",
+        "hook": "A themed soap package pairs a named character-inspired variant with a grooming product.",
+        "proofShown": "The packshot demonstrates the packaging; licensing, scent and scarcity claims are not independently checked.",
+        "CTA": "Shop Now",
+        "destination": "http://www.drsquatch.com/products/doomsday-ultimate-collection",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the collectible grooming mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "2663787077458449",
+      "slug": "hubspot-2663787077458449",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Benefit graphic",
+      "brand": "HubSpot",
+      "page": "HubSpot",
+      "angle": "Integration simplicity",
+      "format": "Image",
+      "start": "2026-12-10",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2663787077458449",
+      "media": {
+        "src": "posters/expansion-2663787077458449.jpg",
+        "poster": "posters/expansion-2663787077458449.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "HubSpot",
+        "buyer": "Marketers using a CRM and Google Ads",
+        "problem": "Connecting an advertising account feels complicated",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get started"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "CRM and marketing software",
+        "audience": "Marketers using a CRM and Google Ads",
+        "problem": "Connecting an advertising account feels complicated",
+        "offer": "Google Ads connection inside HubSpot",
+        "buyingMotivation": "Simplify customer-facing work",
+        "hook": "Make setup feel small.",
+        "proofShown": "Two connected product marks and an integration benefit.",
+        "CTA": "Get started",
+        "destination": "https://www.hubspot.com/google-ads",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the integration simplicity mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1126014656945093",
+      "slug": "hubspot-1126014656945093",
+      "styleId": "resource-offer",
+      "observedStyle": "Resource offer",
+      "brand": "HubSpot",
+      "page": "HubSpot",
+      "angle": "Free templates",
+      "format": "Image",
+      "start": "2026-11-10",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1126014656945093",
+      "media": {
+        "src": "posters/expansion-1126014656945093.jpg",
+        "poster": "posters/expansion-1126014656945093.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "HubSpot",
+        "buyer": "Marketers building LinkedIn campaigns",
+        "problem": "Needing a starting structure for new ads",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get the guide"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "CRM and marketing software",
+        "audience": "Marketers building LinkedIn campaigns",
+        "problem": "Needing a starting structure for new ads",
+        "offer": "Downloadable LinkedIn ad templates",
+        "buyingMotivation": "Simplify customer-facing work",
+        "hook": "Offer a specific shortcut to a marketing task.",
+        "proofShown": "A numbered set of ad frameworks, offered as a guide.",
+        "CTA": "Get the guide",
+        "destination": "https://offers.hubspot.com/how-to-run-successful-linkedin-ads",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Create a useful resource for your buyer\u2019s version of this problem, then show a real preview and explain the access requirements. Transfer the free templates mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "878644848610872",
+      "slug": "hubspot-878644848610872",
+      "styleId": "resource-offer",
+      "observedStyle": "Resource offer",
+      "brand": "HubSpot",
+      "page": "HubSpot",
+      "angle": "Planning shortcut",
+      "format": "Image",
+      "start": "2026-06-22",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=878644848610872",
+      "media": {
+        "src": "posters/expansion-878644848610872.jpg",
+        "poster": "posters/expansion-878644848610872.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "HubSpot",
+        "buyer": "People planning social content",
+        "problem": "Recurring posts are hard to organize",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Download"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "CRM and marketing software",
+        "audience": "People planning social content",
+        "problem": "Recurring posts are hard to organize",
+        "offer": "A downloadable social media content calendar",
+        "buyingMotivation": "Simplify customer-facing work",
+        "hook": "Make a recurring task easier with a ready resource.",
+        "proofShown": "Calendar illustration and a downloadable template offer.",
+        "CTA": "Download",
+        "destination": "https://offers.hubspot.com/social-media-content-calendar-cr032",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Create a useful resource for your buyer\u2019s version of this problem, then show a real preview and explain the access requirements. Transfer the planning shortcut mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "2564417600646172",
+      "slug": "hubspot-2564417600646172",
+      "styleId": "resource-offer",
+      "observedStyle": "Resource offer",
+      "brand": "HubSpot",
+      "page": "HubSpot",
+      "angle": "Channel education",
+      "format": "Image",
+      "start": "2026-09-03",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2564417600646172",
+      "media": {
+        "src": "posters/expansion-2564417600646172.jpg",
+        "poster": "posters/expansion-2564417600646172.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "HubSpot",
+        "buyer": "Marketers evaluating TikTok for lead generation",
+        "problem": "Uncertainty about channel strategy and execution",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get the guide"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "CRM and marketing software",
+        "audience": "Marketers evaluating TikTok for lead generation",
+        "problem": "Uncertainty about channel strategy and execution",
+        "offer": "A free TikTok lead generation guide",
+        "buyingMotivation": "Simplify customer-facing work",
+        "hook": "Reduce uncertainty about a new acquisition channel.",
+        "proofShown": "A channel-specific lead generation playbook.",
+        "CTA": "Get the guide",
+        "destination": "https://offers.hubspot.com/tiktok-guide-to-lead-gen",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Create a useful resource for your buyer\u2019s version of this problem, then show a real preview and explain the access requirements. Transfer the channel education mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1179186951734876",
+      "slug": "dropbox-1179186951734876",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Benefit graphic",
+      "brand": "Dropbox",
+      "page": "Dropbox",
+      "angle": "AI context",
+      "format": "Image",
+      "start": "2026-12-07",
+      "copies": 3,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1179186951734876",
+      "media": {
+        "src": "posters/expansion-1179186951734876.jpg",
+        "poster": "posters/expansion-1179186951734876.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Dropbox",
+        "buyer": "Teams with business files in Dropbox",
+        "problem": "AI lacks context from existing work",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn more"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "File collaboration software",
+        "audience": "Teams with business files in Dropbox",
+        "problem": "AI lacks context from existing work",
+        "offer": "Dropbox files connected to AI tools",
+        "buyingMotivation": "Keep shared work accessible",
+        "hook": "Make existing business files useful inside AI.",
+        "proofShown": "Collaboration imagery with a contextual AI example.",
+        "CTA": "Learn more",
+        "destination": "https://dropbox.com/campaigns/ai-integrations?_tk=paid-social_meta_all_brand_us_MarketingandCreativeICP_dropbox_videostatic&_camp=D0048C9C",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the ai context mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1689024549511813",
+      "slug": "dropbox-1689024549511813",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Benefit graphic",
+      "brand": "Dropbox",
+      "page": "Dropbox",
+      "angle": "Sharing speed",
+      "format": "Image",
+      "start": "2026-10-15",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1689024549511813",
+      "media": {
+        "src": "posters/expansion-1689024549511813.jpg",
+        "poster": "posters/expansion-1689024549511813.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Dropbox",
+        "buyer": "Teams sharing large creative files",
+        "problem": "Slow file transfer interrupts collaboration",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Try Dropbox"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "File collaboration software",
+        "audience": "Teams sharing large creative files",
+        "problem": "Slow file transfer interrupts collaboration",
+        "offer": "Faster large-file sharing, as claimed by the advertiser",
+        "buyingMotivation": "Keep shared work accessible",
+        "hook": "Lead with a file-sharing bottleneck.",
+        "proofShown": "File graphic and a quantified speed claim that needs independent substantiation.",
+        "CTA": "Try Dropbox",
+        "destination": "https://www.dropbox.com/lp/get-started?_tk=paid-social_meta_fss_fss_us_RtAllVisitors_fss_static&_camp=D002XRE6",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the sharing speed mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "2048865545810214",
+      "slug": "dropbox-2048865545810214",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Benefit graphic",
+      "brand": "Dropbox",
+      "page": "Dropbox",
+      "angle": "Campaign planning",
+      "format": "Image",
+      "start": "2026-12-07",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2048865545810214",
+      "media": {
+        "src": "posters/expansion-2048865545810214.jpg",
+        "poster": "posters/expansion-2048865545810214.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "Dropbox",
+        "buyer": "Marketing teams with existing campaign files",
+        "problem": "Starting a campaign without using prior work",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign up"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "File collaboration software",
+        "audience": "Marketing teams with existing campaign files",
+        "problem": "Starting a campaign without using prior work",
+        "offer": "Campaign planning using existing Dropbox content",
+        "buyingMotivation": "Keep shared work accessible",
+        "hook": "Turn existing documents into a starting point.",
+        "proofShown": "A campaign-planning prompt in a product interface.",
+        "CTA": "Sign up",
+        "destination": "https://www.dropbox.com/campaigns/ai-integrations?_tk=paid-social_meta_dbx_traffic_us_lookalike_dbx_video",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the campaign planning mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1387911703473580",
+      "slug": "grammarly-1387911703473580",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Benefit graphic",
+      "brand": "Grammarly",
+      "page": "Grammarly",
+      "angle": "Writing assistance",
+      "format": "Image",
+      "start": "2026-07-15",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1387911703473580",
+      "media": {
+        "src": "posters/expansion-1387911703473580.jpg",
+        "poster": "posters/expansion-1387911703473580.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Grammarly",
+        "buyer": "People writing in Spanish",
+        "problem": "Grammar mistakes interrupt everyday writing",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Download Grammarly"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Writing software",
+        "audience": "People writing in Spanish",
+        "problem": "Grammar mistakes interrupt everyday writing",
+        "offer": "Real-time Spanish writing assistance",
+        "buyingMotivation": "Communicate clearly",
+        "hook": "Show the writing help where it happens.",
+        "proofShown": "A correction overlay within a Spanish-language writing example.",
+        "CTA": "Download Grammarly",
+        "destination": "https://www.grammarly.com/es/a",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the writing assistance mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1720132399139168",
+      "slug": "grammarly-1720132399139168",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Benefit graphic",
+      "brand": "Grammarly",
+      "page": "Grammarly",
+      "angle": "Professional tone",
+      "format": "Image",
+      "start": "2026-07-15",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1720132399139168",
+      "media": {
+        "src": "posters/expansion-1720132399139168.jpg",
+        "poster": "posters/expansion-1720132399139168.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Grammarly",
+        "buyer": "People writing professional Spanish messages",
+        "problem": "Choosing wording that sounds professional",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Download Grammarly"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Writing software",
+        "audience": "People writing professional Spanish messages",
+        "problem": "Choosing wording that sounds professional",
+        "offer": "Spanish word-level writing suggestions",
+        "buyingMotivation": "Communicate clearly",
+        "hook": "Link a small correction to a professional impression.",
+        "proofShown": "A word-level correction interface.",
+        "CTA": "Download Grammarly",
+        "destination": "https://www.grammarly.com/es/a",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the professional tone mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1548107272911271",
+      "slug": "adobe-1548107272911271",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Benefit graphic",
+      "brand": "Adobe",
+      "page": "Adobe Photoshop",
+      "angle": "Image enhancement",
+      "format": "Image",
+      "start": "2026-01-06",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1548107272911271",
+      "media": {
+        "src": "posters/expansion-1548107272911271.jpg",
+        "poster": "posters/expansion-1548107272911271.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Adobe",
+        "buyer": "People editing photographs",
+        "problem": "An image needs greater apparent detail",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn more"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Creative and document software",
+        "audience": "People editing photographs",
+        "problem": "An image needs greater apparent detail",
+        "offer": "An image-upscaling feature",
+        "buyingMotivation": "Produce and share polished work",
+        "hook": "Make a feature visible through an image comparison.",
+        "proofShown": "A cat image divided into two treatments with a feature label.",
+        "CTA": "Learn more",
+        "destination": "https://www.adobe.com/products/photoshop.html?sdid=55KD8NL6&mv=social&mv2=paidsoc&ad_id=%7B%7Bad.id%7D%7D&adset_id=%7B%7Badset.id%7D%7D&campaign_id=%7B%7Bcampaign.id%7D%7D",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the image enhancement mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1285588953537742",
+      "slug": "adobe-1285588953537742",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Benefit graphic",
+      "brand": "Adobe",
+      "page": "Adobe Acrobat",
+      "angle": "Document security",
+      "format": "Image",
+      "start": "2026-03-18",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1285588953537742",
+      "media": {
+        "src": "posters/expansion-1285588953537742.jpg",
+        "poster": "posters/expansion-1285588953537742.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Adobe",
+        "buyer": "Business teams handling PDFs",
+        "problem": "Sensitive documents need access protection",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Subscribe"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Creative and document software",
+        "audience": "Business teams handling PDFs",
+        "problem": "Sensitive documents need access protection",
+        "offer": "PDF protection tools",
+        "buyingMotivation": "Produce and share polished work",
+        "hook": "Address anxiety about sensitive documents.",
+        "proofShown": "Document UI and a password-protection feature.",
+        "CTA": "Subscribe",
+        "destination": "https://www.adobe.com/in/acrobat/free-trial-download.html",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the document security mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1853316262643492",
+      "slug": "adobe-1853316262643492",
+      "styleId": "offer-graphic",
+      "observedStyle": "Offer graphic",
+      "brand": "Adobe",
+      "page": "Adobe Creative Cloud",
+      "angle": "Student offer",
+      "format": "Image",
+      "start": "2026-10-29",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1853316262643492",
+      "media": {
+        "src": "posters/expansion-1853316262643492.jpg",
+        "poster": "posters/expansion-1853316262643492.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Adobe",
+        "buyer": "Eligible students doing creative work",
+        "problem": "Professional creative tools strain a student budget",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn more"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Creative and document software",
+        "audience": "Eligible students doing creative work",
+        "problem": "Professional creative tools strain a student budget",
+        "offer": "Student pricing on Creative Cloud; check current eligibility and terms",
+        "buyingMotivation": "Produce and share polished work",
+        "hook": "Tie an eligibility-based offer to creative aspirations.",
+        "proofShown": "A student discount headline; eligibility and current terms require verification.",
+        "CTA": "Learn more",
+        "destination": "https://www.adobe.com/ca/creativecloud/buy/students.html?sdid=LCDWTGQP&mv=social&mv2=paidsoc&ad_id=%7B%7Bad.id%7D%7D&adset_id=%7B%7Badset.id%7D%7D&campaign_id=%7B%7Bcampaign.id%7D%7D",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose one real offer for your buyer; pair your own product asset with the exact terms and one next action. Transfer the student offer mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1241556344821046",
+      "slug": "adobe-1241556344821046",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Benefit graphic",
+      "brand": "Adobe",
+      "page": "Adobe Acrobat",
+      "angle": "Document design",
+      "format": "Image",
+      "start": "2026-09-24",
+      "copies": 5,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1241556344821046",
+      "media": {
+        "src": "posters/expansion-1241556344821046.jpg",
+        "poster": "posters/expansion-1241556344821046.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "Adobe",
+        "buyer": "Business teams preparing proposals",
+        "problem": "Polishing document design takes work",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn more"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Creative and document software",
+        "audience": "Business teams preparing proposals",
+        "problem": "Polishing document design takes work",
+        "offer": "Document styling in Acrobat",
+        "buyingMotivation": "Produce and share polished work",
+        "hook": "Sell the finished outcome before the technical feature.",
+        "proofShown": "A proposal example with a visible styling control.",
+        "CTA": "Learn more",
+        "destination": "https://www.adobe.com/acrobat/free-trial-download.html",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the document design mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1011961341408907",
+      "slug": "wistia-1011961341408907",
+      "styleId": "resource-offer",
+      "observedStyle": "Resource offer",
+      "brand": "Wistia",
+      "page": "Wistia",
+      "angle": "Event education",
+      "format": "Image",
+      "start": "2026-12-01",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1011961341408907",
+      "media": {
+        "src": "posters/expansion-1011961341408907.jpg",
+        "poster": "posters/expansion-1011961341408907.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Wistia",
+        "buyer": "People planning hosted business events",
+        "problem": "Needing practical guidance before hosting",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "View event details"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Video marketing software",
+        "audience": "People planning hosted business events",
+        "problem": "Needing practical guidance before hosting",
+        "offer": "A scheduled educational session with named speakers",
+        "buyingMotivation": "Connect content to the next marketing action",
+        "hook": "Offer a focused event-planning session.",
+        "proofShown": "Named speakers, a topic and a scheduled session.",
+        "CTA": "View event details",
+        "destination": "https://www.getmobly.com/sessions/know-before-you-go-field-events",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Create a useful resource for your buyer\u2019s version of this problem, then show a real preview and explain the access requirements. Transfer the event education mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1721450736062010",
+      "slug": "wistia-1721450736062010",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Benefit graphic",
+      "brand": "Wistia",
+      "page": "Wistia",
+      "angle": "Automated follow-up",
+      "format": "Image",
+      "start": "2026-12-02",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1721450736062010",
+      "media": {
+        "src": "posters/expansion-1721450736062010.jpg",
+        "poster": "posters/expansion-1721450736062010.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Wistia",
+        "buyer": "Webinar marketers",
+        "problem": "Attendee engagement is disconnected from follow-up",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn more"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Video marketing software",
+        "audience": "Webinar marketers",
+        "problem": "Attendee engagement is disconnected from follow-up",
+        "offer": "Webinar data connected to marketing automation",
+        "buyingMotivation": "Connect content to the next marketing action",
+        "hook": "Connect attendee engagement to the next sales action.",
+        "proofShown": "UI snippets illustrate attendee and automation data.",
+        "CTA": "Learn more",
+        "destination": "https://wistia.com/product/webinar-hosting",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the automated follow-up mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "2202974956929679",
+      "slug": "airbnb-2202974956929679",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Property photograph",
+      "brand": "Airbnb",
+      "page": "Airbnb",
+      "angle": "Pet-friendly stays",
+      "format": "Image",
+      "start": "2026-10-07",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2202974956929679",
+      "media": {
+        "src": "posters/expansion-2202974956929679.jpg",
+        "poster": "posters/expansion-2202974956929679.jpg",
+        "width": 600,
+        "height": 400
+      },
+      "reference": {
+        "product": "Airbnb",
+        "buyer": "Travellers bringing pets",
+        "problem": "Finding accommodation that accepts pets",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Book Now"
+      },
+      "contentType": "image",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Travel accommodation marketplace",
+        "audience": "Travellers bringing pets",
+        "problem": "Finding accommodation that accepts pets",
+        "offer": "Pet-friendly stays",
+        "buyingMotivation": "Space; Privacy; Shared experiences; Location",
+        "hook": "Connect travelling with pets to a suitable stay.",
+        "proofShown": "Still shows a home and pool at dusk; card copy advertises pet-friendly accommodation. No pet outcome demonstrated.",
+        "CTA": "Book Now",
+        "destination": "https://www.airbnb.com/s/homes?omni_page_id=36021&dynamic_product_ids=1003761153494631389",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the pet-friendly stays mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "885703831199733",
+      "slug": "airbnb-885703831199733",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Property / amenity photograph",
+      "brand": "Airbnb",
+      "page": "Airbnb",
+      "angle": "Stay amenities",
+      "format": "Image",
+      "start": "2026-10-15",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=885703831199733",
+      "media": {
+        "src": "posters/expansion-885703831199733.jpg",
+        "poster": "posters/expansion-885703831199733.jpg",
+        "width": 600,
+        "height": 400
+      },
+      "reference": {
+        "product": "Airbnb",
+        "buyer": "Travellers seeking a stay with a hot tub",
+        "problem": "Finding accommodation with a desired amenity",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Book Now"
+      },
+      "contentType": "image",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Travel accommodation marketplace",
+        "audience": "Travellers seeking a stay with a hot tub",
+        "problem": "Finding accommodation with a desired amenity",
+        "offer": "Stays advertised with hot tubs; verify individual listings",
+        "buyingMotivation": "Space; Privacy; Shared experiences; Location",
+        "hook": "Lead with the appeal of a hot-tub stay.",
+        "proofShown": "Still shows outdoor seating and a fire feature with a view. Card copy mentions hot tubs; the inspected image does not itself establish that the feature is a hot tub.",
+        "CTA": "Book Now",
+        "destination": "https://www.airbnb.com/s/homes?omni_page_id=36021&dynamic_product_ids=1003724641261133072",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the stay amenities mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1145594554693047",
+      "slug": "airbnb-1145594554693047",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Hotel room photograph",
+      "brand": "Airbnb",
+      "page": "Airbnb",
+      "angle": "Hotel discovery",
+      "format": "Image",
+      "start": "2026-10-28",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1145594554693047",
+      "media": {
+        "src": "posters/expansion-1145594554693047.jpg",
+        "poster": "posters/expansion-1145594554693047.jpg",
+        "width": 400,
+        "height": 600
+      },
+      "reference": {
+        "product": "Airbnb",
+        "buyer": "Travellers considering hotels",
+        "problem": "Discovering suitable hotel options",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Book Now"
+      },
+      "contentType": "image",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Travel accommodation marketplace",
+        "audience": "Travellers considering hotels",
+        "problem": "Discovering suitable hotel options",
+        "offer": "Airbnb\u2019s hotel collection",
+        "buyingMotivation": "Space; Privacy; Shared experiences; Location",
+        "hook": "Present the hotel collection as another booking choice.",
+        "proofShown": "Still shows a hotel bedroom. The card promotes Airbnb\u2019s hotel collection; prices and availability not verified.",
+        "CTA": "Book Now",
+        "destination": "https://www.airbnb.com/s/homes?acp_id=6333bccb-ed88-460f-950a-ed9788913f4d&search_mode=regular_search&date_picker_type=FLEXIBLE_DATES&flexible_trip_lengths%5B0%5D=WEEKEND_TRIP&kg_and_tags%5B0%5D=Tag%3A9613",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the hotel discovery mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "2231895044273303",
+      "slug": "airbnb-2231895044273303",
+      "styleId": "offer-graphic",
+      "observedStyle": "Destination image with app-install headline",
+      "brand": "Airbnb",
+      "page": "Airbnb",
+      "angle": "Booking app convenience",
+      "format": "Image",
+      "start": "2026-08-05",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2231895044273303",
+      "media": {
+        "src": "posters/expansion-2231895044273303.jpg",
+        "poster": "posters/expansion-2231895044273303.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Airbnb",
+        "buyer": "Travellers browsing destination stays",
+        "problem": "Finding a convenient way to explore and book",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Install now"
+      },
+      "contentType": "image",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Travel accommodation marketplace",
+        "audience": "Travellers browsing destination stays",
+        "problem": "Finding a convenient way to explore and book",
+        "offer": "Airbnb booking app",
+        "buyingMotivation": "Space; Privacy; Shared experiences; Location",
+        "hook": "Use an aspirational destination to prompt downloading the app.",
+        "proofShown": "Still shows a cabin under northern lights with a short question; card directs to Google Play. No measured speed benefit established.",
+        "CTA": "Install now",
+        "destination": "http://play.google.com/store/apps/details?id=com.airbnb.android",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose one real offer for your buyer; pair your own product asset with the exact terms and one next action. Transfer the booking app convenience mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1005827475869967",
+      "slug": "geico-1005827475869967",
+      "styleId": "offer-graphic",
+      "observedStyle": "Mock product-pack insurance graphic",
+      "brand": "GEICO",
+      "page": "GEICO",
+      "angle": "Insurance savings",
+      "format": "Image",
+      "start": "2026-10-12",
+      "copies": 3,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1005827475869967",
+      "media": {
+        "src": "posters/expansion-1005827475869967.jpg",
+        "poster": "posters/expansion-1005827475869967.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "GEICO",
+        "buyer": "People shopping for vehicle insurance",
+        "problem": "Concern about the cost of insurance",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "image",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "People shopping for vehicle insurance",
+        "problem": "Concern about the cost of insurance",
+        "offer": "Potential insurance savings; quote-dependent and not independently verified",
+        "buyingMotivation": "Financial protection; Convenience; Potential savings",
+        "hook": "Turn an air-freshener-style package into an insurance-savings visual.",
+        "proofShown": "Still shows a Gecko-shaped hanging object inside blue retail-style packaging. Card invites a quote; no numerical saving inferred.",
+        "CTA": "Get Quote",
+        "destination": "https://www.geico.com/landingpage/go558/?soa=43371",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose one real offer for your buyer; pair your own product asset with the exact terms and one next action. Transfer the insurance savings mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1102948972241397",
+      "slug": "geico-1102948972241397",
+      "styleId": "offer-graphic",
+      "observedStyle": "Doodle / handwritten graphic",
+      "brand": "GEICO",
+      "page": "GEICO",
+      "angle": "Claims support",
+      "format": "Image",
+      "start": "2026-09-28",
+      "copies": 7,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1102948972241397",
+      "media": {
+        "src": "posters/expansion-1102948972241397.jpg",
+        "poster": "posters/expansion-1102948972241397.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "GEICO",
+        "buyer": "Vehicle owners choosing insurance",
+        "problem": "Needing support when making an insurance claim",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "image",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Vehicle owners choosing insurance",
+        "problem": "Needing support when making an insurance claim",
+        "offer": "Insurance claims support",
+        "buyingMotivation": "Financial protection; Convenience; Potential savings",
+        "hook": "Make a hidden-message doodle the attention device.",
+        "proofShown": "Still shows a green hand-drawn number and support-related text on paper; card describes claims specialists. The staff count is an advertiser claim, not independently audited.",
+        "CTA": "Get Quote",
+        "destination": "https://www.geico.com/landingpage/go558/?soa=79711",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose one real offer for your buyer; pair your own product asset with the exact terms and one next action. Transfer the claims support mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1506228031324038",
+      "slug": "uber-1506228031324038",
+      "styleId": "offer-graphic",
+      "observedStyle": "Illustrated ride offer",
+      "brand": "Uber",
+      "page": "Uber",
+      "angle": "First ride trial",
+      "format": "Image",
+      "start": "2026-11-19",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1506228031324038",
+      "media": {
+        "src": "posters/expansion-1506228031324038.jpg",
+        "poster": "posters/expansion-1506228031324038.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Uber",
+        "buyer": "Eligible first-time riders planning a group outing",
+        "problem": "Trying a ride service for the first time",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Order Now"
+      },
+      "contentType": "image",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Ride booking service",
+        "audience": "Eligible first-time riders planning a group outing",
+        "problem": "Trying a ride service for the first time",
+        "offer": "A first-ride offer; eligibility and current terms require verification",
+        "buyingMotivation": "Convenience; Planning; Reduced travel uncertainty",
+        "hook": "Tie a group watch-party outing to trying a first ride.",
+        "proofShown": "Still shows a colourful illustrated gathering and a first-ride promotion. Promotion is subject to eligibility and terms; not a universal free-ride promise.",
+        "CTA": "Order Now",
+        "destination": "https://www.uber.com/ride/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose one real offer for your buyer; pair your own product asset with the exact terms and one next action. Transfer the first ride trial mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "2185269335661336",
+      "slug": "uber-2185269335661336",
+      "styleId": "offer-graphic",
+      "observedStyle": "Notes-app-style text card",
+      "brand": "Uber",
+      "page": "Uber",
+      "angle": "Ride choice and budget",
+      "format": "Image",
+      "start": "2026-06-08",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2185269335661336",
+      "media": {
+        "src": "posters/expansion-2185269335661336.jpg",
+        "poster": "posters/expansion-2185269335661336.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Uber",
+        "buyer": "Riders considering a transport option",
+        "problem": "Choosing a ride that fits a trip and budget",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Download"
+      },
+      "contentType": "image",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Ride booking service",
+        "audience": "Riders considering a transport option",
+        "problem": "Choosing a ride that fits a trip and budget",
+        "offer": "Uber ride options",
+        "buyingMotivation": "Convenience; Planning; Reduced travel uncertainty",
+        "hook": "Present ride-booking reasons as a short personal-looking list.",
+        "proofShown": "Still is a Spanish-language notes-style list referring to booking, pickup choice and app tracking. These are advertiser statements, not independent service tests.",
+        "CTA": "Download",
+        "destination": "http://play.google.com/store/apps/details?id=com.ubercab&campaign_id=120233745792150680&adgroup_id=120233745806890680&ad_id=120233746204580680&publisher=Facebook&placement=all",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose one real offer for your buyer; pair your own product asset with the exact terms and one next action. Transfer the ride choice and budget mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1771379777312115",
+      "slug": "slack-1771379777312115",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Google Drive integration",
+      "brand": "Slack",
+      "page": "Slack",
+      "angle": "Files and conversations are separated",
+      "format": "Image",
+      "start": "2026-10-20",
+      "copies": 5,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1771379777312115",
+      "media": {
+        "src": "posters/expansion-1771379777312115.jpg",
+        "poster": "posters/expansion-1771379777312115.jpg",
+        "width": 600,
+        "height": 314
+      },
+      "reference": {
+        "product": "Slack",
+        "buyer": "Teams using Google Drive",
+        "problem": "Files and conversations are separated",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get started"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Team communication software",
+        "audience": "Teams using Google Drive",
+        "problem": "Files and conversations are separated",
+        "offer": "Google Drive integration",
+        "buyingMotivation": "Connect existing tools",
+        "hook": "Connect an existing file tool to team chat.",
+        "proofShown": "Integration logos and a small message/file interface.",
+        "CTA": "Get started",
+        "destination": "https://slack.com/lp/google-drive?d=701ed000012lq1gAAA&nc=701ed000012kPHlAAM",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the files and conversations are separated mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1803771877493488",
+      "slug": "slack-1803771877493488",
+      "styleId": "benefit-graphic",
+      "observedStyle": "AI search customer quote",
+      "brand": "Slack",
+      "page": "Slack",
+      "angle": "Finding information across conversations",
+      "format": "Image",
+      "start": "2026-10-20",
+      "copies": 6,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1803771877493488",
+      "media": {
+        "src": "posters/expansion-1803771877493488.jpg",
+        "poster": "posters/expansion-1803771877493488.jpg",
+        "width": 600,
+        "height": 314
+      },
+      "reference": {
+        "product": "Slack",
+        "buyer": "Teams with large archives",
+        "problem": "Finding information across conversations",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get started"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Team communication software",
+        "audience": "Teams with large archives",
+        "problem": "Finding information across conversations",
+        "offer": "AI search",
+        "buyingMotivation": "Retrieve information faster",
+        "hook": "Find needed information with AI in Slack.",
+        "proofShown": "Named Anthropic employee quotation and portrait; statement is advertiser testimony, not independently verified.",
+        "CTA": "Get started",
+        "destination": "https://slack.com/lp/slackbot?d=701ed000012lq1gAAA&nc=701ed000012kPHlAAM",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the finding information across conversations mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "2377803686294901",
+      "slug": "slack-2377803686294901",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Slackbot customer quote",
+      "brand": "Slack",
+      "page": "Slack",
+      "angle": "Slow information updates",
+      "format": "Image",
+      "start": "2026-12-01",
+      "copies": 12,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2377803686294901",
+      "media": {
+        "src": "posters/expansion-2377803686294901.jpg",
+        "poster": "posters/expansion-2377803686294901.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Slack",
+        "buyer": "Operational teams",
+        "problem": "Slow information updates",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get started"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Team communication software",
+        "audience": "Operational teams",
+        "problem": "Slow information updates",
+        "offer": "Slackbot",
+        "buyingMotivation": "Faster shared updates",
+        "hook": "Storm updates move from days to minutes.",
+        "proofShown": "Named weather-service employee quotation and portrait; timing claim is advertiser testimony, not verified.",
+        "CTA": "Get started",
+        "destination": "https://slack.com/lp/slackbot?d=701ed000012lq1gAAA&nc=701ed000012kPHlAAM",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the slow information updates mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1138935592168775",
+      "slug": "notion-1138935592168775",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Illustrated automation benefit",
+      "brand": "Notion",
+      "page": "Notion",
+      "angle": "Routine document work",
+      "format": "Image",
+      "start": "2026-11-12",
+      "copies": 3,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1138935592168775",
+      "media": {
+        "src": "posters/expansion-1138935592168775.jpg",
+        "poster": "posters/expansion-1138935592168775.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Notion",
+        "buyer": "Knowledge workers",
+        "problem": "Routine document work",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn more"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Knowledge and project workspace",
+        "audience": "Knowledge workers",
+        "problem": "Routine document work",
+        "offer": "AI workspace",
+        "buyingMotivation": "Reduce repetitive work",
+        "hook": "Automate routine work in Notion.",
+        "proofShown": "Conveyor illustration of documents; no measured result.",
+        "CTA": "Learn more",
+        "destination": null,
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the routine document work mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1699705614855082",
+      "slug": "notion-1699705614855082",
+      "styleId": "offer-graphic",
+      "observedStyle": "Workspace trial graphic",
+      "brand": "Notion",
+      "page": "Notion",
+      "angle": "Fragmented work and AI tools",
+      "format": "Image",
+      "start": "2026-11-24",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1699705614855082",
+      "media": {
+        "src": "posters/expansion-1699705614855082.jpg",
+        "poster": "posters/expansion-1699705614855082.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Notion",
+        "buyer": "Teams evaluating Notion AI",
+        "problem": "Fragmented work and AI tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Free 3 Month Trial"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Knowledge and project workspace",
+        "audience": "Teams evaluating Notion AI",
+        "problem": "Fragmented work and AI tools",
+        "offer": "Three-month trial; ad also states up to $12,000 of Notion/full AI access",
+        "buyingMotivation": "Try consolidated tools",
+        "hook": "One connected workspace for AI and work.",
+        "proofShown": "Feature list and promotional free-trial offer; eligibility needs checking.",
+        "CTA": "Free 3 Month Trial",
+        "destination": null,
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose one real offer for your buyer; pair your own product asset with the exact terms and one next action. Transfer the fragmented work and ai tools mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1767536181466972",
+      "slug": "notion-1767536181466972",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Illustrated search benefit",
+      "brand": "Notion",
+      "page": "Notion",
+      "angle": "Answers scattered across files and tools",
+      "format": "Image",
+      "start": "2026-11-12",
+      "copies": 3,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1767536181466972",
+      "media": {
+        "src": "posters/expansion-1767536181466972.jpg",
+        "poster": "posters/expansion-1767536181466972.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Notion",
+        "buyer": "Knowledge workers",
+        "problem": "Answers scattered across files and tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn more"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Knowledge and project workspace",
+        "audience": "Knowledge workers",
+        "problem": "Answers scattered across files and tools",
+        "offer": "Workspace search",
+        "buyingMotivation": "Find context quickly",
+        "hook": "Find answers across work tools.",
+        "proofShown": "Search-themed illustration, no quantified outcome.",
+        "CTA": "Learn more",
+        "destination": null,
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the answers scattered across files and tools mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "970188542178240",
+      "slug": "canva-970188542178240",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Customer outcome typography",
+      "brand": "Canva",
+      "page": "Canva",
+      "angle": "Inconsistent local branding",
+      "format": "Image",
+      "start": "2026-10-12",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=970188542178240",
+      "media": {
+        "src": "posters/expansion-970188542178240.jpg",
+        "poster": "posters/expansion-970188542178240.jpg",
+        "width": 506,
+        "height": 900
+      },
+      "reference": {
+        "product": "Canva",
+        "buyer": "Franchise marketing teams",
+        "problem": "Inconsistent local branding",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn more"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Visual communication software",
+        "audience": "Franchise marketing teams",
+        "problem": "Inconsistent local branding",
+        "offer": "Canva enterprise customer story",
+        "buyingMotivation": "Maintain brand consistency",
+        "hook": "Restore brand control across franchise locations.",
+        "proofShown": "We Insure co-branding and 130+ locations claim; advertiser assertion not independently verified.",
+        "CTA": "Learn more",
+        "destination": "https://www.canva.com/case-studies/we-insure/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the inconsistent local branding mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "2039091410074896",
+      "slug": "canva-2039091410074896",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Customer outcome typography",
+      "brand": "Canva",
+      "page": "Canva",
+      "angle": "Slow content production",
+      "format": "Image",
+      "start": "2026-10-12",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2039091410074896",
+      "media": {
+        "src": "posters/expansion-2039091410074896.jpg",
+        "poster": "posters/expansion-2039091410074896.jpg",
+        "width": 506,
+        "height": 900
+      },
+      "reference": {
+        "product": "Canva",
+        "buyer": "Distributed marketing teams",
+        "problem": "Slow content production",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn more"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Visual communication software",
+        "audience": "Distributed marketing teams",
+        "problem": "Slow content production",
+        "offer": "Canva customer story",
+        "buyingMotivation": "Produce approved content faster",
+        "hook": "Speed up content production.",
+        "proofShown": "We Insure co-branding with weeks-to-minutes claim; advertiser assertion not verified.",
+        "CTA": "Learn more",
+        "destination": "https://www.canva.com/case-studies/we-insure/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the slow content production mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "28952740690990829",
+      "slug": "canva-28952740690990829",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Brand capability graphic",
+      "brand": "Canva",
+      "page": "Canva",
+      "angle": "Requests exceed design capacity",
+      "format": "Image",
+      "start": "2026-10-12",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=28952740690990829",
+      "media": {
+        "src": "posters/expansion-28952740690990829.jpg",
+        "poster": "posters/expansion-28952740690990829.jpg",
+        "width": 720,
+        "height": 720
+      },
+      "reference": {
+        "product": "Canva",
+        "buyer": "In-house design teams",
+        "problem": "Requests exceed design capacity",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn more"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Visual communication software",
+        "audience": "In-house design teams",
+        "problem": "Requests exceed design capacity",
+        "offer": "Canva Enterprise Brand Kit",
+        "buyingMotivation": "Enable colleagues to create safely",
+        "hook": "A whole company can create on-brand content.",
+        "proofShown": "Expedia co-branding, example design screens and Brand Kit/interface elements.",
+        "CTA": "Learn more",
+        "destination": "https://www.canva.com/case-studies/expedia-group/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the requests exceed design capacity mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1615476040204084",
+      "slug": "mailchimp-1615476040204084",
+      "styleId": "benefit-graphic",
+      "observedStyle": "SMS product graphic",
+      "brand": "Mailchimp",
+      "page": "Intuit Mailchimp",
+      "angle": "Reaching prospective bookers",
+      "format": "Image",
+      "start": "2026-10-05",
+      "copies": 3,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1615476040204084",
+      "media": {
+        "src": "posters/expansion-1615476040204084.jpg",
+        "poster": "posters/expansion-1615476040204084.jpg",
+        "width": 337,
+        "height": 600
+      },
+      "reference": {
+        "product": "Mailchimp",
+        "buyer": "Appointment businesses",
+        "problem": "Reaching prospective bookers",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": null
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Marketing automation software",
+        "audience": "Appointment businesses",
+        "problem": "Reaching prospective bookers",
+        "offer": "Targeted SMS",
+        "buyingMotivation": "Prompt bookings with relevant messages",
+        "hook": "A booking starts with targeted SMS.",
+        "proofShown": "Illustrated phone with sample marketing SMS; demonstration, not conversion evidence.",
+        "CTA": null,
+        "destination": "https://mailchimp.com/landers/omnichannel-marketing-platform/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the reaching prospective bookers mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1679267310289757",
+      "slug": "mailchimp-1679267310289757",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Marketing insight benefit",
+      "brand": "Mailchimp",
+      "page": "Intuit Mailchimp",
+      "angle": "Unclear revenue drivers",
+      "format": "Image",
+      "start": "2026-09-21",
+      "copies": 3,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1679267310289757",
+      "media": {
+        "src": "posters/expansion-1679267310289757.jpg",
+        "poster": "posters/expansion-1679267310289757.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Mailchimp",
+        "buyer": "Marketing teams",
+        "problem": "Unclear revenue drivers",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Marketing automation software",
+        "audience": "Marketing teams",
+        "problem": "Unclear revenue drivers",
+        "offer": "Marketing insights",
+        "buyingMotivation": "Decide what to do next",
+        "hook": "Understand revenue drivers and repeat useful actions.",
+        "proofShown": "Posed desk scene and interface overlay; no measured outcome.",
+        "CTA": "Sign Up",
+        "destination": "https://mailchimp.com/landers/omnichannel-marketing-platform/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the unclear revenue drivers mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1382558514049087",
+      "slug": "mailchimp-1382558514049087",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Analytics product graphic",
+      "brand": "Mailchimp",
+      "page": "Intuit Mailchimp",
+      "angle": "Data is difficult to act on",
+      "format": "Image",
+      "start": "2026-08-18",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1382558514049087",
+      "media": {
+        "src": "posters/expansion-1382558514049087.jpg",
+        "poster": "posters/expansion-1382558514049087.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Mailchimp",
+        "buyer": "Small-business marketers",
+        "problem": "Data is difficult to act on",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Marketing automation software",
+        "audience": "Small-business marketers",
+        "problem": "Data is difficult to act on",
+        "offer": "Analytics AI",
+        "buyingMotivation": "Get actionable insight",
+        "hook": "Turn insights into clear next steps.",
+        "proofShown": "Stylized analytics question and chart interface.",
+        "CTA": "Sign Up",
+        "destination": "https://mailchimp.com/solutions/ai-tools/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the data is difficult to act on mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "28474868212155057",
+      "slug": "mailchimp-28474868212155057",
+      "styleId": "benefit-graphic",
+      "observedStyle": "AI insight benefit",
+      "brand": "Mailchimp",
+      "page": "Intuit Mailchimp",
+      "angle": "Uncertain campaign performance",
+      "format": "Image",
+      "start": "2026-10-05",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=28474868212155057",
+      "media": {
+        "src": "posters/expansion-28474868212155057.jpg",
+        "poster": "posters/expansion-28474868212155057.jpg",
+        "width": 337,
+        "height": 600
+      },
+      "reference": {
+        "product": "Mailchimp",
+        "buyer": "Marketers",
+        "problem": "Uncertain campaign performance",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Marketing automation software",
+        "audience": "Marketers",
+        "problem": "Uncertain campaign performance",
+        "offer": "Intuit Intelligence",
+        "buyingMotivation": "Identify useful actions",
+        "hook": "Identify what is performing.",
+        "proofShown": "Posed worker and stylized Mailchimp insights overlay.",
+        "CTA": "Sign Up",
+        "destination": "https://mailchimp.com/landers/omnichannel-marketing-platform/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the uncertain campaign performance mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1304008991871792",
+      "slug": "monday-com-1304008991871792",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Before-and-after abstract graphic",
+      "brand": "monday.com",
+      "page": "monday.com",
+      "angle": "Disorganized work",
+      "format": "Image",
+      "start": "2026-05-12",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1304008991871792",
+      "media": {
+        "src": "posters/expansion-1304008991871792.jpg",
+        "poster": "posters/expansion-1304008991871792.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "monday.com",
+        "buyer": "Teams managing processes",
+        "problem": "Disorganized work",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Work management software",
+        "audience": "Teams managing processes",
+        "problem": "Disorganized work",
+        "offer": "Work-management platform",
+        "buyingMotivation": "Simplify coordination",
+        "hook": "Work becomes simpler.",
+        "proofShown": "Abstract disordered bars contrasted with orderly task rows; visual metaphor.",
+        "CTA": "Sign Up",
+        "destination": "https://monday.com/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the disorganized work mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "985138534096467",
+      "slug": "monday-com-985138534096467",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Character and dashboard benefit",
+      "brand": "monday.com",
+      "page": "monday.com",
+      "angle": "Work tools feel cumbersome",
+      "format": "Image",
+      "start": "2026-05-12",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=985138534096467",
+      "media": {
+        "src": "posters/expansion-985138534096467.jpg",
+        "poster": "posters/expansion-985138534096467.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "monday.com",
+        "buyer": "Business teams",
+        "problem": "Work tools feel cumbersome",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Work management software",
+        "audience": "Business teams",
+        "problem": "Work tools feel cumbersome",
+        "offer": "Workflows and dashboards",
+        "buyingMotivation": "Adopt usable work tools",
+        "hook": "Workflows can be enjoyable to use.",
+        "proofShown": "Purple llama character and task/dashboard interface; no measured result.",
+        "CTA": "Sign Up",
+        "destination": "https://monday.com/ap/love-to-use",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the work tools feel cumbersome mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "1413438564257647",
+      "slug": "monday-com-1413438564257647",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Automation benefit graphic",
+      "brand": "monday.com",
+      "page": "monday.com",
+      "angle": "Manual work",
+      "format": "Image",
+      "start": "2026-10-06",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1413438564257647",
+      "media": {
+        "src": "posters/expansion-1413438564257647.jpg",
+        "poster": "posters/expansion-1413438564257647.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "monday.com",
+        "buyer": "Teams handling repetitive tasks",
+        "problem": "Manual work",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get your workflows automated"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Work management software",
+        "audience": "Teams handling repetitive tasks",
+        "problem": "Manual work",
+        "offer": "AI workspace automation",
+        "buyingMotivation": "Automate routine tasks",
+        "hook": "Skip repetitive work through automation.",
+        "proofShown": "Posed person holding a phone and automation headline.",
+        "CTA": "Get your workflows automated",
+        "destination": "https://monday.com/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the manual work mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
+    },
+    {
+      "id": "2294972091324690",
+      "slug": "monday-com-2294972091324690",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Unified workspace benefit",
+      "brand": "monday.com",
+      "page": "monday.com",
+      "angle": "Work scattered across systems",
+      "format": "Image",
+      "start": "2026-10-06",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2294972091324690",
+      "media": {
+        "src": "posters/expansion-2294972091324690.jpg",
+        "poster": "posters/expansion-2294972091324690.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "monday.com",
+        "buyer": "Operations and project teams",
+        "problem": "Work scattered across systems",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Try monday AI workspace"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published"
+      },
+      "strategy": {
+        "category": "Work management software",
+        "audience": "Operations and project teams",
+        "problem": "Work scattered across systems",
+        "offer": "AI workspace",
+        "buyingMotivation": "Coordinate work centrally",
+        "hook": "Bring everything you run into one place.",
+        "proofShown": "Posed workplace image with consolidation message; no workflow result demonstrated.",
+        "CTA": "Try monday AI workspace",
+        "destination": "https://monday.com/",
+        "inspection": "Complete still creative and public Meta card inspected. Audience, motivation, angle and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Choose your buyer\u2019s version of this task, show one owned product image or accurate interface fragment, and name the supported outcome. Transfer the work scattered across systems mechanism; create original copy and visuals and replace every claim with your own evidence."
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      }
     }
-  ]
+  ],
+  "latestReadDate": "2026-12-14"
 }

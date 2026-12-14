@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 1,
+  "researchedAt": "2026-12-14T19:30:49.685326+00:00",
+  "readDate": "2026-12-14",
+  "selectionMethod": "Exact advertiser-name match, distinct product/proposition, public raw-card text and exact image/video-poster inspection. Full video not watched; no current profitability inferred.",
+  "selected": [
+    {
+      "id": "1999294437692920",
+      "brand": "IKEA",
+      "publisher": "IKEA",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1999294437692920",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/ikea-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Static service scene with delivery boxes",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Convenience",
+      "category": "Home & furniture",
+      "audience": "People planning household purchases",
+      "problem": "Transporting home purchases is inconvenient",
+      "offer": "Delivery and collection services",
+      "buyingMotivation": "Shopping with less logistical effort",
+      "hook": "A room full of delivery boxes frames the convenience of click-and-collect.",
+      "proofShown": "Image shows branded boxes in a home; no delivery-time test is shown.",
+      "CTA": "Learn More",
+      "reason": "Exact IKEA advertiser and product/service-led scene without a testimonial presenter.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Nov 2, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://www.ikea.com/us/en/campaigns/ease-and-convenience-pub7f4f9da0/?utm_source=meta&utm_medium=paid-social&utm_campaign=US_LC_A1_Brand_EaseandConvenience_FY27_L2_Awareness_E&C-General-Standard-GMGM-BAU",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "1119227083910307",
+      "brand": "IKEA",
+      "publisher": "IKEA",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1119227083910307",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/ikea-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "product-shot",
+      "observedStyle": "Styled product-in-room photograph",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Small-space utility",
+      "category": "Home & furniture",
+      "audience": "People furnishing a small living space",
+      "problem": "A compact work surface is missing",
+      "offer": "A named VITTSJÖ laptop stand",
+      "buyingMotivation": "Practical improvement without a full room redesign",
+      "hook": "A compact table beside a sofa connects the product to a concrete use case.",
+      "proofShown": "Visible stand, laptop and room styling; no numerical product-performance proof.",
+      "CTA": "Shop Now",
+      "reason": "Exact IKEA advertiser; distinct furniture product and owned-style room photograph.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Oct 20, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://www.ikea.com/us/en/p/vittsjoe-laptop-stand-black-brown-glass-00250249/",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "1881889356124209",
+      "brand": "IKEA",
+      "publisher": "IKEA",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1881889356124209",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/ikea-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Safety-message product scenario",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Home safety",
+      "category": "Home & furniture",
+      "audience": "Caregivers and household furniture owners",
+      "problem": "Unsecured furniture can pose a household safety risk",
+      "offer": "Furniture-anchoring information",
+      "buyingMotivation": "Making the home safer",
+      "hook": "A tipping-furniture scenario draws attention to anchoring.",
+      "proofShown": "The image illustrates furniture safety; it is not a controlled safety test.",
+      "CTA": "Learn More",
+      "reason": "Exact IKEA advertiser; educational product-safety creative, not creator endorsement.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Sep 1, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://www.ikea.com/us/en/customer-service/creating-safer-homes-together-pub8fa27050/?utm_source=meta&utm_medium=paid-social&utm_campaign=US_LC_A1_Brand_SaferHomes_FY27_L1_Awareness_SaferHomes-General-Standard-GMGM-BAU",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "1620319846248457",
+      "brand": "IKEA",
+      "publisher": "IKEA",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1620319846248457",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/ikea-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "product-shot",
+      "observedStyle": "Softly lit bedroom product photograph",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Bedroom comfort",
+      "category": "Home & furniture",
+      "audience": "People refreshing a bedroom",
+      "problem": "The bedroom needs a comfortable visual refresh",
+      "offer": "Named ÄNGSLILJA bedding",
+      "buyingMotivation": "Comfort and a calmer-looking room",
+      "hook": "An uncluttered bedroom puts the bedding into an aspirational everyday setting.",
+      "proofShown": "The bedding and furnished room are visible; no sleep or comfort outcome is independently tested.",
+      "CTA": "Shop Now",
+      "reason": "Exact IKEA advertiser; distinct bedding product scene.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Oct 20, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://www.ikea.com/us/en/p/aengslilja-duvet-cover-and-pillowcase-s-white-00318541/",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "1288403139602929",
+      "brand": "Liquid Death",
+      "publisher": "Liquid Death",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1288403139602929",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/liquiddeath-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Side-by-side product comparison graphic",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Lower-sugar alternative",
+      "category": "Beverages",
+      "audience": "People comparing sparkling drinks with soda",
+      "problem": "The buyer wants a soda-like drink with less sugar",
+      "offer": "A soda-flavored sparkling-water proposition",
+      "buyingMotivation": "Taste preference with different nutritional positioning",
+      "hook": "A brand can faces a generic soda silhouette with a comparison table between them.",
+      "proofShown": "The graphic presents brand comparison claims; the figures are not independently verified here.",
+      "CTA": "Shop Now",
+      "reason": "Exact Liquid Death advertiser; product comparison only, no creator or athlete endorsement.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "May 19, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://ampd.to/?retailer=amazon&route=amazon.com%2FLiquid-Death-Soda-Flavored-Sparkling-Water%2Fdp%2FB0GWFS4CF8&unq=af0",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "26521200650892001",
+      "brand": "Liquid Death",
+      "publisher": "Liquid Death",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=26521200650892001",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/liquiddeath-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "product-shot",
+      "observedStyle": "Packshot against a mountain landscape",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Water identity",
+      "category": "Beverages",
+      "audience": "People choosing canned water",
+      "problem": "Ordinary water packaging feels undifferentiated",
+      "offer": "Canned mountain water",
+      "buyingMotivation": "Hydration plus a distinctive brand identity",
+      "hook": "Two cans appear against a dramatic mountain background.",
+      "proofShown": "Cans and mountain imagery are visible; sourcing/recyclability statements remain advertiser claims.",
+      "CTA": "Shop Now",
+      "reason": "Exact Liquid Death advertiser; distinct product-led mountain-water graphic.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Jun 12, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://ampd.to/?retailer=amazon&route=amazon.com%2FLiquid-Death-Mountain-Infinitely-Recyclable%2Fdp%2FB0DPXVV3SY&unq=af0",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "1496997958950799",
+      "brand": "Old Spice",
+      "publisher": "Old Spice",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1496997958950799",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/oldspice-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "product-shot",
+      "observedStyle": "Seasonal product packshot; full motion not inspected",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Video",
+      "angle": "Seasonal scent",
+      "category": "Personal care",
+      "audience": "People shopping for holiday grooming products",
+      "problem": "An everyday grooming routine needs a seasonal change",
+      "offer": "Limited-edition Lumbersnack grooming products",
+      "buyingMotivation": "Scent variety and seasonal novelty",
+      "hook": "Pine-themed holiday packaging and a short scent pun position a seasonal grooming option.",
+      "proofShown": "The poster shows deodorant and body-wash packaging; scent experience is not demonstrated.",
+      "CTA": "Shop Now",
+      "reason": "Exact Old Spice advertiser; six-second product creative without endorsement imagery in the poster.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Dec 1, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://go.oldspice.com/c2exj",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "29494624786856328",
+      "brand": "Old Spice",
+      "publisher": "Old Spice",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=29494624786856328",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/oldspice-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "product-shot",
+      "observedStyle": "Tropical product tableau; full motion not inspected",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Video",
+      "angle": "Tropical scent",
+      "category": "Personal care",
+      "audience": "People choosing a fresh body-care scent",
+      "problem": "The buyer wants a different scent in a familiar routine",
+      "offer": "A Fiji-scent product proposition",
+      "buyingMotivation": "Scent preference and an escapist product identity",
+      "hook": "Fiji packaging sits in a stylized palm-tree scene.",
+      "proofShown": "The poster shows the product and a tropical illustration; no duration-of-freshness test is shown.",
+      "CTA": "Shop Now",
+      "reason": "Exact Old Spice advertiser; distinct product-led Fiji creative.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Dec 1, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://go.oldspice.com/dw5h4",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "1583717270469113",
+      "brand": "Old Spice",
+      "publisher": "Old Spice",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1583717270469113",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/oldspice-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "product-shot",
+      "observedStyle": "Fragrance-range hero image",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Fragrance upgrade",
+      "category": "Personal care",
+      "audience": "People comparing body-wash scent options",
+      "problem": "A daily body-care product feels basic",
+      "offer": "Cashmere & Vanilla Wood product range",
+      "buyingMotivation": "A more distinctive scent experience",
+      "hook": "A large labeled bottle and a red palette frame the scent as a more elevated routine choice.",
+      "proofShown": "Packaging is visible; cologne-inspired positioning is an advertiser statement, not a comparative test.",
+      "CTA": "Shop Now",
+      "reason": "Exact Old Spice advertiser; product-only image, not a creator recommendation.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Dec 1, 2026",
+        "copies": 2,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://ampd.to/?retailer=amazon&route=amazon.com%2Fdp%2FB0FXY83ZC1&unq=af0",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "1697465168659487",
+      "brand": "Old Spice",
+      "publisher": "Old Spice",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1697465168659487",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/oldspice-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "offer-graphic",
+      "observedStyle": "Gift-range product graphic",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Gift shopping",
+      "category": "Personal care",
+      "audience": "People buying a grooming gift or a multiproduct set",
+      "problem": "Selecting a suitable practical gift is difficult",
+      "offer": "Holiday grooming gift packs",
+      "buyingMotivation": "Easy gifting and matching a scent to the recipient",
+      "hook": "Multiple colorful gift packs make choosing a grooming present the main task.",
+      "proofShown": "The pictured range supports product variety, not verified gift satisfaction.",
+      "CTA": "Shop Now",
+      "reason": "Exact Old Spice advertiser; distinct holiday gift-pack proposition with no endorsement.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Dec 1, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://go.oldspice.com/vf8px",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "2633199150457161",
+      "brand": "Dr. Squatch",
+      "publisher": "Dr. Squatch",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=2633199150457161",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/drsquatch-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "product-shot",
+      "observedStyle": "Limited-edition licensed-product graphic",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Fandom affinity",
+      "category": "Personal care",
+      "audience": "Fans considering a themed grooming purchase",
+      "problem": "Routine soap lacks a personally relevant product story",
+      "offer": "Limited-edition Sands of Arrakis soap",
+      "buyingMotivation": "Fandom and novelty in an everyday product",
+      "hook": "A named Dune soap and themed packaging combine a grooming item with franchise recognition.",
+      "proofShown": "The product pack is visible; scarcity and scent statements are advertiser claims.",
+      "CTA": "Shop Now",
+      "reason": "Exact Dr. Squatch advertiser; product-only graphic rather than a creator-led recommendation.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Dec 3, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://www.drsquatch.com/products/sands-of-arrakis-3-pack",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "2122686968455093",
+      "brand": "Dr. Squatch",
+      "publisher": "Dr. Squatch",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=2122686968455093",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/drsquatch-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "offer-graphic",
+      "observedStyle": "Bundle-and-discount product graphic",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Trial offer",
+      "category": "Personal care",
+      "audience": "People trying several grooming scents or formats",
+      "problem": "A buyer wants a lower-commitment product trial",
+      "offer": "Mini soap, deodorant and cologne sampler with a bag; advertised discount",
+      "buyingMotivation": "Trying multiple products in one purchase",
+      "hook": "A mini-product bundle, bag and discount badge make the entry offer the visual focus.",
+      "proofShown": "The graphic shows the bundle and advertises savings; actual checkout savings were not verified.",
+      "CTA": "Get offer",
+      "reason": "Exact Dr. Squatch advertiser; static brand offer graphic with no testimonial presenter.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Oct 27, 2026",
+        "copies": null,
+        "multipleVersions": false
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://www.drsquatch.com/products/scent-flight-061-nco",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "1202278005699252",
+      "brand": "Dr. Squatch",
+      "publisher": "Dr. Squatch",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=1202278005699252",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/drsquatch-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "product-shot",
+      "observedStyle": "Single-product packshot on white",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Scent discovery",
+      "category": "Personal care",
+      "audience": "People comparing scented bar soaps",
+      "problem": "The buyer wants a different everyday soap scent",
+      "offer": "Grapefruit IPA bar-soap variant in this captured version",
+      "buyingMotivation": "Scent preference and product discovery",
+      "hook": "A close-up of the soap and its named packaging gives one scent its own spotlight.",
+      "proofShown": "The product pack and bar are visible; ingredient and review claims in copy are not independently validated.",
+      "CTA": "Shop Now",
+      "reason": "Exact Dr. Squatch advertiser; simple product photograph without endorsement imagery.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Nov 16, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "https://www.drsquatch.com/products/grapefruit-ipa",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    },
+    {
+      "id": "949454824801269",
+      "brand": "Dr. Squatch",
+      "publisher": "Dr. Squatch",
+      "sourceUrl": "https://www.facebook.com/ads/library/?id=949454824801269",
+      "rawSourceFile": "/tmp/wildrose-library-expansion/drsquatch-meta.json",
+      "readDate": "2026-12-14",
+      "styleId": "product-shot",
+      "observedStyle": "Licensed-character product launch graphic",
+      "contentType": "brand_product_creative",
+      "mediaFormat": "Image",
+      "angle": "Collectible grooming",
+      "category": "Personal care",
+      "audience": "Franchise fans considering themed grooming products",
+      "problem": "A routine purchase offers little connection to personal interests",
+      "offer": "Avengers-inspired soap and deodorant launch",
+      "buyingMotivation": "Fandom, novelty and collecting a themed range",
+      "hook": "A themed soap package pairs a named character-inspired variant with a grooming product.",
+      "proofShown": "The packshot demonstrates the packaging; licensing, scent and scarcity claims are not independently checked.",
+      "CTA": "Shop Now",
+      "reason": "Exact Dr. Squatch advertiser; distinct licensed-product graphic rather than a creator review.",
+      "inspection": {
+        "rawCardText": true,
+        "thumbnailViewed": true,
+        "fullVideoWatched": false
+      },
+      "fieldBasis": {
+        "category": "editorial business grouping",
+        "audience": "editorial interpretation; targeting not observed",
+        "problem": "interpretation of ad copy and thumbnail",
+        "offer": "observed ad proposition as of read date; not a current-price guarantee",
+        "buyingMotivation": "editorial interpretation",
+        "hook": "paraphrase of copy/image, not verified opening video seconds",
+        "proofShown": "visual inventory; does not independently substantiate efficacy or savings"
+      },
+      "observedDelivery": {
+        "status": "Active",
+        "startDateText": "Dec 10, 2026",
+        "copies": null,
+        "multipleVersions": true
+      },
+      "winningEvidence": {
+        "status": "unverified",
+        "note": "Active status and repeated creative do not prove profitable performance."
+      },
+      "destination": {
+        "observedUrl": "http://www.drsquatch.com/products/doomsday-ultimate-collection",
+        "basis": "Decoded destination from the captured Meta link; final redirect not opened."
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "brand": "Liquid Death",
+      "id": "2054840681894781",
+      "reason": "Celebrity/co-branded campaign context rather than a clearly anonymous scripted character; not admitted under the no-endorsement rule. Performer identity is not independently verified by this thumbnail review."
+    },
+    {
+      "brand": "Liquid Death",
+      "id": "747620751766037",
+      "reason": "Copy explicitly promotes parent endorsement deals and the poster centres a performer in an athlete/parent role; excluded conservatively without full-video eligibility review."
+    },
+    {
+      "brand": "Who Gives A Crap",
+      "id": "1889227809093902",
+      "reason": "Selfie-style presenter offering personal reasons to choose a product; excluded as creator-led recommendation-style content."
+    },
+    {
+      "brand": "Dr. Squatch",
+      "id": "1000571902293674",
+      "reason": "Selfie presenter holding a product in a personal recommendation layout."
+    },
+    {
+      "brand": "Dr. Squatch",
+      "id": "1452673590291154",
+      "reason": "Selfie presenter and personal-experience framing."
+    }
+  ],
+  "brandCounts": {
+    "IKEA": 4,
+    "Liquid Death": 2,
+    "Old Spice": 4,
+    "Dr. Squatch": 4,
+    "Who Gives A Crap": 0
+  },
+  "limits": [
+    "IKEA4, OldSpice4 and DrSquatch4 eligible examples; LiquidDeath2; WGAC0 under conservative no-endorsement screening.",
+    "Style and audience/motivation fields are editorial interpretations.",
+    "Video posters establish only visible content at that frame; no motion, full script or complete cast verification.",
+    "Raw files may contain additional later results; this selection records the observed rows checked in this pass."
+  ],
+  "publishableStills": [
+    "1999294437692920",
+    "1119227083910307",
+    "1881889356124209",
+    "1620319846248457",
+    "1288403139602929",
+    "26521200650892001",
+    "1583717270469113",
+    "1697465168659487",
+    "2633199150457161",
+    "2122686968455093",
+    "1202278005699252",
+    "949454824801269"
+  ]
+}

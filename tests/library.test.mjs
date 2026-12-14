@@ -21,9 +21,9 @@ async function page(options={}){const context=await browser.newContext({viewport
 const gallery=async p=>{await p.goto(base+'formula.html');await p.locator('.gallery-card').first().waitFor();};
 const slug=style=>seed.entries.find(a=>a.styleId===style).slug;
 
-test('all 25 dated sources have real style guides, known credits and valid local media',async()=>{
- assert.equal(seed.entries.length,25);assert.equal(Object.keys(recipes).length,10);
- const counts={};for(const a of seed.entries){counts[a.styleId]=(counts[a.styleId]||0)+1;assert.ok(a.brand&&a.page&&a.source.startsWith('https://www.facebook.com/ads/library/?id='));assert.equal(a.readDate,'2026-12-12');assert.ok(recipes[a.styleId]);if(a.media.src){assert.ok((await stat(path.join(root,a.media.src))).size>100);assert.ok(a.media.width&&a.media.height);}}
+test('dated sources retain the Larine archive and add credited references with valid local media',async()=>{
+ assert.ok(seed.entries.length>25);assert.ok(Object.keys(recipes).length>=12);assert.equal(new Set(seed.entries.map(a=>a.id)).size,seed.entries.length);
+ const counts={};for(const a of seed.entries){if(a.brand==='Larine')counts[a.styleId]=(counts[a.styleId]||0)+1;assert.ok(a.brand&&a.page&&a.source.startsWith('https://www.facebook.com/ads/library/?id='));assert.ok(['2026-12-12','2026-12-14'].includes(a.readDate));assert.ok(recipes[a.styleId]);if(a.media.src){assert.ok((await stat(path.join(root,a.media.src))).size>100);assert.ok(a.media.width&&a.media.height);}}
  assert.deepEqual(counts,{'creator-selfie':3,'3d-animation':6,'product-shot':1,'singing-cartoon':3,'meme-pov':2,stunt:2,'drama-scene':1,'offer-graphic':1,'before-after':1,'confession-story':5});
  for(const [id,r] of Object.entries(recipes)){assert.ok(r.why.length>=2&&r.formula.length>=3&&r.steps.length>=4&&r.estimate.text&&r.guardrails.length);for(const s of r.steps)assert.ok(s.tool&&s.instruction&&s.good);assert.doesNotMatch(JSON.stringify(r),/lorem ipsum|Not recorded/);if(['singing-cartoon','confession-story','3d-animation'].includes(id))assert.ok(r.steps.length>=7&&r.steps.filter(s=>s.prompt).length>=6);}
 });
@@ -38,7 +38,7 @@ test('reference wall opens first without filters, shows every published ad and r
   assert.equal(await p.locator('main > :first-child').getAttribute('class'),'wall-heading');
   assert.ok((await p.locator('.gallery').boundingBox()).y<300,'wall begins near the top');
   assert.equal(await p.getByRole('heading',{level:1}).innerText(),'Learn how brands sell.');
-  await p.waitForFunction(()=>{const vs=[...document.querySelectorAll('.gallery video')].filter(v=>{const r=v.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;});return vs.length>=2&&vs.every(v=>!v.paused&&v.muted&&v.loop&&!v.controls);});
+  await p.waitForFunction(()=>{const vs=[...document.querySelectorAll('.gallery video')].filter(v=>{const r=v.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;});return vs.length>=1&&vs.every(v=>!v.paused&&v.muted&&v.loop&&!v.controls);});
   await p.locator('#pause-previews').click();
   assert.equal(await p.locator('#pause-previews').getAttribute('aria-pressed'),'true');
   assert.equal(await p.locator('.gallery video').evaluateAll(vs=>vs.every(v=>v.paused)),true);
@@ -47,7 +47,7 @@ test('reference wall opens first without filters, shows every published ad and r
   await p.goto(base+'formula.html?style=confession-story&format=Video&angle=obsolete&sort=newest');
   await p.locator('.gallery-card').first().waitFor();
   assert.equal(await p.locator('.gallery-card').count(),publicEntries.length,'old filter links cannot silently hide ads');
-  assert.equal(await p.locator('.gallery-card').first().getAttribute('data-ad'),[...publicEntries].sort((a,b)=>b.copies-a.copies||a.start.localeCompare(b.start))[0].slug);
+  assert.equal(await p.locator('.gallery-card').first().getAttribute('data-ad'),publicEntries.filter(a=>a.brand===publicEntries[0].brand).sort((a,b)=>(b.copies??0)-(a.copies??0)||a.start.localeCompare(b.start))[0].slug);
  }finally{await context.close();}
 });
 
@@ -108,10 +108,10 @@ test('publication excludes influencer-led entries from gallery and direct custom
  assert.equal(allowed({publication:{status:'published'},contentType:'influencer-led'}),false);
  assert.equal(allowed({publication:{status:'draft'},contentType:'app-walkthrough'}),false);
  assert.equal(allowed({contentType:'app-walkthrough'}),false);
- assert.equal(publicEntries.length,22);
+ assert.equal(publicEntries.filter(a=>a.brand==='Larine').length,22);assert.ok(publicEntries.length>22);
  const hidden=seed.entries.filter(a=>a.contentType==='influencer-led');assert.equal(hidden.length,3);
  const {p,context}=await page();try{
-  await gallery(p);assert.equal(await p.locator('.gallery-card').count(),22);assert.equal(await p.locator('#intro-stats').count(),0);
+  await gallery(p);assert.equal(await p.locator('.gallery-card').count(),publicEntries.length);assert.equal(await p.locator('#intro-stats').count(),0);
   assert.equal(await p.locator('[data-filter="style"][data-value="creator-selfie"]').count(),0);
   for(const a of hidden){
    assert.equal(await p.locator('[data-ad="'+a.slug+'"]').count(),0);
@@ -178,5 +178,16 @@ test('style case study shows the original and all three real samples with credit
  assert.match(await p.locator('#findings').innerText(),/Not a proven ad workflow/);assert.equal(await p.locator('.source-video video').evaluate(v=>v.autoplay),false);
  assert.ok((await p.locator('.case-download a[download]').first().getAttribute('href')).endsWith('.zip'));
  for(const width of [390,320]){await p.setViewportSize({width,height:844});assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);}
+ }finally{await context.close();}
+});
+
+
+test('expanded references expose honest strategy notes, omit unknown copy counts and preserve copied attribution',async()=>{
+ const added=publicEntries.filter(a=>a.strategy);assert.ok(added.length>=50);assert.ok(new Set(added.map(a=>a.brand)).size>=15);
+ for(const a of added){assert.equal(a.format,'Image');assert.equal(a.readDate,'2026-12-14');assert.equal(a.evidence.winningVerified,false);assert.equal(a.evidence.performanceVerified,false);assert.ok(a.strategy.audience&&a.strategy.problem&&a.strategy.offer&&a.strategy.hook&&a.strategy.proofShown&&a.strategy.adaptation);assert.ok(a.copies===null||Number.isInteger(a.copies));assert.ok(a.start<=a.readDate);assert.ok((await stat(path.join(root,a.media.poster))).size>100);}
+ const unknown=added.find(a=>a.copies===null);const {p,context}=await page({reducedMotion:'reduce'});try{
+ await gallery(p);await p.locator('.gallery img').evaluateAll(imgs=>{for(const img of imgs)img.loading='eager';});await p.waitForFunction(()=>[...document.querySelectorAll('.gallery img')].every(img=>img.complete&&img.naturalWidth>0));await p.goto(base+'formula.html?ad='+unknown.slug);await p.locator('.strategy-notes').waitFor();assert.match(await p.locator('.strategy-notes').innerText(),/HOW THIS AD SELLS/);assert.match(await p.locator('.evidence-strip').innerText(),/Sales, spend and profitability are not verified/);assert.doesNotMatch(await p.locator('.metadata').innerText(),/null|undefined/);assert.equal(await p.locator('.metadata th').filter({hasText:/^Copies$/}).count(),0);
+ await p.locator('[data-copy-recipe]').click();const text=await p.evaluate(()=>window.__copied);assert.match(text,/STRATEGY NOTES/);assert.ok(text.includes(unknown.strategy.hook));assert.ok(text.includes('Credit: '+unknown.brand));assert.ok(text.includes(unknown.source));
+ for(const width of [1440,390]){await p.setViewportSize({width,height:900});assert.equal(await p.locator('#detail').evaluate(d=>d.scrollWidth>d.clientWidth),false);}
  }finally{await context.close();}
 });

@@ -1,0 +1,540 @@
+{
+  "readDate": "2026-12-14",
+  "entries": [
+    {
+      "id": "1771379777312115",
+      "brand": "Slack",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Google Drive integration",
+      "contentType": "brand-graphic",
+      "angle": "Files and conversations are separated",
+      "hook": "Connect an existing file tool to team chat.",
+      "proofShown": "Integration logos and a small message/file interface.",
+      "CTA": "Get started",
+      "audience": {
+        "text": "Teams using Google Drive",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Files and conversations are separated",
+      "offer": "Google Drive integration",
+      "buyingMotivation": {
+        "text": "Connect existing tools",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=1771379777312115",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-1771379777312115.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the google drive integration structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "1803771877493488",
+      "brand": "Slack",
+      "styleId": "benefit-graphic",
+      "observedStyle": "AI search customer quote",
+      "contentType": "brand-graphic",
+      "angle": "Finding information across conversations",
+      "hook": "Find needed information with AI in Slack.",
+      "proofShown": "Named Anthropic employee quotation and portrait; statement is advertiser testimony, not independently verified.",
+      "CTA": "Get started",
+      "audience": {
+        "text": "Teams with large archives",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Finding information across conversations",
+      "offer": "AI search",
+      "buyingMotivation": {
+        "text": "Retrieve information faster",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=1803771877493488",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-1803771877493488.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the ai search customer quote structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "2377803686294901",
+      "brand": "Slack",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Slackbot customer quote",
+      "contentType": "brand-graphic",
+      "angle": "Slow information updates",
+      "hook": "Storm updates move from days to minutes.",
+      "proofShown": "Named weather-service employee quotation and portrait; timing claim is advertiser testimony, not verified.",
+      "CTA": "Get started",
+      "audience": {
+        "text": "Operational teams",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Slow information updates",
+      "offer": "Slackbot",
+      "buyingMotivation": {
+        "text": "Faster shared updates",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=2377803686294901",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-2377803686294901.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the slackbot customer quote structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "1138935592168775",
+      "brand": "Notion",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Illustrated automation benefit",
+      "contentType": "brand-graphic",
+      "angle": "Routine document work",
+      "hook": "Automate routine work in Notion.",
+      "proofShown": "Conveyor illustration of documents; no measured result.",
+      "CTA": "Learn more",
+      "audience": {
+        "text": "Knowledge workers",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Routine document work",
+      "offer": "AI workspace",
+      "buyingMotivation": {
+        "text": "Reduce repetitive work",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=1138935592168775",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-1138935592168775.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the illustrated automation benefit structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "1699705614855082",
+      "brand": "Notion",
+      "styleId": "offer-graphic",
+      "observedStyle": "Workspace trial graphic",
+      "contentType": "brand-graphic",
+      "angle": "Fragmented work and AI tools",
+      "hook": "One connected workspace for AI and work.",
+      "proofShown": "Feature list and promotional free-trial offer; eligibility needs checking.",
+      "CTA": "Free 3 Month Trial",
+      "audience": {
+        "text": "Teams evaluating Notion AI",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Fragmented work and AI tools",
+      "offer": "Three-month trial; ad also states up to $12,000 of Notion/full AI access",
+      "buyingMotivation": {
+        "text": "Try consolidated tools",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=1699705614855082",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-1699705614855082.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the workspace trial graphic structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "1767536181466972",
+      "brand": "Notion",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Illustrated search benefit",
+      "contentType": "brand-graphic",
+      "angle": "Answers scattered across files and tools",
+      "hook": "Find answers across work tools.",
+      "proofShown": "Search-themed illustration, no quantified outcome.",
+      "CTA": "Learn more",
+      "audience": {
+        "text": "Knowledge workers",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Answers scattered across files and tools",
+      "offer": "Workspace search",
+      "buyingMotivation": {
+        "text": "Find context quickly",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=1767536181466972",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-1767536181466972.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the illustrated search benefit structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "970188542178240",
+      "brand": "Canva",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Customer outcome typography",
+      "contentType": "brand-graphic",
+      "angle": "Inconsistent local branding",
+      "hook": "Restore brand control across franchise locations.",
+      "proofShown": "We Insure co-branding and 130+ locations claim; advertiser assertion not independently verified.",
+      "CTA": "Learn more",
+      "audience": {
+        "text": "Franchise marketing teams",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Inconsistent local branding",
+      "offer": "Canva enterprise customer story",
+      "buyingMotivation": {
+        "text": "Maintain brand consistency",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=970188542178240",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-970188542178240.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the customer outcome typography structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "2039091410074896",
+      "brand": "Canva",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Customer outcome typography",
+      "contentType": "brand-graphic",
+      "angle": "Slow content production",
+      "hook": "Speed up content production.",
+      "proofShown": "We Insure co-branding with weeks-to-minutes claim; advertiser assertion not verified.",
+      "CTA": "Learn more",
+      "audience": {
+        "text": "Distributed marketing teams",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Slow content production",
+      "offer": "Canva customer story",
+      "buyingMotivation": {
+        "text": "Produce approved content faster",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=2039091410074896",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-2039091410074896.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the customer outcome typography structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "28952740690990829",
+      "brand": "Canva",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Brand capability graphic",
+      "contentType": "brand-graphic",
+      "angle": "Requests exceed design capacity",
+      "hook": "A whole company can create on-brand content.",
+      "proofShown": "Expedia co-branding, example design screens and Brand Kit/interface elements.",
+      "CTA": "Learn more",
+      "audience": {
+        "text": "In-house design teams",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Requests exceed design capacity",
+      "offer": "Canva Enterprise Brand Kit",
+      "buyingMotivation": {
+        "text": "Enable colleagues to create safely",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=28952740690990829",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-28952740690990829.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the brand capability graphic structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "1615476040204084",
+      "brand": "Mailchimp",
+      "styleId": "benefit-graphic",
+      "observedStyle": "SMS product graphic",
+      "contentType": "brand-graphic",
+      "angle": "Reaching prospective bookers",
+      "hook": "A booking starts with targeted SMS.",
+      "proofShown": "Illustrated phone with sample marketing SMS; demonstration, not conversion evidence.",
+      "CTA": null,
+      "audience": {
+        "text": "Appointment businesses",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Reaching prospective bookers",
+      "offer": "Targeted SMS",
+      "buyingMotivation": {
+        "text": "Prompt bookings with relevant messages",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=1615476040204084",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-1615476040204084.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the sms product graphic structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "1679267310289757",
+      "brand": "Mailchimp",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Marketing insight benefit",
+      "contentType": "brand-graphic",
+      "angle": "Unclear revenue drivers",
+      "hook": "Understand revenue drivers and repeat useful actions.",
+      "proofShown": "Posed desk scene and interface overlay; no measured outcome.",
+      "CTA": "Sign Up",
+      "audience": {
+        "text": "Marketing teams",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Unclear revenue drivers",
+      "offer": "Marketing insights",
+      "buyingMotivation": {
+        "text": "Decide what to do next",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=1679267310289757",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-1679267310289757.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the marketing insight benefit structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "1382558514049087",
+      "brand": "Mailchimp",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Analytics product graphic",
+      "contentType": "brand-graphic",
+      "angle": "Data is difficult to act on",
+      "hook": "Turn insights into clear next steps.",
+      "proofShown": "Stylized analytics question and chart interface.",
+      "CTA": "Sign Up",
+      "audience": {
+        "text": "Small-business marketers",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Data is difficult to act on",
+      "offer": "Analytics AI",
+      "buyingMotivation": {
+        "text": "Get actionable insight",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=1382558514049087",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-1382558514049087.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the analytics product graphic structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "28474868212155057",
+      "brand": "Mailchimp",
+      "styleId": "benefit-graphic",
+      "observedStyle": "AI insight benefit",
+      "contentType": "brand-graphic",
+      "angle": "Uncertain campaign performance",
+      "hook": "Identify what is performing.",
+      "proofShown": "Posed worker and stylized Mailchimp insights overlay.",
+      "CTA": "Sign Up",
+      "audience": {
+        "text": "Marketers",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Uncertain campaign performance",
+      "offer": "Intuit Intelligence",
+      "buyingMotivation": {
+        "text": "Identify useful actions",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=28474868212155057",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-28474868212155057.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the ai insight benefit structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "1304008991871792",
+      "brand": "monday.com",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Before-and-after abstract graphic",
+      "contentType": "brand-graphic",
+      "angle": "Disorganized work",
+      "hook": "Work becomes simpler.",
+      "proofShown": "Abstract disordered bars contrasted with orderly task rows; visual metaphor.",
+      "CTA": "Sign Up",
+      "audience": {
+        "text": "Teams managing processes",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Disorganized work",
+      "offer": "Work-management platform",
+      "buyingMotivation": {
+        "text": "Simplify coordination",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=1304008991871792",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-1304008991871792.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the before-and-after abstract graphic structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "985138534096467",
+      "brand": "monday.com",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Character and dashboard benefit",
+      "contentType": "brand-graphic",
+      "angle": "Work tools feel cumbersome",
+      "hook": "Workflows can be enjoyable to use.",
+      "proofShown": "Purple llama character and task/dashboard interface; no measured result.",
+      "CTA": "Sign Up",
+      "audience": {
+        "text": "Business teams",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Work tools feel cumbersome",
+      "offer": "Workflows and dashboards",
+      "buyingMotivation": {
+        "text": "Adopt usable work tools",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=985138534096467",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-985138534096467.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the character and dashboard benefit structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "1413438564257647",
+      "brand": "monday.com",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Automation benefit graphic",
+      "contentType": "brand-graphic",
+      "angle": "Manual work",
+      "hook": "Skip repetitive work through automation.",
+      "proofShown": "Posed person holding a phone and automation headline.",
+      "CTA": "Get your workflows automated",
+      "audience": {
+        "text": "Teams handling repetitive tasks",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Manual work",
+      "offer": "AI workspace automation",
+      "buyingMotivation": {
+        "text": "Automate routine tasks",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=1413438564257647",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-1413438564257647.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the automation benefit graphic structure, not the source brand identity, portrait, claim or artwork."
+    },
+    {
+      "id": "2294972091324690",
+      "brand": "monday.com",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Unified workspace benefit",
+      "contentType": "brand-graphic",
+      "angle": "Work scattered across systems",
+      "hook": "Bring everything you run into one place.",
+      "proofShown": "Posed workplace image with consolidation message; no workflow result demonstrated.",
+      "CTA": "Try monday AI workspace",
+      "audience": {
+        "text": "Operations and project teams",
+        "basis": "editorial interpretation"
+      },
+      "problem": "Work scattered across systems",
+      "offer": "AI workspace",
+      "buyingMotivation": {
+        "text": "Coordinate work centrally",
+        "basis": "editorial interpretation"
+      },
+      "source": "https://www.facebook.com/ads/library/?id=2294972091324690",
+      "reason": "Distinct still from exact brand publisher; actual creative inspected. No influencer-led endorsement observed.",
+      "inspection": {
+        "type": "full still image + Meta ad card text",
+        "readDate": "2026-12-14",
+        "localImage": "/tmp/wildrose-library-expansion/software-2294972091324690.jpg",
+        "contactSheet": "/tmp/wildrose-library-expansion/software-contact.jpg",
+        "limits": "Customer quotes and displayed numerical claims are advertiser assertions; not independently substantiated. Audience/motivation inferred. No winning or profitability claim."
+      },
+      "promptGuidance": "Use your own assets, original copy and supportable facts; preserve the unified workspace benefit structure, not the source brand identity, portrait, claim or artwork."
+    }
+  ],
+  "excluded": "All videos; duplicate Slack quotation creative; Monday Sarah carousel (unverified speaker identity and multi-image context).",
+  "counts": {
+    "Slack": 3,
+    "Notion": 3,
+    "Canva": 3,
+    "Mailchimp": 4,
+    "monday.com": 4
+  }
+}
