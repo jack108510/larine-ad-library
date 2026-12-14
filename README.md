@@ -6,7 +6,7 @@ A Wildrose Automations library. The existing layout, typography and orange/black
 
 A buildless static curator gallery, using 22 public entries from the existing 25 Larine source ads read in Meta's Ad Library on December 12, 2026. The build guide is the product; the ad is the credited reference. The UI takes visual inspiration from Prompt Motion without using its branding or assets.
 
-- `index.html` and `formula.html`: the same gallery, filterable by style, angle and format, with evidence-based sorting and deep-linked detail guides.
+- `index.html` and `formula.html`: the same reference wall, with all published ads in evidence-based order and deep-linked detail guides. The introduction, lead-guide shelf and filter bar have been removed.
 - `customize.html?ad=<slug>`: live recipe customization with highlighted substitutions, copying and text export.
 - `data/ads.json`: source credits, dated evidence, media, slugs, style assignments and reference framing.
 - `data/recipes.json`: 10 stored production guides, nine currently public. Comic/cartoon (optional musical adaptation), Confession story and 3D animation each have 8 distinct production steps.
@@ -29,7 +29,7 @@ npm test
 
 The tests start their own local HTTP server and run Chrome with Playwright. Google Chrome must be installed; `PLAYWRIGHT_CHANNEL` can select another installed channel. Set `SITE_URL=https://jack108510.github.io/larine-ad-library/` to test the deployed site. Screenshots and acceptance notes are in [reports/verification.md](reports/verification.md).
 
-Checks cover seed integrity, contextual filter counts and URL reloads, empty states, autoplay/pause/reduced motion, persistent poster fallback under blocked video playback, modal focus/Escape/deep links/prev-next, video controls, safe live substitution, source credit on copies and exports, and layouts at 1440, 768, 390 and 320 pixels.
+Checks cover seed integrity, the wall-first homepage, legacy URLs, autoplay/pause/reduced motion, persistent poster fallback under blocked video playback, modal focus/Escape/deep links/prev-next, video controls, safe live substitution, source credit on copies and exports, and layouts at 1440, 768, 390 and 320 pixels.
 
 ## Add a source or a style
 
@@ -54,7 +54,7 @@ GitHub Pages publishes the root of `main`. Exclude `node_modules` and scratch do
 
 ## Guide-first redesign — December 13, 2026
 
-The homepage leads with three detailed guides, followed by the credited reference wall. The main action opens a guide; there is no visual builder. Existing optional text substitution remains available at its direct URL and is described as substitution rather than completed production.
+The homepage now opens directly on the credited reference wall. The earlier introduction and three-guide shelf were removed at the owner’s request. The main action opens a guide; there is no visual builder. Existing optional text substitution remains available at its direct URL and is described as substitution rather than completed production.
 
 Every recipe is labelled **Written guide — not production-tested**. Each production step has explicit `inputs`, `output` and `handoff` fields alongside the existing instructions, prompt and quality check. Guides include a preparation list, a collapsible checklist and troubleshooting. The three lead recipes have not yet been used to complete paid-tool production tests. Short public styles have their own shot/layout plans; still offers are not assigned a four-shot video narrative.
 
@@ -64,7 +64,7 @@ See [redesign verification and screenshots](reports/redesign/verification.md).
 
 ## Tool recommendation evidence
 
-`data/tool-evidence.json` stores provider capability summaries, the editorial reason for recommending a tool, limitations, primary-source URLs, documentation-review dates and optional test records. Steps reference these profiles using `toolRefs`; guides store `stylePriorities` and an optional `productionTest`. The homepage explains the evidence levels; the guide and each applicable step expose the linked rationale. Full-guide copies/exports include the evidence. Individual prompt copies delimit recommendation notes and source credit from the actual generation prompt.
+`data/tool-evidence.json` stores provider capability summaries, the editorial reason for recommending a tool, limitations, primary-source URLs, documentation-review dates and optional test records. Steps reference these profiles using `toolRefs`; guides store `stylePriorities` and an optional `productionTest`. The guide and each applicable step expose the evidence levels and linked rationale. Full-guide copies/exports include the evidence. Individual prompt copies delimit recommendation notes and source credit from the actual generation prompt.
 
 - **Documented:** the linked source supports the capability; this does not establish output quality for the style.
 - **Tested by us:** a tool test must have a date, model/version, matching style ID, method and result URL. A test of another style does not promote the current recommendation.

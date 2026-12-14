@@ -28,17 +28,26 @@ test('all 25 dated sources have real style guides, known credits and valid local
  for(const [id,r] of Object.entries(recipes)){assert.ok(r.why.length>=2&&r.formula.length>=3&&r.steps.length>=4&&r.estimate.text&&r.guardrails.length);for(const s of r.steps)assert.ok(s.tool&&s.instruction&&s.good);assert.doesNotMatch(JSON.stringify(r),/lorem ipsum|Not recorded/);if(['singing-cartoon','confession-story','3d-animation'].includes(id))assert.ok(r.steps.length>=7&&r.steps.filter(s=>s.prompt).length>=6);}
 });
 
-test('gallery combines filters and contextual counts, persists URL, pauses motion and sorts observed evidence',async()=>{
- const {p,context}=await page();try{await gallery(p);assert.equal(await p.locator('.gallery-card').count(),22);assert.equal(await p.locator('.submit-tile').count(),1);assert.equal(await p.locator('.wall-column').count(),4);
- await p.locator('.gallery-card').first().scrollIntoViewIfNeeded();
- await p.waitForFunction(()=>{const vs=[...document.querySelectorAll('.gallery video')].filter(v=>{const r=v.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;});return vs.length>=2&&vs.every(v=>!v.paused&&v.muted&&v.loop&&!v.controls);});
- await p.locator('#pause-previews').click();assert.equal(await p.locator('#pause-previews').getAttribute('aria-pressed'),'true');assert.equal(await p.locator('.gallery video').evaluateAll(vs=>vs.every(v=>v.paused)),true);
- await p.locator('[data-filter="format"][data-value="Image"]').click();assert.equal(await p.locator('.gallery-card').count(),7);assert.equal(await p.locator('[data-filter="style"][data-value="creator-selfie"]').count(),0);assert.equal(await p.locator('[data-filter="style"][data-value="stunt"]').isDisabled(),true);assert.match(p.url(),/format=Image/);
- await p.locator('[data-filter="style"][data-value="confession-story"]').click();assert.equal(await p.locator('.gallery-card').count(),5);assert.equal(await p.locator('[data-filter="angle"][data-value="Dental insider"] small').innerText(),'3');
- await p.locator('[data-filter="angle"][data-value="Dental insider"]').click();assert.equal(await p.locator('.gallery-card').count(),3);await p.reload();await p.locator('.gallery-card').first().waitFor();assert.equal(await p.locator('.gallery-card').count(),3);assert.equal(await p.locator('[data-filter="angle"][data-value="Dental insider"]').getAttribute('aria-pressed'),'true');
- await p.locator('[data-filter="angle"][data-value="Dental insider"]').click();assert.equal(await p.locator('.gallery-card').count(),5);
- await p.goto(base+'formula.html?style=confession-story&format=Video');await p.getByText('No ads match these filters.',{exact:true}).waitFor();
- await p.goto(base+'formula.html?sort=newest');await p.locator('.gallery-card').first().waitFor();assert.equal(await p.locator('.gallery-card').first().getAttribute('data-ad'),[...publicEntries].sort((a,b)=>b.start.localeCompare(a.start)||b.copies-a.copies)[0].slug);
+test('reference wall opens first without filters, shows every published ad and retains pause controls',async()=>{
+ const {p,context}=await page();try{
+  await gallery(p);
+  assert.equal(await p.locator('.gallery-card').count(),publicEntries.length);
+  assert.equal(await p.locator('.submit-tile').count(),1);
+  assert.equal(await p.locator('.wall-column').count(),4);
+  assert.equal(await p.locator('.intro,.guide-shelf,.discovery,[data-filter],#sort,#start-customize').count(),0);
+  assert.equal(await p.locator('main > :first-child').getAttribute('class'),'wall-heading');
+  assert.ok((await p.locator('.gallery').boundingBox()).y<300,'wall begins near the top');
+  assert.equal(await p.getByRole('heading',{level:1}).innerText(),'Find a style that fits.');
+  await p.waitForFunction(()=>{const vs=[...document.querySelectorAll('.gallery video')].filter(v=>{const r=v.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;});return vs.length>=2&&vs.every(v=>!v.paused&&v.muted&&v.loop&&!v.controls);});
+  await p.locator('#pause-previews').click();
+  assert.equal(await p.locator('#pause-previews').getAttribute('aria-pressed'),'true');
+  assert.equal(await p.locator('.gallery video').evaluateAll(vs=>vs.every(v=>v.paused)),true);
+  await p.reload();await p.locator('.gallery-card').first().waitFor();
+  assert.equal(await p.locator('#pause-previews').getAttribute('aria-pressed'),'true');
+  await p.goto(base+'formula.html?style=confession-story&format=Video&angle=obsolete&sort=newest');
+  await p.locator('.gallery-card').first().waitFor();
+  assert.equal(await p.locator('.gallery-card').count(),publicEntries.length,'old filter links cannot silently hide ads');
+  assert.equal(await p.locator('.gallery-card').first().getAttribute('data-ad'),[...publicEntries].sort((a,b)=>b.copies-a.copies||a.start.localeCompare(b.start))[0].slug);
  }finally{await context.close();}
 });
 
@@ -78,7 +87,7 @@ test('gallery keeps real thumbnails visible when video loading and autoplay are 
   await p.addInitScript(()=>{HTMLMediaElement.prototype.play=function(){return Promise.reject(new DOMException('Autoplay blocked','NotAllowedError'));};});
   await p.route('**/videos/*.mp4',route=>route.abort());
   await gallery(p);
-  const tiles=p.locator('.tile-video');assert.equal(await tiles.count(),12);
+  const tiles=p.locator('.tile-video');assert.equal(await tiles.count(),publicEntries.filter(a=>a.format==='Video'&&a.media.src).length);
   for(let i=0;i<await tiles.count();i++){
    const tile=tiles.nth(i);await tile.scrollIntoViewIfNeeded();
    const image=tile.locator('.tile-poster');await image.evaluate(img=>img.complete&&img.naturalWidth>0?Promise.resolve():new Promise((resolve,reject)=>{img.addEventListener('load',resolve,{once:true});img.addEventListener('error',reject,{once:true});}));
@@ -91,7 +100,7 @@ test('gallery keeps real thumbnails visible when video loading and autoplay are 
 });
 
 
-test('publication excludes influencer-led entries from gallery, filters and direct customization links while permitting app walkthroughs',async()=>{
+test('publication excludes influencer-led entries from gallery and direct customization links while permitting app walkthroughs',async()=>{
  const source=await readFile(path.join(root,'assets/app.js'),'utf8');
  const fn=source.match(/function isPublicEntry\(ad\)\{[^\n]+\}/)[0];
  const allowed=vm.runInNewContext(fn+';isPublicEntry');
@@ -102,7 +111,7 @@ test('publication excludes influencer-led entries from gallery, filters and dire
  assert.equal(publicEntries.length,22);
  const hidden=seed.entries.filter(a=>a.contentType==='influencer-led');assert.equal(hidden.length,3);
  const {p,context}=await page();try{
-  await gallery(p);assert.equal(await p.locator('.gallery-card').count(),22);assert.match(await p.locator('#intro-stats').innerText(),/9 build guides/);
+  await gallery(p);assert.equal(await p.locator('.gallery-card').count(),22);assert.equal(await p.locator('#intro-stats').count(),0);
   assert.equal(await p.locator('[data-filter="style"][data-value="creator-selfie"]').count(),0);
   for(const a of hidden){
    assert.equal(await p.locator('[data-ad="'+a.slug+'"]').count(),0);
@@ -113,13 +122,11 @@ test('publication excludes influencer-led entries from gallery, filters and dire
 });
 
 
-test('guide-first navigation exposes real handoffs and keeps untested recipes honest',async()=>{
+test('reference cards open production guides with real handoffs and honest evidence',async()=>{
  const {p,context}=await page({reducedMotion:'reduce'});try{
- await gallery(p);assert.equal(await p.locator('.lead-guide').count(),3);
- assert.match(await p.locator('#start-customize').innerText(),/Read a build guide/);
- assert.ok(!(await p.locator('#start-customize').getAttribute('href')).includes('customize.html'));
+ await gallery(p);assert.equal(await p.locator('.lead-guide').count(),0);
  assert.equal(await p.locator('.gallery video').evaluateAll(vs=>vs.every(v=>!v.getAttribute('src'))),true);
- await p.locator('.guide-link').first().click();
+ await p.locator('.gallery-card[data-ad="'+slug('singing-cartoon')+'"]').click();
  assert.match(await p.locator('.guide-title-row').innerText(),/not production-tested/);
  const before=await p.locator('.preparation').boundingBox(),step=await p.locator('.recipe-step').first().boundingBox();assert.ok(before.y<step.y);
  assert.equal(await p.locator('.recipe-step .step-input').count(),8);assert.equal(await p.locator('.recipe-step .handoff').count(),8);
@@ -150,8 +157,8 @@ test('recommendation evidence stays scoped to documentation until real test reco
  assert.equal(production({productionTest:null}),false);assert.equal(production({productionTest:{date:'2026-12-13',resultUrl:'https://example.test/ad'}}),false);
  assert.equal(production({productionTest:{date:'2026-12-13',resultUrl:'https://example.test/ad',tools:['fixture-model'],costUsd:1,handsOnMinutes:2,lessons:'Synthetic gate check'}}),true);
  const {p,context}=await page({reducedMotion:'reduce'});try{
- await gallery(p);await p.locator('.home-evidence summary').click();assert.match(await p.locator('#evidence-legend').innerText(),/Documented/);assert.match(await p.locator('#evidence-legend').innerText(),/Tested by us/);assert.match(await p.locator('#evidence-legend').innerText(),/Production-tested/);
- await p.locator('.guide-link').first().click();await p.locator('#guide-tool-evidence summary').first().click();
+ await gallery(p);assert.equal(await p.locator('.home-evidence').count(),0);
+ await p.locator('.gallery-card[data-ad="'+slug('singing-cartoon')+'"]').click();await p.locator('#guide-tool-evidence summary').first().click();
  assert.ok(await p.locator('#guide-tool-evidence [data-evidence-level="documented"]').count());assert.equal(await p.locator('#detail [data-evidence-level="tested"]').count(),0);
  const hedra=p.locator('#guide-tool-evidence .tool-evidence-card').filter({has:p.getByRole('heading',{name:'Hedra Character-3',exact:true})});assert.match(await hedra.innerText(),/Suggested · verify first/);assert.match(await hedra.innerText(),/availability remain unverified/);
  await p.locator('[data-copy-recipe]').click();let text=await p.evaluate(()=>window.__copied);assert.match(text,/TOOL SELECTION & EVIDENCE/);assert.match(text,/No style-specific output test recorded/);assert.match(text,/https:\/\/suno.com\/tools\/song-maker/);assert.match(text,/Credit: Larine/);
