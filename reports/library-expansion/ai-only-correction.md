@@ -1,5 +1,7 @@
 # AI-only correction — December 14, 2026
 
+**Historical policy, superseded by the owner’s visual-rule clarification.** Cartoons, animation, demos and designed graphics can qualify without creator evidence. Realistic-looking people are excluded. See AGENTS.md and visual-selection.md.
+
 The owner requires every public advertising reference to be AI-generated. The previous multi-brand expansion did not establish this. All 74 previously public entries now have `publication.status: pending-ai-verification`; the three original influencer entries remain hidden. No entries are currently eligible. Assets and research are retained for review, with no destructive deletion.
 
 The shared publication gate requires published status, non-influencer classification, verified AI provenance and a qualifying evidence source with an HTTPS URL, statement and checked date. It covers gallery, detail links and customization links. Editorial resemblance, AI product subject matter and animation alone are insufficient. Evidence still requires human/agent source review; a structurally valid record does not establish truth.

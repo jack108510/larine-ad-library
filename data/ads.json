@@ -33,11 +33,20 @@
       "contentType": "influencer-led",
       "publication": {
         "status": "hidden",
-        "reason": "Influencer endorsements and creator-led UGC are outside the public collection."
+        "previousStatus": "hidden",
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -70,13 +79,21 @@
       },
       "contentType": "animation",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -110,13 +127,21 @@
       "language": "Spanish",
       "contentType": "product-visual",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -149,13 +174,21 @@
       },
       "contentType": "animation",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Stylized 2D cartoon characters throughout the inspected timeline samples."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Video frames sampled every 2 seconds across the full duration (111 frames)",
+        "notes": "Stylized 2D cartoon characters throughout the inspected timeline samples."
       }
     },
     {
@@ -188,13 +221,21 @@
       },
       "contentType": "animation",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Stylized 2D cartoon characters throughout the inspected timeline samples."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Video frames sampled every 2 seconds across the full duration (170 frames)",
+        "notes": "Stylized 2D cartoon characters throughout the inspected timeline samples."
       }
     },
     {
@@ -227,13 +268,21 @@
       },
       "contentType": "animation",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Stylized 2D cartoon characters throughout the inspected timeline samples."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Video frames sampled every 2 seconds across the full duration (81 frames)",
+        "notes": "Stylized 2D cartoon characters throughout the inspected timeline samples."
       }
     },
     {
@@ -266,13 +315,21 @@
       },
       "contentType": "animation",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": null,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       }
     },
     {
@@ -305,13 +362,21 @@
       },
       "contentType": "animation",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -344,13 +409,21 @@
       },
       "contentType": "meme",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -383,13 +456,21 @@
       },
       "contentType": "stunt",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -422,13 +503,21 @@
       },
       "contentType": "stunt",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -461,13 +550,21 @@
       "language": "Spanish",
       "contentType": "drama-scene",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -499,13 +596,21 @@
       },
       "contentType": "animation",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Stylized 3D skeleton characters and animated explanatory sequences in the inspected timeline samples."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "animation",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Video frames sampled every 2 seconds across the full duration (126 frames)",
+        "notes": "Stylized 3D skeleton characters and animated explanatory sequences in the inspected timeline samples."
       }
     },
     {
@@ -540,11 +645,20 @@
       "contentType": "influencer-led",
       "publication": {
         "status": "hidden",
-        "reason": "Influencer endorsements and creator-led UGC are outside the public collection."
+        "previousStatus": "hidden",
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -577,13 +691,21 @@
       },
       "contentType": "meme",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -618,11 +740,20 @@
       "contentType": "influencer-led",
       "publication": {
         "status": "hidden",
-        "reason": "Influencer endorsements and creator-led UGC are outside the public collection."
+        "previousStatus": "hidden",
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -654,13 +785,21 @@
       },
       "contentType": "animation",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -693,13 +832,21 @@
       },
       "contentType": "animation",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "16 evenly spaced video frames",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -731,13 +878,21 @@
       },
       "contentType": "offer-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -769,13 +924,21 @@
       },
       "contentType": "before-after",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -807,13 +970,21 @@
       },
       "contentType": "story",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -845,13 +1016,21 @@
       },
       "contentType": "story",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -883,13 +1062,21 @@
       },
       "contentType": "story",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -921,13 +1108,21 @@
       },
       "contentType": "story",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -959,13 +1154,21 @@
       },
       "contentType": "story",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -997,9 +1200,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       },
       "strategy": {
         "category": "Home & furniture",
@@ -1022,6 +1225,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": null,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       }
     },
     {
@@ -1053,9 +1264,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       },
       "strategy": {
         "category": "Home & furniture",
@@ -1078,6 +1289,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": null,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       }
     },
     {
@@ -1109,9 +1328,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "strategy": {
         "category": "Home & furniture",
@@ -1134,6 +1353,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -1165,9 +1392,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       },
       "strategy": {
         "category": "Home & furniture",
@@ -1190,6 +1417,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": null,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       }
     },
     {
@@ -1221,9 +1456,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Beverages",
@@ -1246,6 +1481,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -1277,9 +1520,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Beverages",
@@ -1302,6 +1545,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -1333,9 +1584,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Personal care",
@@ -1358,6 +1609,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -1389,9 +1648,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Personal care",
@@ -1414,6 +1673,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -1445,9 +1712,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "strategy": {
         "category": "Personal care",
@@ -1470,6 +1737,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -1501,9 +1776,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Personal care",
@@ -1526,6 +1801,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -1557,9 +1840,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Personal care",
@@ -1582,6 +1865,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -1613,9 +1904,9 @@
       },
       "contentType": "brand_product_creative",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Personal care",
@@ -1638,6 +1929,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -1669,9 +1968,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "CRM and marketing software",
@@ -1694,6 +1993,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -1725,9 +2032,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "CRM and marketing software",
@@ -1750,6 +2057,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -1781,9 +2096,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "CRM and marketing software",
@@ -1806,6 +2121,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -1837,9 +2160,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "CRM and marketing software",
@@ -1862,6 +2185,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -1893,9 +2224,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "strategy": {
         "category": "File collaboration software",
@@ -1918,6 +2249,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -1949,9 +2288,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "File collaboration software",
@@ -1974,6 +2313,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2005,9 +2352,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "File collaboration software",
@@ -2030,6 +2377,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2061,9 +2416,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Writing software",
@@ -2086,6 +2441,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2117,9 +2480,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Writing software",
@@ -2142,6 +2505,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2173,9 +2544,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Creative and document software",
@@ -2198,6 +2569,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2229,9 +2608,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Creative and document software",
@@ -2254,6 +2633,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2285,9 +2672,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Creative and document software",
@@ -2310,6 +2697,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2341,9 +2736,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Creative and document software",
@@ -2366,6 +2761,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2397,9 +2800,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "strategy": {
         "category": "Video marketing software",
@@ -2422,6 +2825,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -2453,9 +2864,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Video marketing software",
@@ -2478,6 +2889,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2509,9 +2928,9 @@
       },
       "contentType": "image",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       },
       "strategy": {
         "category": "Travel accommodation marketplace",
@@ -2534,6 +2953,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": null,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       }
     },
     {
@@ -2565,9 +2992,9 @@
       },
       "contentType": "image",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       },
       "strategy": {
         "category": "Travel accommodation marketplace",
@@ -2590,6 +3017,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": null,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       }
     },
     {
@@ -2621,9 +3056,9 @@
       },
       "contentType": "image",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       },
       "strategy": {
         "category": "Travel accommodation marketplace",
@@ -2646,6 +3081,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": null,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       }
     },
     {
@@ -2677,9 +3120,9 @@
       },
       "contentType": "image",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       },
       "strategy": {
         "category": "Travel accommodation marketplace",
@@ -2702,6 +3145,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": null,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Ordinary photographic scene or unclear human rendering; outside the selected cartoon/demo/graphic collection."
       }
     },
     {
@@ -2733,9 +3184,9 @@
       },
       "contentType": "image",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Insurance and insurance agency services",
@@ -2758,6 +3209,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2789,9 +3248,9 @@
       },
       "contentType": "image",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Insurance and insurance agency services",
@@ -2814,6 +3273,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2845,9 +3312,9 @@
       },
       "contentType": "image",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Ride booking service",
@@ -2870,6 +3337,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2901,9 +3376,9 @@
       },
       "contentType": "image",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Ride booking service",
@@ -2926,6 +3401,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -2957,9 +3440,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Team communication software",
@@ -2982,6 +3465,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -3013,9 +3504,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "strategy": {
         "category": "Team communication software",
@@ -3038,6 +3529,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -3069,9 +3568,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "strategy": {
         "category": "Team communication software",
@@ -3094,6 +3593,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -3125,9 +3632,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Knowledge and project workspace",
@@ -3150,6 +3657,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -3181,9 +3696,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Knowledge and project workspace",
@@ -3206,6 +3721,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -3237,9 +3760,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Knowledge and project workspace",
@@ -3262,6 +3785,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -3293,9 +3824,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Visual communication software",
@@ -3318,6 +3849,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -3349,9 +3888,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Visual communication software",
@@ -3374,6 +3913,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -3405,9 +3952,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "strategy": {
         "category": "Visual communication software",
@@ -3430,6 +3977,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -3461,9 +4016,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Marketing automation software",
@@ -3486,6 +4041,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -3517,9 +4080,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "strategy": {
         "category": "Marketing automation software",
@@ -3542,6 +4105,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -3573,9 +4144,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Marketing automation software",
@@ -3598,6 +4169,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Product/interface demonstration graphic; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -3629,9 +4208,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "strategy": {
         "category": "Marketing automation software",
@@ -3654,6 +4233,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -3685,9 +4272,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Work management software",
@@ -3710,6 +4297,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -3741,9 +4336,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "published",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       },
       "strategy": {
         "category": "Work management software",
@@ -3766,6 +4361,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
       }
     },
     {
@@ -3797,9 +4400,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "strategy": {
         "category": "Work management software",
@@ -3822,6 +4425,14 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     },
     {
@@ -3853,9 +4464,9 @@
       },
       "contentType": "brand-graphic",
       "publication": {
-        "status": "pending-ai-verification",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "AI generation of the reference creative has not been substantiated. Hold from gallery and direct detail/customization routes."
+        "reason": "Realistic-looking people or human close-ups appear in the creative."
       },
       "strategy": {
         "category": "Work management software",
@@ -3878,18 +4489,31 @@
       "aiProvenance": {
         "status": "unverified",
         "sources": []
+      },
+      "visualReview": {
+        "status": "excluded",
+        "category": "other",
+        "realisticPeople": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
     }
   ],
   "latestReadDate": "2026-12-14",
   "eligibilityPolicy": {
-    "version": 1,
-    "aiGeneratedRequired": true,
-    "acceptedEvidence": [
-      "creator-disclosure",
-      "brand-disclosure",
-      "production-record"
+    "version": 2,
+    "selectionMode": "visual-style",
+    "visualReviewRequired": true,
+    "realisticPeopleAllowed": false,
+    "productionDisclosureRequired": false,
+    "eligibleFormats": [
+      "cartoon",
+      "animation",
+      "product-demo",
+      "motion-graphic",
+      "graphic"
     ],
-    "rule": "The reference creative itself must be generated with AI. AI products, animation, AI-written analysis and visual guesses do not qualify. Human filming or conventional graphics remain ineligible without qualifying evidence."
+    "rule": "Select cartoons, animation, product/app demos and designed graphics by visual review. Exclude realistic-looking people even when AI-generated, mixed videos that include them, influencer content and ordinary photographic scene ads. Formal proof of generation is not required. Do not claim verified AI production without evidence."
   }
 }

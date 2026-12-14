@@ -9,7 +9,7 @@ import {chromium} from 'playwright';
 const root=path.resolve(import.meta.dirname,'..');
 const seed=JSON.parse(await readFile(path.join(root,'data/ads.json'),'utf8'));
 // Synthetic eligibility fixtures exercise existing UI only; none asserts real AI provenance.
-const fixtureSeed={...seed,entries:seed.entries.map(a=>({...a,publication:{...a.publication,status:a.publication.previousStatus||a.publication.status},aiProvenance:{status:'verified',sources:[{kind:'production-record',url:'https://example.test/synthetic-record',statement:'Synthetic UI test fixture, not real provenance.',checkedAt:'2026-12-14'}]}}))};
+const fixtureSeed={...seed,entries:seed.entries.map(a=>({...a,publication:{...a.publication,status:a.publication.previousStatus||a.publication.status},visualReview:{status:'approved',category:'cartoon',realisticPeople:false,reviewedAt:'2026-12-14',notes:'Synthetic UI fixture; not an actual visual classification.',scope:'Synthetic UI test'}}))};
 const publicEntries=fixtureSeed.entries.filter(a=>a.publication?.status==='published'&&a.contentType!=='influencer-led');
 const recipes=JSON.parse(await readFile(path.join(root,'data/recipes.json'),'utf8'));
 let browser,server,base=process.env.SITE_URL;
@@ -39,7 +39,7 @@ test('reference wall opens first without filters, shows every published ad and r
   assert.equal(await p.locator('.intro,.guide-shelf,.discovery,[data-filter],#sort,#start-customize').count(),0);
   assert.equal(await p.locator('main > :first-child').getAttribute('class'),'wall-heading');
   assert.ok((await p.locator('.gallery').boundingBox()).y<300,'wall begins near the top');
-  assert.equal(await p.getByRole('heading',{level:1}).innerText(),'Learn from AI-generated ads.');
+  assert.equal(await p.getByRole('heading',{level:1}).innerText(),'Cartoons, animation & demos.');
   await p.waitForFunction(()=>{const vs=[...document.querySelectorAll('.gallery video')].filter(v=>{const r=v.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;});return vs.length>=1&&vs.every(v=>!v.paused&&v.muted&&v.loop&&!v.controls);});
   await p.locator('#pause-previews').click();
   assert.equal(await p.locator('#pause-previews').getAttribute('aria-pressed'),'true');
@@ -106,7 +106,13 @@ test('publication excludes influencer-led entries from gallery and direct custom
  const source=await readFile(path.join(root,'assets/app.js'),'utf8');
  const fn=source.match(/function isPublicEntry\(ad\)\{[^\n]+\}/)[0];
  const allowed=vm.runInNewContext(fn+';isPublicEntry');
- const evidence=fixtureSeed.entries[0].aiProvenance;assert.equal(allowed({publication:{status:'published'},contentType:'app-walkthrough',productCategory:'micro-saas',creator:'AI artist'}),false);assert.equal(allowed({publication:{status:'published'},contentType:'app-walkthrough',aiProvenance:evidence}),true);assert.equal(allowed({publication:{status:'published'},contentType:'animation',aiProvenance:{status:'verified',sources:[]}}),false);for(const bad of [{kind:'visual-guess'},{url:'javascript:alert(1)'},{statement:''},{checkedAt:''}])assert.equal(allowed({publication:{status:'published'},contentType:'animation',aiProvenance:{status:'verified',sources:[{...evidence.sources[0],...bad}]}}),false);assert.equal(allowed({publication:{status:'published'},contentType:'influencer-led',aiProvenance:evidence}),false);
+ const review=fixtureSeed.entries[0].visualReview;
+ const ad={publication:{status:'published'},contentType:'app-walkthrough',aiProvenance:{status:'unverified',sources:[]}};
+ assert.equal(allowed(ad),false);assert.equal(allowed({...ad,visualReview:{...review,category:'product-demo'}}),true);
+ assert.equal(allowed({...ad,visualReview:{...review,category:'cartoon'}}),true);
+ for(const change of [{realisticPeople:true},{realisticPeople:null},{status:'pending'},{category:'photographic-scene'},{notes:''}])assert.equal(allowed({...ad,visualReview:{...review,...change}}),false);
+ assert.equal(allowed({...ad,aiProvenance:{status:'verified',sources:[]},visualReview:{...review,realisticPeople:true}}),false);
+ assert.equal(allowed({...ad,contentType:'influencer-led',visualReview:review}),false);
  assert.equal(allowed({publication:{status:'published'},contentType:'influencer-led'}),false);
  assert.equal(allowed({publication:{status:'draft'},contentType:'app-walkthrough'}),false);
  assert.equal(allowed({contentType:'app-walkthrough'}),false);
@@ -195,17 +201,19 @@ test('expanded references expose honest strategy notes, omit unknown copy counts
 });
 
 
-test('actual catalog quarantines every unverified reference across gallery and direct routes',async()=>{
- assert.equal(seed.eligibilityPolicy.aiGeneratedRequired,true);
- assert.equal(seed.entries.filter(a=>a.publication.status==='pending-ai-verification').length,74);
- assert.equal(seed.entries.filter(a=>a.publication.status==='published').length,0);
+test('actual catalog restores cartoons and demos while excluding realistic people on every route',async()=>{
+ assert.equal(seed.eligibilityPolicy.realisticPeopleAllowed,false);assert.equal(seed.eligibilityPolicy.productionDisclosureRequired,false);
+ const actual=seed.entries.filter(a=>a.publication.status==='published');assert.equal(actual.length,39);assert.equal(actual.filter(a=>a.format==='Video').length,4);
+ for(const a of actual){assert.equal(a.visualReview.status,'approved');assert.equal(a.visualReview.realisticPeople,false);assert.ok(a.visualReview.notes&&a.visualReview.scope&&a.visualReview.reviewedAt);}
  const {p,context}=await page({actualCatalog:true,reducedMotion:'reduce'});try{
- await p.goto(base+'formula.html');await p.getByText('AI-generated ad references are being verified.',{exact:true}).waitFor();assert.equal(await p.locator('.gallery-card').count(),0);assert.equal(await p.locator('.gallery img,.gallery video').count(),0);
- for(const a of [seed.entries.find(a=>a.brand==='Larine'&&a.contentType!=='influencer-led'),seed.entries.find(a=>a.brand==='HubSpot')]){
- await p.goto(base+'formula.html?ad='+a.slug);await p.locator('.empty').waitFor();assert.equal(await p.locator('#detail').evaluate(d=>d.open),false);
+ await gallery(p);assert.equal(await p.locator('.gallery-card').count(),actual.length);assert.ok(await p.locator('.gallery video').count());
+ const cartoon=actual.find(a=>a.styleId==='singing-cartoon');await p.goto(base+'formula.html?ad='+cartoon.slug);await p.locator('.style-heading').waitFor();assert.match(await p.locator('.reference-credit').innerText(),/Visual selection: cartoon/);assert.equal(await p.locator('.ai-provenance').count(),0);
+ for(const id of ['1081410214526765','1803771877493488','1478837617638170','29899745329711713']){
+ const a=seed.entries.find(a=>a.id===id);assert.notEqual(a.publication.status,'published');
+ await p.goto(base+'formula.html?ad='+a.slug);await p.locator('.gallery-card').first().waitFor();assert.equal(await p.locator('#detail').evaluate(d=>d.open),false);assert.equal(await p.locator('[data-ad="'+a.slug+'"]').count(),0);
  await p.goto(base+'customize.html?ad='+a.slug);await p.getByRole('heading',{name:'This guide isn’t in the collection.'}).waitFor();assert.equal(await p.locator('#custom-form').count(),0);
  }
- await p.goto(base+'index.html');await p.locator('.empty').waitFor();await p.locator('[data-submit]').first().click();await p.getByLabel('AI-generation evidence link').waitFor();assert.equal(await p.getByLabel('AI-generation evidence link').getAttribute('required'),'');
+ await p.goto(base+'index.html');await p.locator('.gallery-card').first().waitFor();await p.locator('[data-submit]').first().click();assert.equal(await p.getByLabel('AI-generation evidence link').count(),0);assert.match(await p.locator('#submit-dialog').innerText(),/Creator or tool disclosure is optional/);
  await p.keyboard.press('Escape');await p.setViewportSize({width:390,height:844});assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  }finally{await context.close();}
 });

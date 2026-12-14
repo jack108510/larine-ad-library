@@ -1,10 +1,10 @@
 # Wildrose Ad Library
 
-**Learn AI-generated ad styles. Make original work.**
+**Learn cartoon, animation and demo ad styles. Make original work.**
 
 A Wildrose Automations library. The existing layout, typography and orange/black/white palette are preserved; the rose mark is the official asset from wildroseautomations.ca.
 
-A buildless static gallery restricted to AI-generated advertising references. All 74 previously public references are now held for AI provenance verification; no source creative currently has sufficient recorded evidence for publication. The original archive, recipes and separate generation case study are retained. Prior expansion counts describe a historical release, not the current public gallery.
+A buildless static gallery with 39 visually selected references: cartoons, animation, product/app demos and designed graphics, with no realistic-looking people. Formal proof of AI generation is not required. Original generation tools remain unknown unless sourced. Excluded entries and assets remain archived; the shared visual-review gate controls gallery, detail and customization access.
 
 - `index.html` and `formula.html`: the same reference wall, with all published ads interleaved by brand and deep-linked detail guides. The introduction, lead-guide shelf and filter bar have been removed.
 - `customize.html?ad=<slug>`: live recipe customization with highlighted substitutions, copying and text export.
@@ -41,7 +41,7 @@ Guide text supports six named variables: `{{product}}`, `{{buyer}}`, `{{problem}
 
 ## Evidence and limitations
 
-- The public wall currently has zero eligible references. The retained archive contains 15 playable videos and 59 previously public image ads. The three original influencer-led Creator entries remain hidden, including direct detail/customization URLs. New video candidates remain research-only pending full review.
+- The public wall follows the current visual eligibility rule. The retained archive contains 15 playable videos and 59 previously public image ads. The three original influencer-led Creator entries remain hidden, including direct detail/customization URLs. New video candidates remain research-only pending full review.
 - Activity and copy counts reflect dated observations, not live metrics. Unknown copy counts are `null` in data and omitted in the UI. Day counts compute from the stated start date; they do not prove uninterrupted delivery. Brands are interleaved for browsing, with observed copy count used only within a brand.
 - The three cartoon sources are tagged Comic / cartoon. The Singing cartoon guide is explicitly a proposed original musical adaptation; the source audio has not been verified as singing. Customized output is labelled Untested.
 - Recipes are reverse-engineered editorial instructions, not the advertiser's actual production files or promised performance. Transfer mechanics, not source characters, music, scripts, claims or assets.
@@ -75,6 +75,6 @@ See [redesign verification and screenshots](reports/redesign/verification.md).
 
 The catalogued tool recommendations have not been promoted from their recorded documentation status. A separate [Kling consumer-app motion pilot](reports/style-pilot-01/video-test/README.md) records one real five-second generation costing 30 bonus credits. It is not a completed ad, a fal endpoint test, or a reliability comparison. Manual camera/interview/review steps and unnamed alternatives remain editorial advice. Do not populate test records from browser/protocol tests. Source evidence about Larine ad delivery remains separate from this tool evidence. See [tool-evidence verification](reports/tool-evidence/verification.md).
 
-## AI-only publication gate — December 14, 2026
+## Visual publication rule — clarified December 14, 2026
 
-The creative itself must be AI-generated. Being an AI company, advertising an AI feature, using animation, or looking AI-made does not qualify. Public entries require both `publication.status: "published"` and `aiProvenance.status: "verified"`, plus at least one HTTPS evidence source with `kind` (`creator-disclosure`, `brand-disclosure` or `production-record`), `statement` and ISO `checkedAt` date. Curators must check that the source substantiates generation of this specific creative; the structural gate cannot validate source truth. Tool names should only be recorded when supported. Influencer exclusions still apply. Unverified candidates remain in the archive and are blocked from gallery, detail and customization routes.
+The owner’s clarification supersedes the earlier provenance-only restriction. `publication.status: published` and an approved `visualReview` are required. Eligible categories: cartoon, animation, product-demo, motion-graphic, graphic. `realisticPeople` must be explicitly false. Review the creative, including the timeline of mixed videos; record the actual inspection scope. Cartoon people are welcome; realistic people are excluded even when AI-generated. Formal creator disclosure is optional. Keep any claims about verified AI tools separate from visual eligibility. No realistic-people exception for professional actors or customer portraits.
