@@ -1,10 +1,10 @@
 # Wildrose Ad Library
 
-**A winning ad style, and a practical recipe for making your own version.**
+**Study the selling strategy. Adapt it to your business.**
 
 A Wildrose Automations library. The existing layout, typography and orange/black/white palette are preserved; the rose mark is the official asset from wildroseautomations.ca.
 
-A buildless static curator gallery, using 22 public entries from the existing 25 Larine source ads read in Meta's Ad Library on December 12, 2026. The build guide is the product; the ad is the credited reference. The UI takes visual inspiration from Prompt Motion without using its branding or assets.
+A buildless static curator gallery, using 22 public entries from the existing 25 Larine source ads read in Meta's Ad Library on December 12, 2026. The intended product is brand-strategy research and adaptation. Current entries contain reference ads and production recipes; they do not yet establish verified winning strategies or ad performance. Creative generation and visual recreation are secondary. The UI takes visual inspiration from Prompt Motion without using its branding or assets.
 
 - `index.html` and `formula.html`: the same reference wall, with all published ads in evidence-based order and deep-linked detail guides. The introduction, lead-guide shelf and filter bar have been removed.
 - `customize.html?ad=<slug>`: live recipe customization with highlighted substitutions, copying and text export.

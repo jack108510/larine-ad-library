@@ -37,7 +37,7 @@ test('reference wall opens first without filters, shows every published ad and r
   assert.equal(await p.locator('.intro,.guide-shelf,.discovery,[data-filter],#sort,#start-customize').count(),0);
   assert.equal(await p.locator('main > :first-child').getAttribute('class'),'wall-heading');
   assert.ok((await p.locator('.gallery').boundingBox()).y<300,'wall begins near the top');
-  assert.equal(await p.getByRole('heading',{level:1}).innerText(),'Find a style that fits.');
+  assert.equal(await p.getByRole('heading',{level:1}).innerText(),'Learn how brands sell.');
   await p.waitForFunction(()=>{const vs=[...document.querySelectorAll('.gallery video')].filter(v=>{const r=v.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;});return vs.length>=2&&vs.every(v=>!v.paused&&v.muted&&v.loop&&!v.controls);});
   await p.locator('#pause-previews').click();
   assert.equal(await p.locator('#pause-previews').getAttribute('aria-pressed'),'true');
