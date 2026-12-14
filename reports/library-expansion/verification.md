@@ -48,7 +48,7 @@ The dataset now has useful strategy diversity for a later recommendation experim
 
 ## Verification
 
-Local verification: all 11 automated test groups passed. Checks include all gallery images loading, publication exclusions, honest unknown metrics, strategy copies with source attribution, responsive layouts, reduced motion, existing video playback and the real Kling case study. `git diff --check` and JavaScript syntax validation passed. Live checks follow publication. Desktop and phone images below are **local screenshots**, not live screenshots.
+Local verification: all 11 automated test groups passed. Checks include all gallery images loading, publication exclusions, honest unknown metrics, strategy copies with source attribution, responsive layouts, reduced motion, existing video playback and the real Kling case study. `git diff --check` and JavaScript syntax validation passed. GitHub Pages built application commit `bd46409`. The live site returned all 74 public references and all 11 automated groups passed against https://jack108510.github.io/larine-ad-library/ on December 14, 2026, including loading every gallery image. Desktop and phone images below are **local screenshots**, not live screenshots.
 
 - [Local home — desktop](local-home-desktop.png)
 - [Local detail — desktop](local-detail-desktop.png)
