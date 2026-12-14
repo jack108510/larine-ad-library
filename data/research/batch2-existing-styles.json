@@ -1,0 +1,1046 @@
+{
+  "1869918490809740": {
+    "title": "Expressive ink-panel comedy",
+    "mood": "Playful, exaggerated, slightly irreverent",
+    "composition": "Close expressive character crops alternating with wider everyday scenes; large simple focal shapes and sparse subtitle lines.",
+    "palette": [
+      "warm cream",
+      "muted teal",
+      "earth brown",
+      "leaf green",
+      "black ink"
+    ],
+    "rendering": "Bold uneven cartoon contours, flat colour blocks and elastic expressions.",
+    "lighting": "Flat cel colour with simple painted shadows.",
+    "typography": "Small plain sans captions kept separate from the illustration.",
+    "texture": "Visible ink character, restrained hand-drawn irregularity.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Playful, exaggerated, slightly irreverent. Composition: Close expressive character crops alternating with wider everyday scenes; large simple focal shapes and sparse subtitle lines. Rendering: Bold uneven cartoon contours, flat colour blocks and elastic expressions. Palette: warm cream, muted teal, earth brown, leaf green, black ink. Lighting: Flat cel colour with simple painted shadows. Texture: Visible ink character, restrained hand-drawn irregularity. Typography treatment: Small plain sans captions kept separate from the illustration. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Design a new cast with distinct silhouettes. Storyboard close-up reactions, a wide context shot and simple visual metaphors; keep one focal event per panel.",
+      "Add short original captions in an editor; cut on each clear beat rather than filling every frame with text.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "Expressions and silhouette changes must read without audio; realistic faces never appear.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1497066502376380": {
+    "title": "Pastel storybook scenes",
+    "mood": "Gentle, charming, lightly humorous",
+    "composition": "Wide simple story scenes with repeated original characters, plenty of pale space and small supporting caption strips.",
+    "palette": [
+      "pale cream",
+      "sage green",
+      "dusty red",
+      "mustard",
+      "soft black"
+    ],
+    "rendering": "Flat storybook figures with round heads, tiny features and thin dark outlines.",
+    "lighting": "Even flat daylight; very little modeled shading.",
+    "typography": "Small simple captions with comfortable margins.",
+    "texture": "Matte paper-like colour, clean outlined shapes.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Gentle, charming, lightly humorous. Composition: Wide simple story scenes with repeated original characters, plenty of pale space and small supporting caption strips. Rendering: Flat storybook figures with round heads, tiny features and thin dark outlines. Palette: pale cream, sage green, dusty red, mustard, soft black. Lighting: Even flat daylight; very little modeled shading. Texture: Matte paper-like colour, clean outlined shapes. Typography treatment: Small simple captions with comfortable margins. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Create a small original cast and a scene sheet of simple places connected to your new subject. Keep character scale and outline weight consistent.",
+      "Stage a new story in alternating wide and medium shots; use short captions and relaxed holds.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The small cast, pale palette and calm scene rhythm should stay consistent across unrelated content.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1664347438506242": {
+    "title": "Deadpan doodle explainer",
+    "mood": "Absurd, dry, friendly",
+    "composition": "One original simple character or diagram per frame on a near-white field; occasional grouped figures and prop close-ups.",
+    "palette": [
+      "off white",
+      "warm brown",
+      "olive",
+      "muted orange",
+      "black"
+    ],
+    "rendering": "Naive rounded doodles with thick dark outlines, minimal anatomy and exaggerated eyes.",
+    "lighting": "Flat colour with almost no shadows.",
+    "typography": "Small handwritten-looking labels above the focal drawing.",
+    "texture": "Loose imperfect drawing edges and plain paper space.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Absurd, dry, friendly. Composition: One original simple character or diagram per frame on a near-white field; occasional grouped figures and prop close-ups. Rendering: Naive rounded doodles with thick dark outlines, minimal anatomy and exaggerated eyes. Palette: off white, warm brown, olive, muted orange, black. Lighting: Flat colour with almost no shadows. Texture: Loose imperfect drawing edges and plain paper space. Typography treatment: Small handwritten-looking labels above the focal drawing. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Invent a character with a new species or object silhouette. Build a reusable expression sheet and a few original props for your topic.",
+      "Place one visual idea per shot and add brief original labels; use hard cuts with consistent framing.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The joke should read from a simple pose or prop, without reusing the source character or story.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1180226684955046": {
+    "title": "Toy-box cutaway world",
+    "mood": "Curious, tactile, expressive",
+    "composition": "Large original stylized mascot scenes alternate with isolated object cutaways and enlarged material details.",
+    "palette": [
+      "warm ivory",
+      "honey brown",
+      "soft teal",
+      "dusty pink",
+      "cream"
+    ],
+    "rendering": "Rounded toy-like 3D shapes, oversized expressive features and illustrative cross-sections.",
+    "lighting": "Soft warm indoor light, broad shadows and gentle highlights.",
+    "typography": "Small high-contrast captions placed in clear gaps.",
+    "texture": "Smooth matte objects with a little tactile surface detail.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Curious, tactile, expressive. Composition: Large original stylized mascot scenes alternate with isolated object cutaways and enlarged material details. Rendering: Rounded toy-like 3D shapes, oversized expressive features and illustrative cross-sections. Palette: warm ivory, honey brown, soft teal, dusty pink, cream. Lighting: Soft warm indoor light, broad shadows and gentle highlights. Texture: Smooth matte objects with a little tactile surface detail. Typography treatment: Small high-contrast captions placed in clear gaps. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Create an original nonhuman toy-like mascot and matching environment sheets. Model or generate cutaways of your own subject with the same rounded visual treatment.",
+      "Alternate character reactions with object details; keep camera movement slow and captions brief.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The mascot and cutaways must share material, scale and lighting; exclude realistic human inserts.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "2364597510967360": {
+    "title": "Clean cream product pedestal",
+    "mood": "Direct, sunny, orderly",
+    "composition": "Large editable headline above a compact group of owned product packs on a pale base, with a clear bottom action zone.",
+    "palette": [
+      "warm cream",
+      "white",
+      "deep blue",
+      "gold",
+      "near black"
+    ],
+    "rendering": "Accurate product cutouts on a minimal flat stage.",
+    "lighting": "Soft frontal light and subtle grounded shadows.",
+    "typography": "Heavy condensed headline, smaller uppercase support text and strong price hierarchy if relevant.",
+    "texture": "Clean surfaces with almost no background detail.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Direct, sunny, orderly. Composition: Large editable headline above a compact group of owned product packs on a pale base, with a clear bottom action zone. Rendering: Accurate product cutouts on a minimal flat stage. Palette: warm cream, white, deep blue, gold, near black. Lighting: Soft frontal light and subtle grounded shadows. Texture: Clean surfaces with almost no background detail. Typography treatment: Heavy condensed headline, smaller uppercase support text and strong price hierarchy if relevant. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Arrange your owned packs on a simple pale pedestal with clear space above. Keep pack shape and labels accurate.",
+      "Typeset a new headline and CTA; include a price or offer only when it is true for your product.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The product group and headline should read immediately at thumbnail size.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1288403139602929": {
+    "title": "Black-stage comparison grid",
+    "mood": "Bold, punchy, easy to scan",
+    "composition": "Two large owned objects side by side above a compact comparison table; headline spans the top.",
+    "palette": [
+      "black",
+      "warm gold",
+      "white",
+      "fresh green"
+    ],
+    "rendering": "Sharp product cutouts with a restrained grid underneath.",
+    "lighting": "Bright product highlights against a dark field.",
+    "typography": "Condensed uppercase heading and short aligned row labels.",
+    "texture": "Mostly smooth black with crisp edges.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Bold, punchy, easy to scan. Composition: Two large owned objects side by side above a compact comparison table; headline spans the top. Rendering: Sharp product cutouts with a restrained grid underneath. Palette: black, warm gold, white, fresh green. Lighting: Bright product highlights against a dark field. Texture: Mostly smooth black with crisp edges. Typography treatment: Condensed uppercase heading and short aligned row labels. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Place two relevant owned or original comparison objects at equal scale. Build a tightly aligned table below.",
+      "Use your own factual comparison rows, or replace the table with features; keep labels short and readable.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "Column alignment and strong dark/light contrast must remain clear after changing the content.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "26521200650892001": {
+    "title": "Cinematic mountain packshot",
+    "mood": "Epic, cold, energetic",
+    "composition": "A large tilted owned product anchors the foreground; a scenic atmospheric backdrop frames it and leaves a top headline zone.",
+    "palette": [
+      "deep blue",
+      "icy grey",
+      "white",
+      "lime",
+      "warm yellow"
+    ],
+    "rendering": "Photoreal product rendering composited with a dramatic unpeopled environment.",
+    "lighting": "Cool directional highlights and deep background separation.",
+    "typography": "Bold short headline with high contrast; small support line.",
+    "texture": "Rocky or misty environmental detail behind a crisp product.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Epic, cold, energetic. Composition: A large tilted owned product anchors the foreground; a scenic atmospheric backdrop frames it and leaves a top headline zone. Rendering: Photoreal product rendering composited with a dramatic unpeopled environment. Palette: deep blue, icy grey, white, lime, warm yellow. Lighting: Cool directional highlights and deep background separation. Texture: Rocky or misty environmental detail behind a crisp product. Typography treatment: Bold short headline with high contrast; small support line. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Use your own product photo or render. Build an original dramatic landscape appropriate to its mood, with no people.",
+      "Angle and scale the product prominently, then typeset a short new headline and CTA in open space.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The foreground object must dominate the scenery; packaging must stay accurate.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1583717270469113": {
+    "title": "Velvet fragrance hero",
+    "mood": "Rich, quiet, premium",
+    "composition": "A single oversized owned pack stands centrally with a short headline above and very sparse supporting copy.",
+    "palette": [
+      "burgundy",
+      "deep red",
+      "warm beige",
+      "black"
+    ],
+    "rendering": "Clean product hero on a softly modeled studio set.",
+    "lighting": "Warm side glow, soft falloff and a restrained grounded shadow.",
+    "typography": "Elegant tall uppercase heading with smaller spaced support lines.",
+    "texture": "Velvety red backdrop and subtle fabric-like depth.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Rich, quiet, premium. Composition: A single oversized owned pack stands centrally with a short headline above and very sparse supporting copy. Rendering: Clean product hero on a softly modeled studio set. Palette: burgundy, deep red, warm beige, black. Lighting: Warm side glow, soft falloff and a restrained grounded shadow. Texture: Velvety red backdrop and subtle fabric-like depth. Typography treatment: Elegant tall uppercase heading with smaller spaced support lines. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Build a deep monochrome studio scene around your own product, with soft cloth or abstract folds behind it.",
+      "Keep copy sparse; place the brand, new headline and CTA without covering the hero.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "A limited warm palette and generous space should create the premium mood.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1697465168659487": {
+    "title": "Festive product chorus",
+    "mood": "Cheerful, bold, giftable",
+    "composition": "A compact range of owned packs across the middle, framed by large short headline bands and a saturated backdrop.",
+    "palette": [
+      "deep red",
+      "bright red",
+      "white",
+      "dark green"
+    ],
+    "rendering": "Sharp product montage with simple festive graphic accents.",
+    "lighting": "Bright frontal product light, restrained background glow.",
+    "typography": "Large uppercase words with strong vertical spacing.",
+    "texture": "Smooth glossy backdrop and crisp pack edges.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Cheerful, bold, giftable. Composition: A compact range of owned packs across the middle, framed by large short headline bands and a saturated backdrop. Rendering: Sharp product montage with simple festive graphic accents. Palette: deep red, bright red, white, dark green. Lighting: Bright frontal product light, restrained background glow. Texture: Smooth glossy backdrop and crisp pack edges. Typography treatment: Large uppercase words with strong vertical spacing. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Arrange an original range of owned products with a central focal pack and smaller supporting packs.",
+      "Add a new top and bottom headline; use simple original decorative shapes that suit your own campaign.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The product range should look like one coordinated group, not a collage of unrelated scales.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "2122686968455093": {
+    "title": "Rustic bundle display",
+    "mood": "Warm, abundant, seasonal",
+    "composition": "Owned bundle products stack in the lower half; a short headline and one compact offer badge occupy open upper corners.",
+    "palette": [
+      "warm timber",
+      "forest green",
+      "cream",
+      "red"
+    ],
+    "rendering": "Accurate product cutouts on a wooden display with sparse natural framing.",
+    "lighting": "Warm directional light with clear pack separation.",
+    "typography": "Chunky uppercase headline and a compact high-contrast badge.",
+    "texture": "Visible timber grain, soft foliage and tactile packaging.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Warm, abundant, seasonal. Composition: Owned bundle products stack in the lower half; a short headline and one compact offer badge occupy open upper corners. Rendering: Accurate product cutouts on a wooden display with sparse natural framing. Palette: warm timber, forest green, cream, red. Lighting: Warm directional light with clear pack separation. Texture: Visible timber grain, soft foliage and tactile packaging. Typography treatment: Chunky uppercase headline and a compact high-contrast badge. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Build a small original display from your owned bundle assets. Use natural textures as framing rather than hiding the products.",
+      "Typeset a new headline and CTA; include a discount badge only if verified and current.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The actual bundle contents and quantities must remain visible and accurate.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1202278005699252": {
+    "title": "Airy single-pack still life",
+    "mood": "Simple, honest, tactile",
+    "composition": "One owned pack and its unpackaged item on a clean white field, with a small supporting headline zone.",
+    "palette": [
+      "white",
+      "kraft tan",
+      "warm orange",
+      "olive"
+    ],
+    "rendering": "Straightforward packshot with a soft real-world shadow.",
+    "lighting": "Diffuse daylight from one side.",
+    "typography": "Short restrained labels in a plain readable sans.",
+    "texture": "Natural paper and product texture; otherwise clean.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Simple, honest, tactile. Composition: One owned pack and its unpackaged item on a clean white field, with a small supporting headline zone. Rendering: Straightforward packshot with a soft real-world shadow. Palette: white, kraft tan, warm orange, olive. Lighting: Diffuse daylight from one side. Texture: Natural paper and product texture; otherwise clean. Typography treatment: Short restrained labels in a plain readable sans. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Photograph or render your own pack and item at matching perspective on a white base.",
+      "Leave generous blank space; add only a short new message and CTA in editable type.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "Product, pack and shadow must feel physically connected rather than floating independently.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "949454824801269": {
+    "title": "Comic-edged product reveal",
+    "mood": "Dramatic, collectible, graphic",
+    "composition": "A small owned product hero sits inside a broad illustrated frame, with a strongly styled header and short copy below.",
+    "palette": [
+      "black",
+      "pale cream",
+      "acid green",
+      "metallic grey"
+    ],
+    "rendering": "Original comic-style borders and sharp product cutouts; no licensed character reuse.",
+    "lighting": "High-contrast product lighting with subtle graphic glow.",
+    "typography": "Decorative display heading paired with compact uppercase support text.",
+    "texture": "Ink-like edges and layered original graphic marks.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Dramatic, collectible, graphic. Composition: A small owned product hero sits inside a broad illustrated frame, with a strongly styled header and short copy below. Rendering: Original comic-style borders and sharp product cutouts; no licensed character reuse. Palette: black, pale cream, acid green, metallic grey. Lighting: High-contrast product lighting with subtle graphic glow. Texture: Ink-like edges and layered original graphic marks. Typography treatment: Decorative display heading paired with compact uppercase support text. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Invent an original border motif for your own product world; composite the accurate owned product into its centre.",
+      "Use your own identity and product name; pair a stylized header with readable smaller text.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The border should frame the product without copying any source character, logo or licensed motif.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "2663787077458449": {
+    "title": "Minimal integration handshake",
+    "mood": "Confident, simple, frictionless",
+    "composition": "A short oversized heading fills the upper half; two connected original marks and a small cursor cue sit centrally below.",
+    "palette": [
+      "deep plum",
+      "cream",
+      "warm orange",
+      "white"
+    ],
+    "rendering": "Flat vector marks, a simple connector and one tiny interaction cue.",
+    "lighting": "Flat colour without photographic shading.",
+    "typography": "Large elegant serif headline with compact sans supporting text.",
+    "texture": "Smooth flat background and crisp vector edges.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Confident, simple, frictionless. Composition: A short oversized heading fills the upper half; two connected original marks and a small cursor cue sit centrally below. Rendering: Flat vector marks, a simple connector and one tiny interaction cue. Palette: deep plum, cream, warm orange, white. Lighting: Flat colour without photographic shading. Texture: Smooth flat background and crisp vector edges. Typography treatment: Large elegant serif headline with compact sans supporting text. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Draw two original product or feature symbols and connect them with one clear visual relationship.",
+      "Typeset a short new headline on two or three lines; keep explanatory detail out of the main frame.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The relationship between two symbols should be understood before reading small copy.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1126014656945093": {
+    "title": "Lilac editorial icon trio",
+    "mood": "Light, curated, useful",
+    "composition": "An airy headline occupies the top; three small original circular illustrations form a loose line above a pale curved colour block.",
+    "palette": [
+      "ivory",
+      "lilac",
+      "warm orange",
+      "near black"
+    ],
+    "rendering": "Fine editorial line drawings with a few flat accent fills.",
+    "lighting": "Flat even illustration with no realistic lighting.",
+    "typography": "Large literary serif heading and a small contrasting action pill.",
+    "texture": "Matte paper-like space and clean thin contours.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Light, curated, useful. Composition: An airy headline occupies the top; three small original circular illustrations form a loose line above a pale curved colour block. Rendering: Fine editorial line drawings with a few flat accent fills. Palette: ivory, lilac, warm orange, near black. Lighting: Flat even illustration with no realistic lighting. Texture: Matte paper-like space and clean thin contours. Typography treatment: Large literary serif heading and a small contrasting action pill. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Draw three new simple illustrations related to your subject, with consistent line weight and accent colours.",
+      "Build a large headline area, keep the lower colour shape gentle and place one original CTA clearly.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "Fine line work and broad whitespace should remain airy when your subject changes.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "878644848610872": {
+    "title": "Pastel oversized utility icon",
+    "mood": "Friendly, practical, approachable",
+    "composition": "A short heading and action sit above one enlarged simple object icon centred on a pastel field.",
+    "palette": [
+      "pale lilac",
+      "cream",
+      "black",
+      "warm orange"
+    ],
+    "rendering": "Flat outlined object illustration with a few clean coloured sections.",
+    "lighting": "Flat ambient colour with tiny stylized shadows.",
+    "typography": "Heavy compact sans heading; small contrasting action pill.",
+    "texture": "Smooth paper-like fills and chunky black contours.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Friendly, practical, approachable. Composition: A short heading and action sit above one enlarged simple object icon centred on a pastel field. Rendering: Flat outlined object illustration with a few clean coloured sections. Palette: pale lilac, cream, black, warm orange. Lighting: Flat ambient colour with tiny stylized shadows. Texture: Smooth paper-like fills and chunky black contours. Typography treatment: Heavy compact sans heading; small contrasting action pill. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Invent one clear original object or symbol for your new subject; enlarge it until it becomes the main visual.",
+      "Keep the headline short and the CTA distinct; avoid adding competing small icons.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "One unmistakable object must carry the concept at thumbnail size.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "2564417600646172": {
+    "title": "Plum line-art statement",
+    "mood": "Crisp, upbeat, authoritative",
+    "composition": "A large short heading sits above a simple angular illustration; the hero partly overlaps a pale geometric base.",
+    "palette": [
+      "deep plum",
+      "cream",
+      "muted lilac",
+      "orange",
+      "black"
+    ],
+    "rendering": "Thin black editorial outlines with restrained flat fills.",
+    "lighting": "Flat illustrated lighting.",
+    "typography": "Bold modern sans in short left-aligned lines.",
+    "texture": "Smooth colour fields and fine crisp edges.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Crisp, upbeat, authoritative. Composition: A large short heading sits above a simple angular illustration; the hero partly overlaps a pale geometric base. Rendering: Thin black editorial outlines with restrained flat fills. Palette: deep plum, cream, muted lilac, orange, black. Lighting: Flat illustrated lighting. Texture: Smooth colour fields and fine crisp edges. Typography treatment: Bold modern sans in short left-aligned lines. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Draw an original geometric editorial scene for your subject, using a limited set of simple shapes.",
+      "Place your new heading in the upper half and one warm-accent CTA below; use ample line spacing.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The dark field, pale angular base and fine line illustration should remain distinct visual layers.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1689024549511813": {
+    "title": "Butter-yellow floating UI",
+    "mood": "Bright, lightweight, efficient",
+    "composition": "A large simplified owned interface object floats in the upper half; a bold benefit line and short support text sit below.",
+    "palette": [
+      "butter yellow",
+      "deep teal",
+      "white",
+      "blue"
+    ],
+    "rendering": "Soft-edged UI cards and a small interaction cue on broad flat fields.",
+    "lighting": "Gentle object shadow and even background colour.",
+    "typography": "Clean medium-weight sans with one dominant short headline.",
+    "texture": "Smooth interface surfaces with restrained soft shadow.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Bright, lightweight, efficient. Composition: A large simplified owned interface object floats in the upper half; a bold benefit line and short support text sit below. Rendering: Soft-edged UI cards and a small interaction cue on broad flat fields. Palette: butter yellow, deep teal, white, blue. Lighting: Gentle object shadow and even background colour. Texture: Smooth interface surfaces with restrained soft shadow. Typography treatment: Clean medium-weight sans with one dominant short headline. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Capture or draw an accurate simplified view of your own product action; float it over a pale upper field.",
+      "Split the layout into light visual space and darker copy space; typeset your original benefit and CTA.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The UI fragment should remain readable and clearly separated from the text block.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "2048865545810214": {
+    "title": "Deep-teal prompt window",
+    "mood": "Calm, focused, purposeful",
+    "composition": "A centred compact headline sits above a broad pale interface panel that rises from the lower edge.",
+    "palette": [
+      "deep teal",
+      "cream",
+      "white",
+      "soft grey"
+    ],
+    "rendering": "Accurate UI screenshot or clean editable interface composition.",
+    "lighting": "Flat screen light; very subtle panel shadow.",
+    "typography": "Simple bold sans heading and quiet compact support copy.",
+    "texture": "Smooth matte field and clean interface dividers.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Calm, focused, purposeful. Composition: A centred compact headline sits above a broad pale interface panel that rises from the lower edge. Rendering: Accurate UI screenshot or clean editable interface composition. Palette: deep teal, cream, white, soft grey. Lighting: Flat screen light; very subtle panel shadow. Texture: Smooth matte field and clean interface dividers. Typography treatment: Simple bold sans heading and quiet compact support copy. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Capture your actual task screen and crop to one clear state. Let the panel extend beyond the bottom edge to suggest scale.",
+      "Place a new concise heading above the panel; keep supporting copy small but readable.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The layout should feel quiet and task-focused, with one screen rather than a crowded product tour.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1387911703473580": {
+    "title": "Teal contextual UI overlay",
+    "mood": "Supportive, clear, polished",
+    "composition": "A short left-aligned heading sits above overlapping small owned UI fragments, with tiny graphic accents in the empty field.",
+    "palette": [
+      "deep teal",
+      "white",
+      "mint",
+      "soft grey"
+    ],
+    "rendering": "Flat interface cards with clean rounded corners and minimal floating decoration.",
+    "lighting": "Subtle panel lift against a matte background.",
+    "typography": "Large light-weight sans heading, compact readable interface text.",
+    "texture": "Very faint decorative marks and smooth UI surfaces.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Supportive, clear, polished. Composition: A short left-aligned heading sits above overlapping small owned UI fragments, with tiny graphic accents in the empty field. Rendering: Flat interface cards with clean rounded corners and minimal floating decoration. Palette: deep teal, white, mint, soft grey. Lighting: Subtle panel lift against a matte background. Texture: Very faint decorative marks and smooth UI surfaces. Typography treatment: Large light-weight sans heading, compact readable interface text. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Capture one actual before-and-after state of your own product or build a truthful demonstration using your own data.",
+      "Overlap the cards carefully, keep important content visible and place a short new heading above.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The overlay should explain one task without relying on a human face or long paragraphs.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1720132399139168": {
+    "title": "Mint-glow correction card",
+    "mood": "Clean, reassuring, slightly luminous",
+    "composition": "An oversized short headline sits over one small rounded demonstration card, with a thin luminous path and sparse star accents.",
+    "palette": [
+      "deep teal",
+      "mint",
+      "white",
+      "soft green"
+    ],
+    "rendering": "Minimal flat UI with a soft decorative glow.",
+    "lighting": "A restrained mint halo around the card, otherwise flat.",
+    "typography": "Large light sans headline with small compact interface text.",
+    "texture": "Smooth gradients and tiny luminous accents.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Clean, reassuring, slightly luminous. Composition: An oversized short headline sits over one small rounded demonstration card, with a thin luminous path and sparse star accents. Rendering: Minimal flat UI with a soft decorative glow. Palette: deep teal, mint, white, soft green. Lighting: A restrained mint halo around the card, otherwise flat. Texture: Smooth gradients and tiny luminous accents. Typography treatment: Large light sans headline with small compact interface text. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Capture one real useful detail from your product; isolate it in a rounded card rather than showing the whole app.",
+      "Add one thin curved accent and a small glow, then typeset an original headline above.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The halo should support the UI card rather than turn the entire background into a bright blur.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1548107272911271": {
+    "title": "Split-image feature reveal",
+    "mood": "Immediate, visual, demonstrative",
+    "composition": "A single owned nonhuman subject fills the frame and is divided into two clearly labelled visual treatments.",
+    "palette": [
+      "warm orange",
+      "violet",
+      "cream",
+      "natural brown"
+    ],
+    "rendering": "Accurate subject imagery with a clean comparison split and a tiny feature label.",
+    "lighting": "Consistent lighting across both halves.",
+    "typography": "Small functional label rather than a dominant headline.",
+    "texture": "Visible detail difference inside the subject, clean division outside it.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Immediate, visual, demonstrative. Composition: A single owned nonhuman subject fills the frame and is divided into two clearly labelled visual treatments. Rendering: Accurate subject imagery with a clean comparison split and a tiny feature label. Palette: warm orange, violet, cream, natural brown. Lighting: Consistent lighting across both halves. Texture: Visible detail difference inside the subject, clean division outside it. Typography treatment: Small functional label rather than a dominant headline. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Use an owned image and make two honest versions of the same crop with matching position and scale.",
+      "Build a sharp vertical split; add a small explanatory label that truthfully describes the treatment.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The comparison must show the same subject and framing; do not manufacture unsupported product results.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1285588953537742": {
+    "title": "Signal-red feature tile",
+    "mood": "Direct, secure, decisive",
+    "composition": "A short centred heading fills the top third; one compact owned interface card sits below, surrounded by generous red space.",
+    "palette": [
+      "signal red",
+      "white",
+      "near black",
+      "soft grey"
+    ],
+    "rendering": "Flat UI card with one small highlighted control.",
+    "lighting": "Flat bright field and a modest card shadow.",
+    "typography": "Bold plain sans headline, short lines, readable interface text.",
+    "texture": "Smooth saturated background and clean corners.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Direct, secure, decisive. Composition: A short centred heading fills the top third; one compact owned interface card sits below, surrounded by generous red space. Rendering: Flat UI card with one small highlighted control. Palette: signal red, white, near black, soft grey. Lighting: Flat bright field and a modest card shadow. Texture: Smooth saturated background and clean corners. Typography treatment: Bold plain sans headline, short lines, readable interface text. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Choose one accurate product feature and capture its simplest visible state. Centre that card on a saturated field.",
+      "Keep the new headline brief and the action label clear; avoid adding extra feature lists.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The red field and single card should feel purposeful rather than crowded.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1853316262643492": {
+    "title": "Midnight illustrated universe",
+    "mood": "Imaginative, expansive, energetic",
+    "composition": "A bold short heading caps a small fantastical world of original objects, all arranged around a central glow.",
+    "palette": [
+      "midnight blue",
+      "violet",
+      "electric blue",
+      "warm yellow",
+      "white"
+    ],
+    "rendering": "Layered stylized illustration with dimensional fantasy objects.",
+    "lighting": "Bright central glow with cool illuminated edges.",
+    "typography": "Heavy short sans headline and a compact supporting line.",
+    "texture": "Soft atmospheric gradients with crisp illustrated objects.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Imaginative, expansive, energetic. Composition: A bold short heading caps a small fantastical world of original objects, all arranged around a central glow. Rendering: Layered stylized illustration with dimensional fantasy objects. Palette: midnight blue, violet, electric blue, warm yellow, white. Lighting: Bright central glow with cool illuminated edges. Texture: Soft atmospheric gradients with crisp illustrated objects. Typography treatment: Heavy short sans headline and a compact supporting line. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Invent a new miniature visual world around your subject; use an original set of objects rather than the source illustration.",
+      "Arrange objects around one luminous focal area and reserve a clear top zone for your own headline.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "Every decorative object should belong to one visual world; the headline must stay readable against the glow.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1241556344821046": {
+    "title": "White-space document collage",
+    "mood": "Capable, polished, efficient",
+    "composition": "A short heading sits over overlapping owned document fragments with one small feature chip in front.",
+    "palette": [
+      "white",
+      "black",
+      "warm orange",
+      "mint",
+      "pink"
+    ],
+    "rendering": "Accurate editable document excerpts and clean flat UI chips.",
+    "lighting": "Even white background, tiny paper shadows.",
+    "typography": "Bold compact sans headline paired with readable sample document type.",
+    "texture": "Mostly flat white with subtle layered paper depth.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Capable, polished, efficient. Composition: A short heading sits over overlapping owned document fragments with one small feature chip in front. Rendering: Accurate editable document excerpts and clean flat UI chips. Palette: white, black, warm orange, mint, pink. Lighting: Even white background, tiny paper shadows. Texture: Mostly flat white with subtle layered paper depth. Typography treatment: Bold compact sans headline paired with readable sample document type. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Create a fresh document sample for your own product with safe demonstration data. Crop it into two or three overlapping panels.",
+      "Add one clear feature chip and a short new heading; keep documents subordinate to the overall composition.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "Layer order must remain obvious without making the document content unreadably small.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1721450736062010": {
+    "title": "Lavender UI question",
+    "mood": "Light, analytical, conversational",
+    "composition": "A bold two-line question occupies the upper half; a narrow owned interface strip and small contextual cards fill the lower half.",
+    "palette": [
+      "very pale lavender",
+      "deep navy",
+      "white",
+      "blue",
+      "pink"
+    ],
+    "rendering": "Flat product UI with one small highlighted question or state.",
+    "lighting": "Even screen light with almost no shadow.",
+    "typography": "Heavy sans question with one warm-accent phrase.",
+    "texture": "Smooth pale field and crisp interface details.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Light, analytical, conversational. Composition: A bold two-line question occupies the upper half; a narrow owned interface strip and small contextual cards fill the lower half. Rendering: Flat product UI with one small highlighted question or state. Palette: very pale lavender, deep navy, white, blue, pink. Lighting: Even screen light with almost no shadow. Texture: Smooth pale field and crisp interface details. Typography treatment: Heavy sans question with one warm-accent phrase. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Capture a real task state and crop it to one narrow strip plus a useful detail card.",
+      "Write a new question about your own subject; highlight only one short phrase and keep the visual below it.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The question and UI should form one clear hierarchy instead of competing for attention.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1005827475869967": {
+    "title": "Playful retail blister card",
+    "mood": "Unexpected, tangible, cheerful",
+    "composition": "One invented retail-style package fills most of the canvas, with a short label at top and a simple original object inside.",
+    "palette": [
+      "sky blue",
+      "navy",
+      "white",
+      "soft green"
+    ],
+    "rendering": "Stylized 3D packaging with a transparent blister and a simple nonhuman object.",
+    "lighting": "Bright studio light and soft plastic highlights.",
+    "typography": "Bold friendly sans header with small utility labels.",
+    "texture": "Clean plastic sheen, smooth card backing and soft shadow.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Unexpected, tangible, cheerful. Composition: One invented retail-style package fills most of the canvas, with a short label at top and a simple original object inside. Rendering: Stylized 3D packaging with a transparent blister and a simple nonhuman object. Palette: sky blue, navy, white, soft green. Lighting: Bright studio light and soft plastic highlights. Texture: Clean plastic sheen, smooth card backing and soft shadow. Typography treatment: Bold friendly sans header with small utility labels. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Design an original object or symbol for your new subject; create a fresh package shape and identity around it.",
+      "Add a short new benefit label and tiny truthful utility text, keeping the object as the focal point.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "It should feel like one believable playful package; do not reuse the source mascot or logo.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1506228031324038": {
+    "title": "Vibrant illustrated gathering",
+    "mood": "Social, warm, lively",
+    "composition": "A short white heading and compact action tile sit above an original flat illustrated scene with several small figures.",
+    "palette": [
+      "black",
+      "warm cream",
+      "orange",
+      "leaf green",
+      "bright blue"
+    ],
+    "rendering": "Flat vector characters with simplified faces and bold shape-based scenery.",
+    "lighting": "Flat colour; contrast comes from shape placement.",
+    "typography": "Bold plain sans heading and a rounded high-contrast action card.",
+    "texture": "Smooth vector fills with little surface detail.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Social, warm, lively. Composition: A short white heading and compact action tile sit above an original flat illustrated scene with several small figures. Rendering: Flat vector characters with simplified faces and bold shape-based scenery. Palette: black, warm cream, orange, leaf green, bright blue. Lighting: Flat colour; contrast comes from shape placement. Texture: Smooth vector fills with little surface detail. Typography treatment: Bold plain sans heading and a rounded high-contrast action card. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Invent a new cartoon cast and scene for your own subject, using varied silhouettes and simplified faces.",
+      "Keep the headline at the top, one action tile near it and the lively scene in the lower half.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The scene should feel energetic and human in spirit while all figures remain clearly cartoon-like.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "2185269335661336": {
+    "title": "Friendly notes-app list",
+    "mood": "Casual, readable, familiar",
+    "composition": "A phone-note-style page uses a short title, a small checklist and one quiet brand mark with broad white margins.",
+    "palette": [
+      "white",
+      "near black",
+      "pale yellow",
+      "soft grey"
+    ],
+    "rendering": "Flat note interface with small simple checkbox marks.",
+    "lighting": "Flat screen white with no photographic elements.",
+    "typography": "Plain system-style sans, bold short heading and restrained paragraph text.",
+    "texture": "Clean digital paper with tiny utility details.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Casual, readable, familiar. Composition: A phone-note-style page uses a short title, a small checklist and one quiet brand mark with broad white margins. Rendering: Flat note interface with small simple checkbox marks. Palette: white, near black, pale yellow, soft grey. Lighting: Flat screen white with no photographic elements. Texture: Clean digital paper with tiny utility details. Typography treatment: Plain system-style sans, bold short heading and restrained paragraph text. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Write a new short checklist for your own subject and lay it out like an original simple note, not a screenshot of someone else\u2019s message.",
+      "Use a bold title, three to five short lines and one clear action; keep margins generous.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The note must stay readable at phone size and must not impersonate a real customer testimonial.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1771379777312115": {
+    "title": "Lavender connected workspace",
+    "mood": "Helpful, connected, tidy",
+    "composition": "Two simple original marks and a large heading sit above a compact message or file panel on a broad pale field.",
+    "palette": [
+      "pale lavender",
+      "black",
+      "white",
+      "green",
+      "violet"
+    ],
+    "rendering": "Flat product interface fragments, small vector marks and one connecting gesture.",
+    "lighting": "Flat screen light and tiny panel shadow.",
+    "typography": "Bold friendly sans heading; quiet compact UI type.",
+    "texture": "Smooth colour blocks and clean panel edges.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Helpful, connected, tidy. Composition: Two simple original marks and a large heading sit above a compact message or file panel on a broad pale field. Rendering: Flat product interface fragments, small vector marks and one connecting gesture. Palette: pale lavender, black, white, green, violet. Lighting: Flat screen light and tiny panel shadow. Texture: Smooth colour blocks and clean panel edges. Typography treatment: Bold friendly sans heading; quiet compact UI type. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Use original symbols for two real parts of your product workflow; capture a truthful small interface example below them.",
+      "Arrange the marks and headline as the first read, leaving clear space around the supporting panel.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The connection between parts must be clear without copying another product\u2019s logos or message text.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1138935592168775": {
+    "title": "Off-white conveyor doodle",
+    "mood": "Inventive, orderly, lightly whimsical",
+    "composition": "A small line-art machine or pathway occupies the top, above a short left-aligned headline and a little action pill.",
+    "palette": [
+      "warm white",
+      "black",
+      "soft blue",
+      "muted grey"
+    ],
+    "rendering": "Thin outlined editorial diagrams with very small flat colour accents.",
+    "lighting": "Flat illustration with almost no modeled light.",
+    "typography": "Heavy compact sans headline with smaller plain support copy.",
+    "texture": "Clean paper-like field and crisp fine contours.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Inventive, orderly, lightly whimsical. Composition: A small line-art machine or pathway occupies the top, above a short left-aligned headline and a little action pill. Rendering: Thin outlined editorial diagrams with very small flat colour accents. Palette: warm white, black, soft blue, muted grey. Lighting: Flat illustration with almost no modeled light. Texture: Clean paper-like field and crisp fine contours. Typography treatment: Heavy compact sans headline with smaller plain support copy. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Draw a new simple diagram of your subject as an original visual process; avoid recreating the source machinery.",
+      "Leave broad whitespace, then typeset a short new headline and one small coloured CTA.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The illustration should feel light and clever, not like a dense technical schematic.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1699705614855082": {
+    "title": "Friendly white workspace card",
+    "mood": "Approachable, clear, optimistic",
+    "composition": "A heavy headline spans the top; a compact list sits beside a large original line-drawn nonhuman character or object.",
+    "palette": [
+      "white",
+      "black",
+      "pale blue",
+      "warm yellow"
+    ],
+    "rendering": "Flat friendly illustration and small clean interface-like bullet rows.",
+    "lighting": "Even flat illustration light.",
+    "typography": "Large heavy sans heading with a small coloured pill and neat short rows.",
+    "texture": "Smooth paper-like whitespace and a few solid shapes.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Approachable, clear, optimistic. Composition: A heavy headline spans the top; a compact list sits beside a large original line-drawn nonhuman character or object. Rendering: Flat friendly illustration and small clean interface-like bullet rows. Palette: white, black, pale blue, warm yellow. Lighting: Even flat illustration light. Texture: Smooth paper-like whitespace and a few solid shapes. Typography treatment: Large heavy sans heading with a small coloured pill and neat short rows. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Invent a new friendly object or mascot with a clearly different silhouette; pair it with three brief truthful feature rows.",
+      "Use a large original headline, one coloured action pill and clear left-aligned spacing.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The illustration and list should balance each other without copying the source character or promotional offer.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1767536181466972": {
+    "title": "Warm editorial search sketch",
+    "mood": "Curious, quiet, intelligent",
+    "composition": "A compact headline sits above one large angular line-art metaphor on a pale warm field, with a tiny contrasting CTA.",
+    "palette": [
+      "pale yellow",
+      "black",
+      "white",
+      "blue",
+      "warm grey"
+    ],
+    "rendering": "Fine black geometric line work with restrained flat fills.",
+    "lighting": "Flat warm background and simple illustrated planes.",
+    "typography": "Bold readable sans heading with small calm support lines.",
+    "texture": "Matte colour, thin crisp drawing edges.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Curious, quiet, intelligent. Composition: A compact headline sits above one large angular line-art metaphor on a pale warm field, with a tiny contrasting CTA. Rendering: Fine black geometric line work with restrained flat fills. Palette: pale yellow, black, white, blue, warm grey. Lighting: Flat warm background and simple illustrated planes. Texture: Matte colour, thin crisp drawing edges. Typography treatment: Bold readable sans heading with small calm support lines. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Invent a new angular visual metaphor for your subject using only a few connected planes or objects.",
+      "Place it below a short original headline and keep the CTA small but visually distinct.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "Fine drawing and broad warm whitespace should remain the dominant character of the style.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "970188542178240": {
+    "title": "Rainbow-outline typography",
+    "mood": "Bright, optimistic, graphic",
+    "composition": "A large sparse headline made of outlined coloured words sits on white, with tiny supporting marks above and a small action below.",
+    "palette": [
+      "white",
+      "cyan",
+      "lime",
+      "violet",
+      "orange"
+    ],
+    "rendering": "Editable outlined lettering with sparse small geometric accents.",
+    "lighting": "Flat colour with no shadow.",
+    "typography": "Light outlined sans words arranged in short stacked phrases.",
+    "texture": "Clean white space and fine coloured letter outlines.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Bright, optimistic, graphic. Composition: A large sparse headline made of outlined coloured words sits on white, with tiny supporting marks above and a small action below. Rendering: Editable outlined lettering with sparse small geometric accents. Palette: white, cyan, lime, violet, orange. Lighting: Flat colour with no shadow. Texture: Clean white space and fine coloured letter outlines. Typography treatment: Light outlined sans words arranged in short stacked phrases. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Build your own short headline in editable outlined type; use a small coordinated colour sequence rather than a full gradient fill.",
+      "Arrange the words in a loose stacked block and keep supporting elements tiny.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "Colour should live mainly on the letter outlines; the page should still feel airy.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "2039091410074896": {
+    "title": "Neon-marker editorial type",
+    "mood": "Expressive, quick, upbeat",
+    "composition": "A large central block of short outlined phrases is punctuated by small marker-like colour strokes and an unobtrusive action pill.",
+    "palette": [
+      "white",
+      "coral",
+      "yellow",
+      "violet",
+      "cyan"
+    ],
+    "rendering": "Editable typography with sparse flat highlighter-style accents.",
+    "lighting": "Flat white field.",
+    "typography": "Thin outlined display sans in varied short line lengths.",
+    "texture": "Clean paper with a few drawn marker strokes.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Expressive, quick, upbeat. Composition: A large central block of short outlined phrases is punctuated by small marker-like colour strokes and an unobtrusive action pill. Rendering: Editable typography with sparse flat highlighter-style accents. Palette: white, coral, yellow, violet, cyan. Lighting: Flat white field. Texture: Clean paper with a few drawn marker strokes. Typography treatment: Thin outlined display sans in varied short line lengths. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Write a new concise message and give each short phrase a controlled outline accent colour.",
+      "Add only two or three original marker strokes; retain plenty of white margin around the text block.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The typography should remain the visual, without needing a product photo or borrowed quote.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1615476040204084": {
+    "title": "Sky-blue message mockup",
+    "mood": "Simple, useful, conversational",
+    "composition": "A short heading sits above one rounded phone-message panel on a broad pale blue field.",
+    "palette": [
+      "pale sky blue",
+      "white",
+      "black",
+      "soft grey",
+      "mint"
+    ],
+    "rendering": "Flat phone/message UI with a single small original illustration or icon.",
+    "lighting": "Very subtle panel shadow and even screen light.",
+    "typography": "Plain readable sans heading and realistic editable interface text sizes.",
+    "texture": "Smooth flat colours and clean rounded corners.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Simple, useful, conversational. Composition: A short heading sits above one rounded phone-message panel on a broad pale blue field. Rendering: Flat phone/message UI with a single small original illustration or icon. Palette: pale sky blue, white, black, soft grey, mint. Lighting: Very subtle panel shadow and even screen light. Texture: Smooth flat colours and clean rounded corners. Typography treatment: Plain readable sans heading and realistic editable interface text sizes. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Create an original sample message using your own product facts and safe demonstration data; place it in a simple owned UI mockup.",
+      "Keep one short heading above and one small next action; avoid long message threads.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The screen should feel legible and useful, not like a fabricated customer conversation.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1382558514049087": {
+    "title": "Sky-blue analytics window",
+    "mood": "Clear, constructive, calm",
+    "composition": "Three short headline lines sit above a compact dark interface window containing one simple chart.",
+    "palette": [
+      "pale sky blue",
+      "deep teal",
+      "white",
+      "yellow",
+      "mint"
+    ],
+    "rendering": "Flat accurate chart/UI composition with one small accent badge.",
+    "lighting": "Flat field and modest panel depth.",
+    "typography": "Plain dark sans with a small high-contrast callout pill.",
+    "texture": "Smooth colour fields and crisp chart marks.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Clear, constructive, calm. Composition: Three short headline lines sit above a compact dark interface window containing one simple chart. Rendering: Flat accurate chart/UI composition with one small accent badge. Palette: pale sky blue, deep teal, white, yellow, mint. Lighting: Flat field and modest panel depth. Texture: Smooth colour fields and crisp chart marks. Typography treatment: Plain dark sans with a small high-contrast callout pill. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Use your actual product screen or a clearly illustrative chart with no invented performance claim. Focus on one understandable state.",
+      "Align the headline above the window and keep a single accent badge near it.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The chart should support the style without suggesting fabricated sales or conversion results.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "1304008991871792": {
+    "title": "Abstract chaos-to-order bars",
+    "mood": "Clean, satisfying, systematic",
+    "composition": "Two contrasting abstract bar groups sit side by side beneath a small split headline on a pale field.",
+    "palette": [
+      "very pale lavender",
+      "deep violet",
+      "bright green",
+      "white"
+    ],
+    "rendering": "Flat geometric bars and simple task-like rows.",
+    "lighting": "Flat vector light, no realistic shading.",
+    "typography": "Short plain sans labels, one on each side.",
+    "texture": "Crisp smooth geometry and broad spacing.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Clean, satisfying, systematic. Composition: Two contrasting abstract bar groups sit side by side beneath a small split headline on a pale field. Rendering: Flat geometric bars and simple task-like rows. Palette: very pale lavender, deep violet, bright green, white. Lighting: Flat vector light, no realistic shading. Texture: Crisp smooth geometry and broad spacing. Typography treatment: Short plain sans labels, one on each side. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Draw an original disordered group of bars and a matching ordered group, using your own metaphor rather than copied labels.",
+      "Keep both groups at comparable visual scale and add a short new contrast headline.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The transformation should read from geometry and alignment, without inventing measured product outcomes.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  },
+  "985138534096467": {
+    "title": "Violet mascot dashboard",
+    "mood": "Playful, capable, friendly",
+    "composition": "A short pale heading sits high on a saturated field; one original nonhuman mascot enters beside a cropped owned dashboard below.",
+    "palette": [
+      "saturated violet",
+      "white",
+      "pale lavender",
+      "green",
+      "soft grey"
+    ],
+    "rendering": "Stylized dimensional mascot paired with clean flat interface panels.",
+    "lighting": "Soft mascot highlights and restrained interface shadow.",
+    "typography": "Simple rounded sans headline with small quiet UI text.",
+    "texture": "Mostly smooth colour; tactile detail confined to the mascot.",
+    "prompt": "Create an ORIGINAL visual for {{product}} with this style and mood: Playful, capable, friendly. Composition: A short pale heading sits high on a saturated field; one original nonhuman mascot enters beside a cropped owned dashboard below. Rendering: Stylized dimensional mascot paired with clean flat interface panels. Palette: saturated violet, white, pale lavender, green, soft grey. Lighting: Soft mascot highlights and restrained interface shadow. Texture: Mostly smooth colour; tactile detail confined to the mascot. Typography treatment: Simple rounded sans headline with small quiet UI text. Use an entirely new subject, characters and assets. Reserve editable text areas for {{promise}} and {{cta}}; typeset exact text in an editor. Do not copy source branding, characters, script, claims or assets. No realistic-looking people or human photographic inserts.",
+    "steps": [
+      "Prepare your own subject, accurate owned product assets and a completely new message. Choose an image/illustration tool or your own camera/rendering workflow as appropriate; the source tools are unknown.",
+      "Invent a new nonhuman character with a distinct silhouette and material; pair it with a truthful crop of your own product UI.",
+      "Keep the mascot to one side and the dashboard to the other, with a clear headline zone above.",
+      "Assemble exact text and final crops in Canva, Figma or your existing editor. Inspect the result at phone size; for video keep the same visual treatment across every shot, then add original captions and licensed audio."
+    ],
+    "checks": [
+      "The mascot should add warmth without covering the functional UI or resembling the source character.",
+      "Changing the product category and message should preserve the composition, palette, visual treatment and mood.",
+      "All content and assets are original or owned; no realistic people, source characters or unsupported claims appear."
+    ]
+  }
+}

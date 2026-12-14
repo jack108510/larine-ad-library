@@ -19,7 +19,7 @@ before(async()=>{
  if(!base.endsWith('/'))base+='/';browser=await chromium.launch({headless:true,channel:process.env.PLAYWRIGHT_CHANNEL||'chrome'});
 });
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r));});
-async function page(options={}){const {actualCatalog=false,...browserOptions}=options;const context=await browser.newContext({viewport:{width:1440,height:1000},...browserOptions});await context.addInitScript(()=>{window.__copied='';Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.__copied=text;}}});});const p=await context.newPage();if(!actualCatalog)await p.route('**/data/ads.json?*',route=>route.fulfill({json:fixtureSeed}));p.setDefaultTimeout(12000);p.on('pageerror',e=>errors.push(e.message));return {p,context};}
+async function page(options={}){const {actualCatalog=false,...browserOptions}=options;const context=await browser.newContext({viewport:{width:1440,height:1000},...browserOptions});await context.addInitScript(()=>{window.__copied='';Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.__copied=text;}}});});const p=await context.newPage();if(!actualCatalog){await p.route('**/data/ads.json?*',route=>route.fulfill({json:fixtureSeed}));await p.route('**/data/style-blueprints.json?*',route=>route.fulfill({json:{}}));}p.setDefaultTimeout(12000);p.on('pageerror',e=>errors.push(e.message));return {p,context};}
 const gallery=async p=>{await p.goto(base+'formula.html');await p.locator('.gallery-card').first().waitFor();};
 const slug=style=>seed.entries.find(a=>a.styleId===style).slug;
 
@@ -203,17 +203,33 @@ test('expanded references expose honest strategy notes, omit unknown copy counts
 
 test('actual catalog restores cartoons and demos while excluding realistic people on every route',async()=>{
  assert.equal(seed.eligibilityPolicy.realisticPeopleAllowed,false);assert.equal(seed.eligibilityPolicy.productionDisclosureRequired,false);
- const actual=seed.entries.filter(a=>a.publication.status==='published');assert.equal(actual.length,39);assert.equal(actual.filter(a=>a.format==='Video').length,4);
+ const actual=seed.entries.filter(a=>a.publication.status==='published');assert.equal(actual.length,69);assert.equal(actual.filter(a=>a.format==='Video').length,4);
  for(const a of actual){assert.equal(a.visualReview.status,'approved');assert.equal(a.visualReview.realisticPeople,false);assert.ok(a.visualReview.notes&&a.visualReview.scope&&a.visualReview.reviewedAt);}
  const {p,context}=await page({actualCatalog:true,reducedMotion:'reduce'});try{
  await gallery(p);assert.equal(await p.locator('.gallery-card').count(),actual.length);assert.ok(await p.locator('.gallery video').count());
  const cartoon=actual.find(a=>a.styleId==='singing-cartoon');await p.goto(base+'formula.html?ad='+cartoon.slug);await p.locator('.style-heading').waitFor();assert.match(await p.locator('.reference-credit').innerText(),/Visual selection: cartoon/);assert.equal(await p.locator('.ai-provenance').count(),0);
- for(const id of ['1081410214526765','1803771877493488','1478837617638170','29899745329711713']){
+ for(const id of ['1081410214526765','1803771877493488','1478837617638170','29899745329711713','1102948972241397']){
  const a=seed.entries.find(a=>a.id===id);assert.notEqual(a.publication.status,'published');
  await p.goto(base+'formula.html?ad='+a.slug);await p.locator('.gallery-card').first().waitFor();assert.equal(await p.locator('#detail').evaluate(d=>d.open),false);assert.equal(await p.locator('[data-ad="'+a.slug+'"]').count(),0);
  await p.goto(base+'customize.html?ad='+a.slug);await p.getByRole('heading',{name:'This guide isn’t in the collection.'}).waitFor();assert.equal(await p.locator('#custom-form').count(),0);
  }
  await p.goto(base+'index.html');await p.locator('.gallery-card').first().waitFor();await p.locator('[data-submit]').first().click();assert.equal(await p.getByLabel('AI-generation evidence link').count(),0);assert.match(await p.locator('#submit-dialog').innerText(),/Creator or tool disclosure is optional/);
  await p.keyboard.press('Escape');await p.setViewportSize({width:390,height:844});assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+ }finally{await context.close();}
+});
+
+
+test('every public reference has its own style guide and new entries keep style ahead of messaging',async()=>{
+ const blueprints=JSON.parse(await readFile(path.join(root,'data/style-blueprints.json'),'utf8'));
+ const actual=seed.entries.filter(a=>a.publication.status==='published');const added=actual.filter(a=>a.collectionBatch==='style-expansion-2');
+ assert.equal(added.length,31);assert.equal(new Set(added.map(a=>a.brand)).size,9);
+ for(const a of actual){const b=blueprints[a.id];assert.ok(b,a.id+' has style guide');for(const k of ['title','mood','composition','rendering','lighting','typography','texture','prompt'])assert.ok(typeof b[k]==='string'&&b[k].trim(),a.id+' '+k);assert.ok(b.palette.length>=2&&b.steps.length>=4&&b.checks.length>=3);assert.ok(!b.checks.some(x=>x.includes('{{')));assert.doesNotMatch(JSON.stringify(b),/lorem ipsum|Not recorded/i);}
+ const a=added.find(a=>a.brand==='Headspace');const b=blueprints[a.id];const {p,context}=await page({actualCatalog:true,reducedMotion:'reduce'});try{
+ await gallery(p);assert.equal(await p.locator('.gallery-card').count(),69);await p.locator('.gallery img').evaluateAll(imgs=>{for(const img of imgs)img.loading='eager';});await p.waitForFunction(()=>[...document.querySelectorAll('.gallery img')].every(img=>img.complete&&img.naturalWidth>0));
+ const tile=p.locator('[data-ad="'+a.slug+'"]');assert.equal(await tile.locator('.style-badge').innerText(),b.title);await tile.click();await p.locator('.style-blueprint').waitFor();assert.equal(await p.locator('.style-heading').innerText(),b.title);assert.equal(await p.locator('.style-specs dd').count(),6);assert.equal(await p.locator('.production-toolbox').evaluate(d=>d.open),false);assert.equal(await p.locator('.style-build-steps li').count(),4);
+ await p.locator('[data-copy-style]').click();let text=await p.evaluate(()=>window.__copied);assert.ok(text.startsWith(b.prompt));assert.ok(text.includes('Credit: '+a.brand)&&text.includes(a.source));assert.match(text,/not part of the generation prompt/);
+ await p.locator('[data-copy-recipe]').click();text=await p.evaluate(()=>window.__copied);assert.match(text,/STYLE TO PRESERVE/);assert.match(text,/BUILD YOUR VERSION\n1\./);assert.ok(text.includes(b.composition));assert.ok(text.includes(a.source));assert.ok(!text.includes('{{product}}'));
+ for(const width of [1440,390,320]){await p.setViewportSize({width,height:900});assert.equal(await p.locator('#detail').evaluate(d=>d.scrollWidth>d.clientWidth),false);}
+ await p.keyboard.press('Escape');await p.goto(base+'customize.html?ad='+a.slug);await p.locator('#field-product').waitFor();const before=await p.locator('.original-formula').innerText();await p.locator('#field-product').fill('RainTrail hiking socks');await p.locator('#field-promise').fill('Comfort for your next walk');await p.locator('#field-cta').fill('Choose your pair');assert.equal(await p.locator('.original-formula').innerText(),before);assert.ok(await p.locator('#recipe-output mark').count());assert.match(await p.locator('#recipe-output').innerText(),/RainTrail hiking socks/);await p.locator('#copy-custom').click();text=await p.evaluate(()=>window.__copied);assert.match(text,/RainTrail hiking socks/);assert.ok(text.includes(b.composition)&&text.includes(a.source));assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  }finally{await context.close();}
 });

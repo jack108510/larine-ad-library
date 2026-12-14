@@ -3248,9 +3248,9 @@
       },
       "contentType": "image",
       "publication": {
-        "status": "published",
+        "status": "excluded-visual-style",
         "previousStatus": "published",
-        "reason": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
+        "reason": "A realistic human drawing hand is visible in the full still. Excluded under the no-realistic-human-close-ups rule."
       },
       "strategy": {
         "category": "Insurance and insurance agency services",
@@ -3275,12 +3275,12 @@
         "sources": []
       },
       "visualReview": {
-        "status": "approved",
+        "status": "excluded",
         "category": "graphic",
-        "realisticPeople": false,
+        "realisticPeople": true,
         "reviewedAt": "2026-12-14",
         "scope": "Full still image",
-        "notes": "Designed product graphic, illustration or typographic layout; no realistic-looking people visible in the full still."
+        "notes": "A realistic human drawing hand is visible in the full still. Excluded under the no-realistic-human-close-ups rule."
       }
     },
     {
@@ -4498,6 +4498,1587 @@
         "scope": "Full still image",
         "notes": "Realistic-looking people or human close-ups appear in the creative."
       }
+    },
+    {
+      "id": "1095379736280932",
+      "slug": "figma-1095379736280932",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Midnight connected canvas",
+      "brand": "Figma",
+      "page": "Figma",
+      "angle": "Midnight connected canvas",
+      "format": "Image",
+      "start": "2026-09-21",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1095379736280932",
+      "media": {
+        "src": "images/batch2-1095379736280932.jpg",
+        "poster": "images/batch2-1095379736280932.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "28071693792500926",
+      "slug": "figma-28071693792500926",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Electric workflow stage",
+      "brand": "Figma",
+      "page": "Figma",
+      "angle": "Electric workflow stage",
+      "format": "Image",
+      "start": "2026-09-21",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=28071693792500926",
+      "media": {
+        "src": "images/batch2-28071693792500926.jpg",
+        "poster": "images/batch2-28071693792500926.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1699950124797689",
+      "slug": "webflow-1699950124797689",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Blueprint product stage",
+      "brand": "Webflow",
+      "page": "Webflow",
+      "angle": "Blueprint product stage",
+      "format": "Image",
+      "start": "2026-11-24",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1699950124797689",
+      "media": {
+        "src": "images/batch2-1699950124797689.jpg",
+        "poster": "images/batch2-1699950124797689.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1162772676294058",
+      "slug": "webflow-1162772676294058",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Soft aurora prompt card",
+      "brand": "Webflow",
+      "page": "Webflow",
+      "angle": "Soft aurora prompt card",
+      "format": "Image",
+      "start": "2026-11-24",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1162772676294058",
+      "media": {
+        "src": "images/batch2-1162772676294058.jpg",
+        "poster": "images/batch2-1162772676294058.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1067924609639773",
+      "slug": "webflow-1067924609639773",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Spotlit editorial artifact",
+      "brand": "Webflow",
+      "page": "Webflow",
+      "angle": "Spotlit editorial artifact",
+      "format": "Image",
+      "start": "2026-11-16",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1067924609639773",
+      "media": {
+        "src": "images/batch2-1067924609639773.jpg",
+        "poster": "images/batch2-1067924609639773.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "965834222476373",
+      "slug": "airtable-965834222476373",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Sunlit workbook spread",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "angle": "Sunlit workbook spread",
+      "format": "Image",
+      "start": "2026-03-26",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=965834222476373",
+      "media": {
+        "src": "images/batch2-965834222476373.jpg",
+        "poster": "images/batch2-965834222476373.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1328143299151015",
+      "slug": "airtable-1328143299151015",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Plum minimal publication",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "angle": "Plum minimal publication",
+      "format": "Image",
+      "start": "2026-03-26",
+      "copies": 3,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1328143299151015",
+      "media": {
+        "src": "images/batch2-1328143299151015.jpg",
+        "poster": "images/batch2-1328143299151015.jpg",
+        "width": 337,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1369670098214244",
+      "slug": "airtable-1369670098214244",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Airy open-report desk",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "angle": "Airy open-report desk",
+      "format": "Image",
+      "start": "2026-03-26",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1369670098214244",
+      "media": {
+        "src": "images/batch2-1369670098214244.jpg",
+        "poster": "images/batch2-1369670098214244.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1411262203751221",
+      "slug": "airtable-1411262203751221",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Candy interface cutaway",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "angle": "Candy interface cutaway",
+      "format": "Image",
+      "start": "2026-09-29",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1411262203751221",
+      "media": {
+        "src": "images/batch2-1411262203751221.jpg",
+        "poster": "images/batch2-1411262203751221.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "2202161760612752",
+      "slug": "airtable-2202161760612752",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Lilac chrome publication",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "angle": "Lilac chrome publication",
+      "format": "Image",
+      "start": "2026-03-26",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2202161760612752",
+      "media": {
+        "src": "images/batch2-2202161760612752.jpg",
+        "poster": "images/batch2-2202161760612752.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1296165115768933",
+      "slug": "airtable-1296165115768933",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Magenta optical report",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "angle": "Magenta optical report",
+      "format": "Image",
+      "start": "2026-03-26",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1296165115768933",
+      "media": {
+        "src": "images/batch2-1296165115768933.jpg",
+        "poster": "images/batch2-1296165115768933.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1445939609710781",
+      "slug": "airtable-1445939609710781",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Neon ribbon landscape",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "angle": "Neon ribbon landscape",
+      "format": "Image",
+      "start": "2026-03-27",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1445939609710781",
+      "media": {
+        "src": "images/batch2-1445939609710781.jpg",
+        "poster": "images/batch2-1445939609710781.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "27106521155714001",
+      "slug": "airtable-27106521155714001",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Luminous grid horizon",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "angle": "Luminous grid horizon",
+      "format": "Image",
+      "start": "2026-06-30",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=27106521155714001",
+      "media": {
+        "src": "images/batch2-27106521155714001.jpg",
+        "poster": "images/batch2-27106521155714001.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "911499695170906",
+      "slug": "airtable-911499695170906",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Forest data window",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "angle": "Forest data window",
+      "format": "Image",
+      "start": "2026-09-29",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=911499695170906",
+      "media": {
+        "src": "images/batch2-911499695170906.jpg",
+        "poster": "images/batch2-911499695170906.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1145550738453455",
+      "slug": "asana-1145550738453455",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Dark chaos-to-order interface",
+      "brand": "Asana",
+      "page": "Asana",
+      "angle": "Dark chaos-to-order interface",
+      "format": "Image",
+      "start": "2026-12-10",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1145550738453455",
+      "media": {
+        "src": "images/batch2-1145550738453455.jpg",
+        "poster": "images/batch2-1145550738453455.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "2244508526468698",
+      "slug": "headspace-2244508526468698",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Playful cut-paper celebration",
+      "brand": "Headspace",
+      "page": "Headspace",
+      "angle": "Playful cut-paper celebration",
+      "format": "Image",
+      "start": "2026-12-08",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2244508526468698",
+      "media": {
+        "src": "images/batch2-2244508526468698.jpg",
+        "poster": "images/batch2-2244508526468698.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1766016867806094",
+      "slug": "headspace-1766016867806094",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Warm gradient sticker",
+      "brand": "Headspace",
+      "page": "Headspace",
+      "angle": "Warm gradient sticker",
+      "format": "Image",
+      "start": "2026-11-11",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1766016867806094",
+      "media": {
+        "src": "images/batch2-1766016867806094.jpg",
+        "poster": "images/batch2-1766016867806094.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1750173499580650",
+      "slug": "duolingo-1750173499580650",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Sunny choice stack",
+      "brand": "Duolingo",
+      "page": "Duolingo",
+      "angle": "Sunny choice stack",
+      "format": "Image",
+      "start": "2026-10-14",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1750173499580650",
+      "media": {
+        "src": "images/batch2-1750173499580650.jpg",
+        "poster": "images/batch2-1750173499580650.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1842632480429830",
+      "slug": "duolingo-1842632480429830",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Radiant achievement badge",
+      "brand": "Duolingo",
+      "page": "Duolingo",
+      "angle": "Radiant achievement badge",
+      "format": "Image",
+      "start": "2026-10-14",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1842632480429830",
+      "media": {
+        "src": "images/batch2-1842632480429830.jpg",
+        "poster": "images/batch2-1842632480429830.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1150609107819898",
+      "slug": "duolingo-1150609107819898",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Candy-colour app event",
+      "brand": "Duolingo",
+      "page": "Duolingo",
+      "angle": "Candy-colour app event",
+      "format": "Image",
+      "start": "2026-11-17",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1150609107819898",
+      "media": {
+        "src": "images/batch2-1150609107819898.jpg",
+        "poster": "images/batch2-1150609107819898.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "2034880883893050",
+      "slug": "finch-2034880883893050",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Crayon patchwork story page",
+      "brand": "Finch",
+      "page": "Finch",
+      "angle": "Crayon patchwork story page",
+      "format": "Image",
+      "start": "2026-10-29",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=2034880883893050",
+      "media": {
+        "src": "images/batch2-2034880883893050.jpg",
+        "poster": "images/batch2-2034880883893050.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1833741774664558",
+      "slug": "finch-1833741774664558",
+      "styleId": "benefit-graphic",
+      "observedStyle": "White note with oversized companion",
+      "brand": "Finch",
+      "page": "Finch",
+      "angle": "White note with oversized companion",
+      "format": "Image",
+      "start": "2026-08-05",
+      "copies": 2,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1833741774664558",
+      "media": {
+        "src": "images/batch2-1833741774664558.jpg",
+        "poster": "images/batch2-1833741774664558.jpg",
+        "width": 466,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1422255443387007",
+      "slug": "finch-1422255443387007",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Woodland editorial page",
+      "brand": "Finch",
+      "page": "Finch",
+      "angle": "Woodland editorial page",
+      "format": "Image",
+      "start": "2026-10-07",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1422255443387007",
+      "media": {
+        "src": "images/batch2-1422255443387007.jpg",
+        "poster": "images/batch2-1422255443387007.jpg",
+        "width": 466,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1051696794216157",
+      "slug": "finch-1051696794216157",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Highlighter notebook checklist",
+      "brand": "Finch",
+      "page": "Finch",
+      "angle": "Highlighter notebook checklist",
+      "format": "Image",
+      "start": "2026-08-05",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1051696794216157",
+      "media": {
+        "src": "images/batch2-1051696794216157.jpg",
+        "poster": "images/batch2-1051696794216157.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1380916390659241",
+      "slug": "finch-1380916390659241",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Rounded illustrated instruction grid",
+      "brand": "Finch",
+      "page": "Finch",
+      "angle": "Rounded illustrated instruction grid",
+      "format": "Image",
+      "start": "2026-08-13",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1380916390659241",
+      "media": {
+        "src": "images/batch2-1380916390659241.jpg",
+        "poster": "images/batch2-1380916390659241.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1837017277491530",
+      "slug": "mimo-1837017277491530",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Lavender workspace card",
+      "brand": "Mimo",
+      "page": "Mimo",
+      "angle": "Lavender workspace card",
+      "format": "Image",
+      "start": "2026-11-19",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1837017277491530",
+      "media": {
+        "src": "images/batch2-1837017277491530.jpg",
+        "poster": "images/batch2-1837017277491530.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "3270750043127372",
+      "slug": "mimo-3270750043127372",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Chunky four-choice UI",
+      "brand": "Mimo",
+      "page": "Mimo",
+      "angle": "Chunky four-choice UI",
+      "format": "Image",
+      "start": "2026-08-04",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=3270750043127372",
+      "media": {
+        "src": "images/batch2-3270750043127372.jpg",
+        "poster": "images/batch2-3270750043127372.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1605170857577942",
+      "slug": "imprint-learn-visually-1605170857577942",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Highlighted vintage page",
+      "brand": "Imprint: Learn Visually",
+      "page": "Imprint: Learn Visually",
+      "angle": "Highlighted vintage page",
+      "format": "Image",
+      "start": "2026-11-18",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1605170857577942",
+      "media": {
+        "src": "images/batch2-1605170857577942.jpg",
+        "poster": "images/batch2-1605170857577942.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1206013018652957",
+      "slug": "imprint-learn-visually-1206013018652957",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Electric serif on oxblood",
+      "brand": "Imprint: Learn Visually",
+      "page": "Imprint: Learn Visually",
+      "angle": "Electric serif on oxblood",
+      "format": "Image",
+      "start": "2026-11-22",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1206013018652957",
+      "media": {
+        "src": "images/batch2-1206013018652957.jpg",
+        "poster": "images/batch2-1206013018652957.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1562351139030059",
+      "slug": "imprint-learn-visually-1562351139030059",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Fluorescent scientific sidebar",
+      "brand": "Imprint: Learn Visually",
+      "page": "Imprint: Learn Visually",
+      "angle": "Fluorescent scientific sidebar",
+      "format": "Image",
+      "start": "2026-10-23",
+      "copies": 4,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1562351139030059",
+      "media": {
+        "src": "images/batch2-1562351139030059.jpg",
+        "poster": "images/batch2-1562351139030059.jpg",
+        "width": 338,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1402622848268645",
+      "slug": "imprint-learn-visually-1402622848268645",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Maximal flat cutaway silhouette",
+      "brand": "Imprint: Learn Visually",
+      "page": "Imprint: Learn Visually",
+      "angle": "Maximal flat cutaway silhouette",
+      "format": "Image",
+      "start": "2026-10-23",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1402622848268645",
+      "media": {
+        "src": "images/batch2-1402622848268645.jpg",
+        "poster": "images/batch2-1402622848268645.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "reference": {
+        "product": "Your product or subject",
+        "buyer": "Your intended viewer",
+        "problem": "Your own message",
+        "tried": "Your own context",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-14",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed: stylized illustration, product/interface demo or designed graphic; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-2"
     }
   ],
   "latestReadDate": "2026-12-14",

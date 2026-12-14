@@ -1,0 +1,995 @@
+{
+  "version": 1,
+  "readDate": "2026-12-14",
+  "entries": [
+    {
+      "id": "2244508526468698",
+      "brand": "Headspace",
+      "page": "Headspace",
+      "start": "2026-12-08",
+      "readDate": "2026-12-14",
+      "copies": 2,
+      "source": "https://www.facebook.com/ads/library/?id=2244508526468698",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/2244508526468698.jpg"
+      },
+      "observedStyle": "Playful cut-paper celebration",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Playful cut-paper celebration",
+        "mood": "Warm, reassuring, gently festive",
+        "composition": "A curved cream band occupies the top third; oversized cutout shapes hang over its edge. A centred three-line headline sits on dark green, with small companion illustrations along the lower edge.",
+        "palette": [
+          "#096b32",
+          "#ffe7cf",
+          "#ff9700",
+          "#ffffff"
+        ],
+        "rendering": "Flat vector shapes with thick orange offset edges; a few simple face marks, no detailed characters.",
+        "lighting": "Even flat colour; offset edges imply shallow layers without realistic shadows.",
+        "typography": "Bold rounded sans headline; smaller centred support line; generous line spacing.",
+        "texture": "Smooth matte fills, clean outlines, no photographic material.",
+        "prompt": "Create an original vertical graphic for {{product}}. Use a deep forest-green field with a broad curved cream band across the top, chunky orange-edged paper-cut symbols and a centred rounded-sans {{promise}}. Place {{cta}} as a smaller line below. Invent symbols related to the new product; no source mascots, holiday script, branding or copied shapes.",
+        "steps": [
+          "Draw a green base and cream arc, leaving the centre clear for three short headline lines.",
+          "Make five original simple product-related silhouettes with a thick warm-orange offset edge; arrange them around the perimeter.",
+          "Typeset your own promise in white rounded bold sans and the CTA underneath at about half its size.",
+          "Add two small original accent illustrations at the bottom; export with safe margins and no borrowed brand assets."
+        ],
+        "checks": [
+          "Headline remains the first read despite the decorative shapes.",
+          "Keep a limited green, cream and orange palette with broad flat shapes.",
+          "Symbols and wording belong to the new product, with no copied mascot."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Green-and-cream repair poster with original wheel, wrench and chain-link cutouts.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1766016867806094",
+      "brand": "Headspace",
+      "page": "Headspace",
+      "start": "2026-11-11",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1766016867806094",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1766016867806094.jpg"
+      },
+      "observedStyle": "Warm gradient sticker",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Warm gradient sticker",
+        "mood": "Friendly, light and optimistic",
+        "composition": "Solid amber canvas; centred headline and support copy fill the upper half. A small orange pill separates the copy from a large circular illustration below.",
+        "palette": [
+          "#ffb000",
+          "#ff6300",
+          "#ffec00",
+          "#ffd7ec",
+          "#ffffff"
+        ],
+        "rendering": "A clean circle contains blurred colour patches and a few minimal black marks.",
+        "lighting": "Luminous soft gradients inside one flat shape; no realistic scene lighting.",
+        "typography": "White rounded bold sans; compact centre alignment and distinct size tiers.",
+        "texture": "Smooth gradient airbrush against a flat matte background.",
+        "prompt": "Design a friendly portrait ad for {{product}} on solid amber. Put {{promise}} in large white rounded sans at the top, then one short supporting line and an orange pill containing {{cta}}. Below, add one original abstract circular sticker with soft coral, yellow and pale-pink blurred patches. Keep all imagery abstract and original; no existing character face or branding.",
+        "steps": [
+          "Reserve the top 45 percent for a short headline, support line and pill CTA.",
+          "Draw one large round abstract emblem in the lower half, separated from the copy.",
+          "Blend three warm colour fields inside the emblem, with restrained edge softness and one tiny high-contrast accent.",
+          "Recheck spacing at phone size; composite exact lettering in the layout tool before exporting."
+        ],
+        "checks": [
+          "The warm flat background stays visually separate from the soft gradient emblem.",
+          "Use one dominant illustration rather than scattered small assets.",
+          "No copied face, source wording or unverifiable product promise."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Amber booking poster with one abstract multicolour wheel emblem.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1750173499580650",
+      "brand": "Duolingo",
+      "page": "Duolingo",
+      "start": "2026-10-14",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1750173499580650",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1750173499580650.jpg"
+      },
+      "observedStyle": "Sunny choice stack",
+      "category": "product-demo",
+      "styleBlueprint": {
+        "title": "Sunny choice stack",
+        "mood": "Simple, energetic and approachable",
+        "composition": "Tall yellow field with three equal white horizontal option cards grouped near the upper third. A small original helper icon and product identity anchor the bottom.",
+        "palette": [
+          "#ffd000",
+          "#ffffff",
+          "#454545",
+          "#73c900"
+        ],
+        "rendering": "Flat UI cards with rounded corners, a shallow offset shadow, left icons and right chevrons.",
+        "lighting": "Uniform flat fill; tiny shadows give buttons separation.",
+        "typography": "Dark grey bold uppercase labels, one per card; compact footer identity.",
+        "texture": "Crisp vector UI with large areas of negative space.",
+        "prompt": "Create a sunny mobile choice graphic for {{product}}. On vivid yellow, stack three white rounded option cards in the upper third, each with an original flat icon, short new label and pale chevron. Put {{promise}} in the product header or footer and {{cta}} as a distinct small footer action. Keep the centre airy. Use a new abstract helper symbol, never the source owl or flags.",
+        "steps": [
+          "Choose three genuine options for the new product and shorten each label to fit one line.",
+          "Build equal-width white cards with generous horizontal padding and a tiny lower-edge shadow.",
+          "Add original flat icons and chevrons aligned to a shared grid.",
+          "Place your product mark and CTA near the bottom, leaving a large clear gap between the choice group and footer."
+        ],
+        "checks": [
+          "Cards share the same dimensions and alignment.",
+          "Yellow negative space dominates rather than decorative imagery.",
+          "Use original icons and truthful new options; no source character or logo."
+        ]
+      },
+      "visualReview": {
+        "category": "product-demo",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Yellow choice stack for Tune-up, Flat repair and Brake service.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1842632480429830",
+      "brand": "Duolingo",
+      "page": "Duolingo",
+      "start": "2026-10-14",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1842632480429830",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1842632480429830.jpg"
+      },
+      "observedStyle": "Radiant achievement badge",
+      "category": "cartoon",
+      "styleBlueprint": {
+        "title": "Radiant achievement badge",
+        "mood": "Triumphant, cheerful and game-like",
+        "composition": "Centred short headline above one very large symmetrical gold emblem. Tiny progress medallions form a neat row near the bottom.",
+        "palette": [
+          "#ff7700",
+          "#ffe600",
+          "#ffb000",
+          "#fff1a1"
+        ],
+        "rendering": "Layered flat vector badge with wing-like shapes, thick pale contours and an original symbolic centre.",
+        "lighting": "Bright tonal separation within a warm monochromatic palette; no physical reflections.",
+        "typography": "Rounded heavy sans, centred and pale yellow.",
+        "texture": "Smooth flat fills with a slight glow-like edge contrast.",
+        "prompt": "Make a celebratory graphic for {{product}} using an orange field and one oversized original gold achievement emblem. Set {{promise}} in rounded pale-yellow type above it and {{cta}} beneath a small row of simple progress dots. Build a new emblem from product-relevant abstract geometry, with no owl, copied wings, character, slogan or source logo.",
+        "steps": [
+          "Construct an original symmetrical badge silhouette with a bold outer contour.",
+          "Layer two or three yellows inside the badge so its centre and perimeter remain distinct.",
+          "Place your own short headline above the emblem and a minimal progress row below.",
+          "Typeset a small CTA separately and test the silhouette at thumbnail size."
+        ],
+        "checks": [
+          "The badge occupies roughly half the canvas and reads clearly when small.",
+          "Keep all colours within a warm orange-to-yellow family.",
+          "Progress marks and emblem are newly drawn, not traced source assets."
+        ]
+      },
+      "visualReview": {
+        "category": "cartoon",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Orange achievement graphic with an original geometric wheel medallion.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1150609107819898",
+      "brand": "Duolingo",
+      "page": "Duolingo",
+      "start": "2026-11-17",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1150609107819898",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1150609107819898.jpg"
+      },
+      "observedStyle": "Candy-colour app event",
+      "category": "product-demo",
+      "styleBlueprint": {
+        "title": "Candy-colour app event",
+        "mood": "Playful, buoyant and collectible",
+        "composition": "A mint-to-white field supports a top headline and large cropped phone frame rising from the bottom. Chunky blue gem-like forms sit in the foreground.",
+        "palette": [
+          "#c7fff2",
+          "#00bdeb",
+          "#067cc8",
+          "#ffffff",
+          "#15244c"
+        ],
+        "rendering": "Clean cartoon-vector environment around a dark-bordered screen containing an original app layout.",
+        "lighting": "Bright high-key treatment with restrained gradients and no photo realism.",
+        "typography": "Compact outlined display lettering for the headline; simple sans supporting line.",
+        "texture": "Smooth candy-like flat geometry; faceted decorative accents.",
+        "prompt": "Design an event-style app graphic for {{product}}. Use a pale mint background, a compact playful outlined {{promise}} at the top, and a large phone mockup cropped by the lower edge. Show your own simplified interface and original geometric reward symbols, with bright blue faceted accents overlapping the frame. Add {{cta}} as clear UI text. No licensed characters, collaboration logos or borrowed interface screens.",
+        "steps": [
+          "Draw a phone silhouette occupying the lower two-thirds and place your own app screen inside it.",
+          "Create an original set of simple collectible icons using consistent cartoon outlines and proportions.",
+          "Add a few large blue faceted foreground accents without obscuring essential UI.",
+          "Place the new headline and CTA at the top, then check the screen remains understandable without source characters."
+        ],
+        "checks": [
+          "Phone, headline and foreground accents form three clear depth layers.",
+          "Use mint, white and electric blue with limited secondary colours.",
+          "All interface content and reward symbols are original and product-relevant."
+        ]
+      },
+      "visualReview": {
+        "category": "product-demo",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Mint phone mockup showing a repair calendar and original geometric service icons.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "2034880883893050",
+      "brand": "Finch",
+      "page": "Finch",
+      "start": "2026-10-29",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=2034880883893050",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/2034880883893050.jpg"
+      },
+      "observedStyle": "Crayon patchwork story page",
+      "category": "cartoon",
+      "styleBlueprint": {
+        "title": "Crayon patchwork story page",
+        "mood": "Cosy, handmade and whimsical",
+        "composition": "A tall cream paper panel sits within an irregular patchwork border. Four small illustrated companions overlap the corners, with tiny flowers and stars filling the edges.",
+        "palette": [
+          "#7751a6",
+          "#f3ac55",
+          "#efa0a3",
+          "#fff0ba",
+          "#26272a"
+        ],
+        "rendering": "Naive cut-paper cartoons with visible pencil-like strokes and imperfect rectangular blocks.",
+        "lighting": "Flat illustration with only soft tonal variation.",
+        "typography": "Compact bold condensed sans headings; dense smaller black body copy in the cream panel.",
+        "texture": "Dry crayon grain, scribbled fill and slightly rough paper.",
+        "prompt": "Create a handmade story-page ad for {{product}}. Frame a central cream panel containing your own {{promise}}, brief useful instructions and {{cta}} with irregular purple, peach and ochre patchwork blocks. Add tiny original nonhuman companion illustrations and simple flowers. Use visible crayon grain and imperfect edges. Do not reuse bats, witches, characters, source text, health claims or percentages.",
+        "steps": [
+          "Lay out a cream central reading panel with clear headline, short instruction block and CTA.",
+          "Build an irregular border from differently sized purple, peach and ochre rectangles.",
+          "Draw original friendly nonhuman accents that overlap the panel corners but leave text readable.",
+          "Apply light pencil-grain texture to the border and illustrations; typeset final text cleanly above it."
+        ],
+        "checks": [
+          "Cream reading panel stays clearer and quieter than its border.",
+          "Handmade irregularity appears in illustration rather than in illegible lettering.",
+          "Use no borrowed companion characters, claims or percentage promises."
+        ]
+      },
+      "visualReview": {
+        "category": "cartoon",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Crayon patchwork border around a short bike-maintenance checklist.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1833741774664558",
+      "brand": "Finch",
+      "page": "Finch",
+      "start": "2026-08-05",
+      "readDate": "2026-12-14",
+      "copies": 2,
+      "source": "https://www.facebook.com/ads/library/?id=1833741774664558",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1833741774664558.jpg"
+      },
+      "observedStyle": "White note with oversized companion",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "White note with oversized companion",
+        "mood": "Candid, casual and helpful",
+        "composition": "A white phone-note-style page starts with a small status strip and heavy left-aligned headline. A large friendly nonhuman illustration overlaps the lower-right body column.",
+        "palette": [
+          "#ffffff",
+          "#111111",
+          "#c6a99d",
+          "#514d53"
+        ],
+        "rendering": "Mostly plain text with one soft, simplified cartoon mascot illustration.",
+        "lighting": "White page; gentle shading only on the original illustration.",
+        "typography": "System-like sans headline and numbered list, with smaller regular supporting paragraphs.",
+        "texture": "Clean digital note surface; soft matte illustration.",
+        "prompt": "Make a note-style vertical graphic for {{product}}. Use a white page, strong black left-aligned {{promise}}, a short numbered list of genuine useful steps, and {{cta}} near the bottom. Place one original rounded nonhuman helper illustration over the lower-right edge without covering text. Use restrained muted colours; do not imitate the source bat, status icons, testimonial, health claims or numerical outcomes.",
+        "steps": [
+          "Write a short original headline and three to five factual tips for the new product.",
+          "Set the text on a white page using a system-like sans and visibly different heading/body sizes.",
+          "Draw a new soft-shaded nonhuman helper that occupies the lower-right quarter; reflow text around it.",
+          "Add a compact CTA and check the complete page at phone width for overlap or tiny text."
+        ],
+        "checks": [
+          "The text page carries the design; the illustration is a secondary accent.",
+          "Keep the left edge consistent and the type strongly legible.",
+          "No source testimonial, copied character or invented result appears."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Plain white note with a numbered booking guide and an original rounded tool companion.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1422255443387007",
+      "brand": "Finch",
+      "page": "Finch",
+      "start": "2026-10-07",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1422255443387007",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1422255443387007.jpg"
+      },
+      "observedStyle": "Woodland editorial page",
+      "category": "cartoon",
+      "styleBlueprint": {
+        "title": "Woodland editorial page",
+        "mood": "Quiet, storybook-like and autumnal",
+        "composition": "Dark forest-green paper with a broad serif headline and staggered text blocks. Three cute original nature motifs alternate between left and right; foliage collects along the bottom.",
+        "palette": [
+          "#345d49",
+          "#102f20",
+          "#e73a43",
+          "#fff0c7",
+          "#9b7839"
+        ],
+        "rendering": "Flat storybook illustration with rounded forms, restrained facial marks and leaf silhouettes.",
+        "lighting": "Low-key flat colour; small cream and red motifs provide contrast.",
+        "typography": "Heavy soft serif headline and body; a contrasting pale CTA sits on a muted blue rectangle.",
+        "texture": "Subtle paper grain and illustrated foliage.",
+        "prompt": "Design a woodland editorial graphic for {{product}} on textured forest green. Place {{promise}} in a bold dark serif at the top, stagger short original text blocks with three newly invented nature-inspired symbols, and set {{cta}} on a small muted-blue label at the bottom. Use cream and red accents with sparse foliage. Do not copy the source mushrooms, faces, script, medical claims or outcome numbers.",
+        "steps": [
+          "Block out the headline and two alternating text columns with generous gaps for illustrations.",
+          "Create three new nature-inspired motifs using cream and red forms; vary their scale and position.",
+          "Add low-contrast leaf silhouettes along the bottom to ground the page.",
+          "Composite the CTA on a small contrasting label and increase type contrast where needed for accessibility."
+        ],
+        "checks": [
+          "Alternating text and illustration creates a readable editorial rhythm.",
+          "Nature motifs are original; the page does not depend on mushrooms or source content.",
+          "Forest-green background retains enough contrast for every text block."
+        ]
+      },
+      "visualReview": {
+        "category": "cartoon",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Forest-green editorial page with original leaf-and-wheel motifs around repair instructions.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1051696794216157",
+      "brand": "Finch",
+      "page": "Finch",
+      "start": "2026-08-05",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1051696794216157",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1051696794216157.jpg"
+      },
+      "observedStyle": "Highlighter notebook checklist",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Highlighter notebook checklist",
+        "mood": "Personal, brisk and practical",
+        "composition": "Small centred handwritten headline above a two-column set of four short lists. Uneven yellow highlight swipes sit behind headings, with large white margins.",
+        "palette": [
+          "#ffffff",
+          "#ffe55c",
+          "#a5221c"
+        ],
+        "rendering": "Text-led designed graphic with digital marker swashes; no imagery.",
+        "lighting": "Flat white page with no depth or shadows.",
+        "typography": "Loose handwritten red lettering; largest headline, medium section titles, smaller bullet lists.",
+        "texture": "Rough yellow marker edges; otherwise clean white.",
+        "prompt": "Create a handwritten checklist graphic for {{product}}. On white, set {{promise}} in dark red informal lettering, then arrange four short useful sections in a two-column grid. Put uneven yellow highlighter strokes behind section titles and a short {{cta}} at the bottom. Write all content for the new product; avoid the source mental-health language, timelines, claims and script.",
+        "steps": [
+          "Reduce your original instructions to four short sections with two or three bullets each.",
+          "Place the sections in a balanced two-column grid beneath a centred handwritten-style headline.",
+          "Paint imperfect yellow strokes behind headings while keeping all letters readable.",
+          "Add a small highlighted CTA and preserve wide blank margins around the composition."
+        ],
+        "checks": [
+          "Highlighted headings form the visual hierarchy without added pictures.",
+          "Red lettering remains dark enough against both white and yellow.",
+          "Lists are new, short and factual rather than copied source promises."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Red handwritten repair-prep checklist with yellow highlighted headings.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1380916390659241",
+      "brand": "Finch",
+      "page": "Finch",
+      "start": "2026-08-13",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1380916390659241",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1380916390659241.jpg"
+      },
+      "observedStyle": "Rounded illustrated instruction grid",
+      "category": "cartoon",
+      "styleBlueprint": {
+        "title": "Rounded illustrated instruction grid",
+        "mood": "Encouraging, tidy and lightweight",
+        "composition": "A two-line outlined headline crowns six equal cards in a two-by-three grid. Each card pairs a small cartoon demonstration on the left with a short label on the right; a pill CTA anchors the bottom.",
+        "palette": [
+          "#ffffff",
+          "#4d763b",
+          "#ee9b45",
+          "#b7b9c2",
+          "#e6d5b6"
+        ],
+        "rendering": "Simple soft-shaded nonhuman cartoons inside thin green rounded rectangles.",
+        "lighting": "Bright flat field; minimal soft shading on illustrations.",
+        "typography": "Heavy rounded sans headline with pale outline; green bold card labels and smaller black body.",
+        "texture": "Smooth digital illustration with very light paper grain.",
+        "prompt": "Make an illustrated instruction grid for {{product}}. On white, place {{promise}} in chunky green outlined sans, followed by six rounded green-outlined cards. Each card should show a new nonhuman object or abstract helper demonstrating one true product step, with a short label beside it. Finish with orange {{cta}}. No source bird, exercise poses, medical language, time promises or invented benefits.",
+        "steps": [
+          "Define six real steps or features and sketch an original small illustration for each.",
+          "Build a two-column, three-row grid of equal white cards with green hairline borders and rounded corners.",
+          "Align each illustration left and its concise label right; use orange only for small emphasis.",
+          "Set a large outlined headline above and one orange pill CTA below; check every card at small size."
+        ],
+        "checks": [
+          "Card sizes, padding and illustration scale stay consistent.",
+          "The headline and grid use green; orange remains an accent.",
+          "All demonstrations are original and factually suited to the new product."
+        ]
+      },
+      "visualReview": {
+        "category": "cartoon",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Six-card illustrated grid of original nonhuman tool icons for repair preparation.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1837017277491530",
+      "brand": "Mimo",
+      "page": "Mimo",
+      "start": "2026-11-19",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1837017277491530",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1837017277491530.jpg"
+      },
+      "observedStyle": "Lavender workspace card",
+      "category": "product-demo",
+      "styleBlueprint": {
+        "title": "Lavender workspace card",
+        "mood": "Crisp, friendly and capable",
+        "composition": "Pale grey square canvas; small product identity and pill action at top, two-line headline upper-left, and one dark rounded workspace panel below with a bright overlapping action.",
+        "palette": [
+          "#eeeeef",
+          "#1c1a35",
+          "#8650d5",
+          "#b990e8",
+          "#55ac48"
+        ],
+        "rendering": "Flat UI mockup with softly raised panels, coloured file tiles and a simple cursor icon.",
+        "lighting": "Subtle diffuse shadows under the main panel and action button.",
+        "typography": "Large bold geometric sans; one key headline line purple; compact regular support copy.",
+        "texture": "Smooth digital surfaces with restrained soft shadows.",
+        "prompt": "Create a square app-demo graphic for {{product}} on pale grey. Place a bold left-aligned {{promise}} above one dark rounded workspace panel showing a truthful simplified interface. Use lavender pills, small coloured content tiles and a bright green overlapping {{cta}} button. Keep logos, file names, interface content and pointer styling original; include no photos or portraits inside the UI.",
+        "steps": [
+          "Create a genuine simplified view of your product using synthetic names and non-photographic icons.",
+          "Place it inside a dark rounded panel with four compact content tiles and a short instruction line.",
+          "Typeset a large two-line promise above, highlighting only one phrase in purple.",
+          "Add a green overlapping CTA and soft panel shadow, then inspect every embedded tile for photo or portrait contamination."
+        ],
+        "checks": [
+          "One workspace panel carries the lower half; decorative UI stays sparse.",
+          "Purple hierarchy and green action remain distinct against grey.",
+          "No real-person thumbnail, copied logo or borrowed interface is embedded."
+        ]
+      },
+      "visualReview": {
+        "category": "product-demo",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Lavender booking workspace showing synthetic service tickets and a green Choose a time button.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "3270750043127372",
+      "brand": "Mimo",
+      "page": "Mimo",
+      "start": "2026-08-04",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=3270750043127372",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/3270750043127372.jpg"
+      },
+      "observedStyle": "Chunky four-choice UI",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Chunky four-choice UI",
+        "mood": "Clear, playful and structured",
+        "composition": "Large left-aligned headline and one short subline above a two-by-two choice grid. Thick purple offset bases make the white cards feel pressable.",
+        "palette": [
+          "#ededee",
+          "#17152d",
+          "#7036bd",
+          "#b68ce6",
+          "#ffffff"
+        ],
+        "rendering": "Clean vector interface graphic with pill action and strongly rounded card corners.",
+        "lighting": "Flat surfaces; solid purple offset extrusion rather than realistic shadow.",
+        "typography": "Bold geometric sans headline and card labels; compact regular support line.",
+        "texture": "Smooth vector fills and crisp edges.",
+        "prompt": "Build a square choice graphic for {{product}} on pale grey. Put {{promise}} in large dark geometric sans at upper-left, with a short supporting line. Below, make four equal white rounded choice cards with chunky purple lower edges and original product-relevant labels. Add a small lavender {{cta}} pill near the top. Use no source brand comparisons, logos or copied option names.",
+        "steps": [
+          "Choose four meaningful new-product categories with short labels.",
+          "Build equal rounded white cards on solid offset purple bases, arranged as a two-by-two grid.",
+          "Set the headline above the grid with a compact supporting sentence and generous line spacing.",
+          "Add a small upper-right CTA pill and verify equal margins, baseline alignment and button depth."
+        ],
+        "checks": [
+          "The four cards feel like one consistent control family.",
+          "Use thick offset colour shapes instead of blurred shadows.",
+          "Every label and comparison is original and appropriate to the new product."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Four chunky purple choice cards for original repair service categories.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1605170857577942",
+      "brand": "Imprint: Learn Visually",
+      "page": "Imprint: Learn Visually",
+      "start": "2026-11-18",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1605170857577942",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1605170857577942.jpg"
+      },
+      "observedStyle": "Highlighted vintage page",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Highlighted vintage page",
+        "mood": "Quiet, literary and deliberately understated",
+        "composition": "A small serif headline and short numbered list sit below the centre of a tall warm paper field, surrounded by large empty margins. Only the headline has a yellow highlight.",
+        "palette": [
+          "#d9c4a7",
+          "#312a22",
+          "#ecd247"
+        ],
+        "rendering": "Text-only editorial design on aged paper texture; no photographic scene or people.",
+        "lighting": "Soft uneven warm tone across the paper, without objects or a room.",
+        "typography": "Book-like black serif; modest size and natural numbered-list spacing.",
+        "texture": "Visible paper fibre, grain and faded tonal variation.",
+        "prompt": "Create a literary poster for {{product}} using warm aged-paper texture only. Place a small black serif {{promise}} slightly below the centre, add one restrained yellow highlighter band behind it, then a four-line numbered list of your own useful content ending with {{cta}}. Keep broad empty margins. No source headline, script, claims, copied page or photographic props.",
+        "steps": [
+          "Generate or draw an original warm paper texture without text, people or objects.",
+          "Place a modest serif headline below the vertical midpoint with a short left-aligned list beneath it.",
+          "Add one translucent yellow band behind the headline and align the list to the same left edge.",
+          "Composite exact new copy in the editor and adjust grain so it does not reduce letter clarity."
+        ],
+        "checks": [
+          "Most of the canvas remains empty textured paper.",
+          "One yellow highlight is the only strong accent.",
+          "Copy is newly written; no photographed source page is used as an asset."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Aged-paper booking instructions with one yellow-highlighted heading.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1206013018652957",
+      "brand": "Imprint: Learn Visually",
+      "page": "Imprint: Learn Visually",
+      "start": "2026-11-22",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1206013018652957",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1206013018652957.jpg"
+      },
+      "observedStyle": "Electric serif on oxblood",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Electric serif on oxblood",
+        "mood": "Minimal, strange and fashion-editorial",
+        "composition": "A compact centred block of tall narrow serif lettering floats in the middle of a deep burgundy field, with very large blank areas above and below.",
+        "palette": [
+          "#5c0717",
+          "#00c7e6"
+        ],
+        "rendering": "Typography-only graphic with very tall narrow serif proportions.",
+        "lighting": "Flat dark field with subtle tonal texture; no scene lighting.",
+        "typography": "High-contrast condensed serif in electric cyan, tightly stacked and centred.",
+        "texture": "Fine burgundy fabric- or paper-like grain.",
+        "prompt": "Design a spare typographic poster for {{product}} with a deep oxblood textured background and one compact centred block of tall narrow electric-cyan serif text. Use {{promise}} as the first line and a brief original list ending in {{cta}} beneath it. Maintain enormous blank margins and a slightly unconventional elegant mood. No source wording, brand or copied texture.",
+        "steps": [
+          "Create a dark oxblood base with fine low-contrast grain.",
+          "Choose a tall narrow serif and compose the new promise and short list as one centred block.",
+          "Set all lettering in cyan with tight but readable leading and no additional icons.",
+          "Test cyan contrast against the textured field and export without extra borders or badges."
+        ],
+        "checks": [
+          "Only two dominant colours are visible.",
+          "The text block stays compact within a broad uninterrupted background.",
+          "Type remains readable; no source message or texture is copied."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Oxblood typographic service list in tall cyan serif.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1562351139030059",
+      "brand": "Imprint: Learn Visually",
+      "page": "Imprint: Learn Visually",
+      "start": "2026-10-23",
+      "readDate": "2026-12-14",
+      "copies": 4,
+      "source": "https://www.facebook.com/ads/library/?id=1562351139030059",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1562351139030059.jpg"
+      },
+      "observedStyle": "Fluorescent scientific sidebar",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Fluorescent scientific sidebar",
+        "mood": "Intense, curious and experimental",
+        "composition": "A large multicoloured helix-like structure is cropped along the left edge. A red uppercase headline and a narrow body column occupy the right on black.",
+        "palette": [
+          "#000000",
+          "#e6242c",
+          "#d900b7",
+          "#40dd44",
+          "#ffda16"
+        ],
+        "rendering": "Synthetic 3D molecular form with saturated tubular structures and bright node-like accents; no human body or portrait.",
+        "lighting": "Small bright highlights and saturated glow against black.",
+        "typography": "Heavy red condensed slab-like display headline; smaller red sans paragraph column.",
+        "texture": "Fine noisy grain over glossy synthetic forms.",
+        "prompt": "Create an experimental technical graphic for {{product}} on black. Crop one original abstract tubular or network-like 3D structure along the left edge, using fluorescent magenta, green and yellow nodes. Put {{promise}} in heavy red uppercase on the right, followed by brief original support copy and {{cta}}. Choose geometry appropriate to the new product; do not copy the DNA asset, script, scientific claims or brand comparison.",
+        "steps": [
+          "Sketch a new abstract network or structured object and crop it boldly off the left edge.",
+          "Render saturated tubes and bright connection nodes against a black void, with controlled highlights.",
+          "Set a short heavy red headline and narrow body column in the remaining right-hand space.",
+          "Add restrained grain, then verify red text contrast and replace every scientific assertion with accurate new-product copy."
+        ],
+        "checks": [
+          "The large cropped structure and narrow text column stay clearly separated.",
+          "Fluorescent colours remain concentrated in the structure; text uses one red.",
+          "Geometry, copy and claims are original, with no realistic people or source asset."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Black technical poster with an original neon wheel-spoke network and red booking headline.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    },
+    {
+      "id": "1402622848268645",
+      "brand": "Imprint: Learn Visually",
+      "page": "Imprint: Learn Visually",
+      "start": "2026-10-23",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1402622848268645",
+      "media": {
+        "localPath": "/tmp/consumer-batch2/1402622848268645.jpg"
+      },
+      "observedStyle": "Maximal flat cutaway silhouette",
+      "category": "cartoon",
+      "styleBlueprint": {
+        "title": "Maximal flat cutaway silhouette",
+        "mood": "Bold, peculiar and editorial",
+        "composition": "One giant curled silhouette almost fills the white canvas. Flat internal shapes create a dense decorative map, with a short white serif headline superimposed across its middle.",
+        "palette": [
+          "#ffffff",
+          "#ff75a5",
+          "#ff4e55",
+          "#9adfd6",
+          "#f5d761",
+          "#000000"
+        ],
+        "rendering": "Stylised flat cutaway cartoon built from flowing organ-like and branch-like shapes, deliberately nonrealistic.",
+        "lighting": "No shading or physical light; colour adjacency defines shape.",
+        "typography": "Large white high-contrast serif over the illustration; tiny supporting identity above.",
+        "texture": "Smooth flat vector fills with slightly hand-drawn contours.",
+        "prompt": "Create a maximal flat cutaway illustration for {{product}} on white. Invent a large curled abstract object or creature silhouette and fill it with flowing coral, pink, mint and mustard internal patterns that relate metaphorically to the new product. Overlay {{promise}} in large white editorial serif across its middle and place {{cta}} in a clear separate footer. Keep it visibly cartoon, with no realistic anatomy, human portrait, copied pose, organ map or source character.",
+        "steps": [
+          "Draw an original oversized abstract silhouette leaving a narrow white margin.",
+          "Divide its interior into flowing flat pink, coral, mint and mustard structures with varied pattern scale.",
+          "Reserve a calm centre area for a short white serif headline; keep the CTA outside busy patterns.",
+          "Check the silhouette remains unmistakably illustrated and replace any recognisable source pose or anatomy with new geometry."
+        ],
+        "checks": [
+          "Illustration covers most of the page and uses flat colour without realistic shading.",
+          "White headline has a readable area within the dense pattern.",
+          "Silhouette and internal map are original and nonrealistic; no people or borrowed anatomy asset."
+        ]
+      },
+      "visualReview": {
+        "category": "cartoon",
+        "realisticPeople": false,
+        "scope": "entire still image",
+        "date": "2026-12-14",
+        "notes": "Downloaded complete still inspected individually at native available dimensions, including small embedded elements. No realistic people, portraits or ordinary photographic scene. Interpretation of visual treatment only; source production tools unknown."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Selected by visible style, not asserted AI generation."
+      },
+      "styleValidation": {
+        "method": "Concrete text-layout transfer check; no generated image or visual output test claimed.",
+        "unrelatedSubject": "Local bike-repair booking service",
+        "product": "Spoke & Spanner (fictional test product)",
+        "promise": "Book a repair time that suits you",
+        "cta": "Choose a time",
+        "application": "Large original curled bicycle-chain silhouette filled with flat mechanical patterns; no anatomy.",
+        "result": "Recipe preserves its composition, palette and rendering treatment while replacing the source brand, characters, message and assets."
+      }
+    }
+  ],
+  "notes": [
+    "Primary Meta Ad Library active-US search results harvested with independent headless Chrome. Only exact advertiser names selected.",
+    "All 16 complete still images inspected individually. No video inferred eligible from a poster.",
+    "Recipes describe observed design language and new production instructions, not source production provenance or performance.",
+    "No creator, realistic-person, plain photographic scene or embedded portrait reference included.",
+    "Duplicate IDs and near-identical Finch phone-note variants omitted; Mimo choices and workspace layouts retained as distinct compositions."
+  ]
+}

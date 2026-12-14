@@ -6,14 +6,15 @@ The product is the reference ad’s **style and vibe**, applied to completely di
 
 A Wildrose Automations library. The existing layout, typography and orange/black/white palette are preserved; the rose mark is the official asset from wildroseautomations.ca.
 
-A buildless static gallery with 39 visually selected references: cartoons, animation, product/app demos and designed graphics, with no realistic-looking people. Formal proof of AI generation is not required. Original generation tools remain unknown unless sourced. Excluded entries and assets remain archived; the shared visual-review gate controls gallery, detail and customization access.
+A buildless static gallery with 69 visually selected references: cartoons, animation, product/app demos and designed graphics, with no realistic-looking people. Formal proof of AI generation is not required. Original generation tools remain unknown unless sourced. Excluded entries and assets remain archived; the shared visual-review gate controls gallery, detail and customization access.
 
 - `index.html` and `formula.html`: the same reference wall, with all published ads interleaved by brand and deep-linked detail guides. The introduction, lead-guide shelf and filter bar have been removed.
 - `customize.html?ad=<slug>`: live recipe customization with highlighted substitutions, copying and text export.
 - `data/ads.json`: source credits, dated evidence, media, slugs, style assignments, reference framing and per-ad `strategy` matching fields.
 - `data/brands.json`: sourced business profiles and editorial matching context for the new brands.
 - `data/research/`: candidate campaigns and Meta curation records; research candidates are not automatically public entries.
-- `data/recipes.json`: 13 stored production guides, with active public styles determined by the entries. Comic/cartoon (optional musical adaptation), Confession story and 3D animation each have 8 distinct production steps.
+- `data/style-blueprints.json`: 69 per-reference style/vibe guides, prompts, four-step instructions and fidelity checks. This is the primary editorial product.
+- `data/recipes.json`: 13 stored optional general production guides, with active public styles determined by the entries. Comic/cartoon (optional musical adaptation), Confession story and 3D animation each have 8 distinct production steps.
 - `assets/app.js` and `assets/app.css`: shared static behavior and presentation. No API keys, account, build or paid generation service is used by the site.
 
 ## Run locally
@@ -43,7 +44,7 @@ Guide text supports six named variables: `{{product}}`, `{{buyer}}`, `{{problem}
 
 ## Evidence and limitations
 
-- The public wall follows the current visual eligibility rule. The retained archive contains 15 playable videos and 59 previously public image ads. The three original influencer-led Creator entries remain hidden, including direct detail/customization URLs. New video candidates remain research-only pending full review.
+- The public wall has 65 image references and four animated/cartoon videos. Excluded records and assets remain in the archive under the current visual eligibility rule. The three original influencer-led Creator entries remain hidden, including direct detail/customization URLs. New video candidates remain research-only pending full review.
 - Activity and copy counts reflect dated observations, not live metrics. Unknown copy counts are `null` in data and omitted in the UI. Day counts compute from the stated start date; they do not prove uninterrupted delivery. Brands are interleaved for browsing, with observed copy count used only within a brand.
 - The three cartoon sources are tagged Comic / cartoon. The Singing cartoon guide is explicitly a proposed original musical adaptation; the source audio has not been verified as singing. Customized output is labelled Untested.
 - Recipes are reverse-engineered editorial instructions, not the advertiser's actual production files or promised performance. Transfer mechanics, not source characters, music, scripts, claims or assets.
@@ -80,3 +81,11 @@ The catalogued tool recommendations have not been promoted from their recorded d
 ## Visual publication rule — clarified December 14, 2026
 
 The owner’s clarification supersedes the earlier provenance-only restriction. `publication.status: published` and an approved `visualReview` are required. Eligible categories: cartoon, animation, product-demo, motion-graphic, graphic. `realisticPeople` must be explicitly false. Review the creative, including the timeline of mixed videos; record the actual inspection scope. Cartoon people are welcome; realistic people are excluded even when AI-generated. Formal creator disclosure is optional. Keep any claims about verified AI tools separate from visual eligibility. No realistic-people exception for professional actors or customer portraits.
+
+## Reviewed style expansion — December 14, 2026
+
+The latest batch adds 31 full-still references across nine new brands, plus a specific style guide for every public reference. One previously included drawing-hand reference was excluded after closer review. Totals: 69 references, 25 brands, 65 images and four videos. Detail views lead with style/vibe, composition, palette, rendering, lighting, typography, texture, an original-content prompt, four build steps and three checks. Source messaging and general tools sit in optional collapsed sections. Production tools of the original advertiser are unknown; guides are not production-tested.
+
+For a future reviewed batch, use `python3 scripts/import-style-batch.py --help`. The importer requires Python with Pillow and `--reviewed` after inspecting full stills under AGENTS.md. It validates source IDs, dates, credits, local assets, duplicate pixels and complete style fields before updating the static JSON files. These maintenance requirements are not needed to view the site.
+
+See [expansion checks and local screenshots](reports/style-expansion-2/verification.md).

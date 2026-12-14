@@ -6,7 +6,7 @@
 - Describe composition, framing, colour, lighting, rendering/illustration treatment, typography, texture, mood and visual hierarchy; add camera movement, transitions, rhythm and pacing for video.
 - Prompts and steps must reproduce those characteristics with the user’s own subject, product, message, copy, claims and assets. Do not depend on the reference brand, topic, audience, script or offer to preserve the style. Do not copy its characters or assets.
 - Validate style instructions on unrelated subject matter. Success means a recognizable visual language and mood with completely original content; source-content similarity is not a success criterion.
-- Strategy notes are optional supporting context. They must not displace the style recipe as the product.
+- Strategy notes are optional supporting context. They must not displace the style recipe as the product. Every public entry requires a complete per-reference guide in `data/style-blueprints.json`: title, mood, composition, palette, rendering, lighting, typography, texture, original-content prompt, build steps and style checks.
 
 ## Reference eligibility and implementation
 

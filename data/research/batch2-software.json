@@ -1,0 +1,809 @@
+{
+  "readDate": "2026-12-14",
+  "entries": [
+    {
+      "id": "1095379736280932",
+      "brand": "Figma",
+      "page": "Figma",
+      "start": "2026-09-21",
+      "readDate": "2026-12-14",
+      "copies": 2,
+      "source": "https://www.facebook.com/ads/library/?id=1095379736280932",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/1095379736280932.jpg"
+      },
+      "observedStyle": "Midnight connected canvas",
+      "category": "product-demo",
+      "styleBlueprint": {
+        "title": "Midnight connected canvas",
+        "mood": "Technical, quiet, precise",
+        "composition": "Black portrait canvas; small identity top left; light headline upper third; three dark input cards on left connected by thin curves to a larger output image on right.",
+        "palette": [
+          "black",
+          "#F5F5F5",
+          "charcoal",
+          "muted violet",
+          "mint"
+        ],
+        "rendering": "Flat UI panels containing owned product images; delicate connector splines.",
+        "lighting": "Unlit black field; subtle panel shadows.",
+        "typography": "Large light-weight sans, short left-aligned lines.",
+        "texture": "Smooth black with minimal interface detail.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Black portrait canvas; small identity top left; light headline upper third; three dark input cards on left connected by thin curves to a larger output image on right. Mood: Technical, quiet, precise. Palette: black, #F5F5F5, charcoal, muted violet, mint. Rendering: Flat UI panels containing owned product images; delicate connector splines. Lighting: Unlit black field; subtle panel shadows. Texture: Smooth black with minimal interface detail. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Build three small original input tiles and one larger output tile, using only your owned subject images.",
+          "Draw fine colored connector curves between tile ports; leave substantial breathing space.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Large light-weight sans, short left-aligned lines.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "No copied panel labels or source cap; output tile should dominate inputs.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "product-demo",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "28071693792500926",
+      "brand": "Figma",
+      "page": "Figma",
+      "start": "2026-09-21",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=28071693792500926",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/28071693792500926.jpg"
+      },
+      "observedStyle": "Electric workflow stage",
+      "category": "product-demo",
+      "styleBlueprint": {
+        "title": "Electric workflow stage",
+        "mood": "Energetic, clear, technical",
+        "composition": "Saturated violet portrait field; white headline high left; staggered small input cards left and a large cropped result right; slender node connections.",
+        "palette": [
+          "electric violet",
+          "#FFFFFF",
+          "charcoal",
+          "pale blue"
+        ],
+        "rendering": "Crisp interface frames around polished product stills.",
+        "lighting": "Bright softbox lighting inside image tiles; flat colored background.",
+        "typography": "Light sans headline with generous line spacing.",
+        "texture": "Clean flat field, fine UI strokes.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Saturated violet portrait field; white headline high left; staggered small input cards left and a large cropped result right; slender node connections. Mood: Energetic, clear, technical. Palette: electric violet, #FFFFFF, charcoal, pale blue. Rendering: Crisp interface frames around polished product stills. Lighting: Bright softbox lighting inside image tiles; flat colored background. Texture: Clean flat field, fine UI strokes. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Photograph or render your own {{product}} on a reflective surface and isolate two supporting input assets.",
+          "Frame assets in charcoal UI cards, link them with thin curves, and crop the result card at the right edge.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Light sans headline with generous line spacing.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Result image must be larger than inputs; no realistic people or copied source packaging.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "product-demo",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "1699950124797689",
+      "brand": "Webflow",
+      "page": "Webflow",
+      "start": "2026-11-24",
+      "readDate": "2026-12-14",
+      "copies": 2,
+      "source": "https://www.facebook.com/ads/library/?id=1699950124797689",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/1699950124797689.jpg"
+      },
+      "observedStyle": "Blueprint product stage",
+      "category": "product-demo",
+      "styleBlueprint": {
+        "title": "Blueprint product stage",
+        "mood": "Confident, engineered, modern",
+        "composition": "Square electric-blue field; oversized centered white heading above a dark interface screenshot; a narrow activity card floats over the screenshot.",
+        "palette": [
+          "royal blue",
+          "#FFFFFF",
+          "near black",
+          "pale blue"
+        ],
+        "rendering": "Flat technical grid plus authentic app UI layers.",
+        "lighting": "Even screen lighting; soft shadow beneath overlay.",
+        "typography": "Heavy geometric sans in centered stacked lines.",
+        "texture": "Faint blueprint grid fading into background.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Square electric-blue field; oversized centered white heading above a dark interface screenshot; a narrow activity card floats over the screenshot. Mood: Confident, engineered, modern. Palette: royal blue, #FFFFFF, near black, pale blue. Rendering: Flat technical grid plus authentic app UI layers. Lighting: Even screen lighting; soft shadow beneath overlay. Texture: Faint blueprint grid fading into background. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Prepare an authentic screenshot or original fictional demo interface without face avatars.",
+          "Place the UI in the lower half and float one slim activity strip across it on a blue grid.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Heavy geometric sans in centered stacked lines.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Grid must remain subordinate to headline; overlay must not conceal the whole UI.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "product-demo",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "1162772676294058",
+      "brand": "Webflow",
+      "page": "Webflow",
+      "start": "2026-11-24",
+      "readDate": "2026-12-14",
+      "copies": 2,
+      "source": "https://www.facebook.com/ads/library/?id=1162772676294058",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/1162772676294058.jpg"
+      },
+      "observedStyle": "Soft aurora prompt card",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Soft aurora prompt card",
+        "mood": "Approachable, optimistic, calm",
+        "composition": "Rounded square panel filled with diffuse pastel clouds; heavy centered headline; a dark rounded prompt box overlaps the lower edge onto white.",
+        "palette": [
+          "warm cream",
+          "peach",
+          "pale yellow",
+          "lavender",
+          "charcoal",
+          "vivid blue"
+        ],
+        "rendering": "Soft abstract gradient wash contrasted with crisp interface geometry.",
+        "lighting": "Diffuse ambient glow; soft drop shadow under prompt card.",
+        "typography": "Bold tight sans heading; smaller regular sans input text.",
+        "texture": "Subtle soft noise across pastel field.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Rounded square panel filled with diffuse pastel clouds; heavy centered headline; a dark rounded prompt box overlaps the lower edge onto white. Mood: Approachable, optimistic, calm. Palette: warm cream, peach, pale yellow, lavender, charcoal, vivid blue. Rendering: Soft abstract gradient wash contrasted with crisp interface geometry. Lighting: Diffuse ambient glow; soft drop shadow under prompt card. Texture: Subtle soft noise across pastel field. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Create a wide pastel mesh-gradient panel with rounded corners and enough quiet space for a heading.",
+          "Overlap a charcoal input box across its bottom edge and add one bright square action control.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Bold tight sans heading; smaller regular sans input text.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Background remains soft without hard shapes; black prompt box provides the strongest contrast.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "1067924609639773",
+      "brand": "Webflow",
+      "page": "Webflow",
+      "start": "2026-11-16",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1067924609639773",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/1067924609639773.jpg"
+      },
+      "observedStyle": "Spotlit editorial artifact",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Spotlit editorial artifact",
+        "mood": "Premium, concentrated, graphic",
+        "composition": "Black portrait poster; small identity and concise white headline top; blue pill action below; angled 3D booklet floats in lower half above a blue pool of light.",
+        "palette": [
+          "black",
+          "#FFFFFF",
+          "cobalt blue"
+        ],
+        "rendering": "Perspective booklet mockup with original abstract geometric cover.",
+        "lighting": "Blue floor glow, soft cast shadow, restrained edge highlights.",
+        "typography": "Bold compact sans headline; small exact typeset CTA.",
+        "texture": "Matte black field and lightly reflective printed cover.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Black portrait poster; small identity and concise white headline top; blue pill action below; angled 3D booklet floats in lower half above a blue pool of light. Mood: Premium, concentrated, graphic. Palette: black, #FFFFFF, cobalt blue. Rendering: Perspective booklet mockup with original abstract geometric cover. Lighting: Blue floor glow, soft cast shadow, restrained edge highlights. Texture: Matte black field and lightly reflective printed cover. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Design an original cover for {{product}} with large geometric shapes and editable title text.",
+          "Map the cover to a tilted booklet mockup and light it from below with a cobalt glow.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Bold compact sans headline; small exact typeset CTA.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Book stays legible as a single hero object; leave broad black negative space.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "965834222476373",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "start": "2026-03-26",
+      "readDate": "2026-12-14",
+      "copies": 2,
+      "source": "https://www.facebook.com/ads/library/?id=965834222476373",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/965834222476373.jpg"
+      },
+      "observedStyle": "Sunlit workbook spread",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Sunlit workbook spread",
+        "mood": "Useful, warm, editorial",
+        "composition": "Golden square field; chunky black headline at upper left; lower half holds a large rust cover and cropped open workbook, showing diagrams and notes.",
+        "palette": [
+          "butter yellow",
+          "rust red",
+          "cream",
+          "black",
+          "soft green"
+        ],
+        "rendering": "Clean print mockups and flat colored editorial blocks.",
+        "lighting": "Soft neutral studio light; slight page shadows.",
+        "typography": "Heavy sans headline with compact stacked lines.",
+        "texture": "Matte paper and smooth flat background.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Golden square field; chunky black headline at upper left; lower half holds a large rust cover and cropped open workbook, showing diagrams and notes. Mood: Useful, warm, editorial. Palette: butter yellow, rust red, cream, black, soft green. Rendering: Clean print mockups and flat colored editorial blocks. Lighting: Soft neutral studio light; slight page shadows. Texture: Matte paper and smooth flat background. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Design an original cover and two interior pages for {{product}}, using diagrams and your own text.",
+          "Arrange the closed cover beside a cropped open spread along the bottom edge on a warm yellow field.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Heavy sans headline with compact stacked lines.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Pages must look like the same publication; headline should remain dominant at thumbnail size.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "1328143299151015",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "start": "2026-03-26",
+      "readDate": "2026-12-14",
+      "copies": 3,
+      "source": "https://www.facebook.com/ads/library/?id=1328143299151015",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/1328143299151015.jpg"
+      },
+      "observedStyle": "Plum minimal publication",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Plum minimal publication",
+        "mood": "Quiet, authoritative, spacious",
+        "composition": "Deep-plum portrait field; thin white headline above; upright purple report cover enters from the bottom, with a narrow second page cropped at right.",
+        "palette": [
+          "deep plum",
+          "dusty violet",
+          "white"
+        ],
+        "rendering": "Minimal print-cover mockup, restrained interface inset.",
+        "lighting": "Low-contrast studio lighting and soft cover-edge shadow.",
+        "typography": "Large thin sans, short ragged-right lines.",
+        "texture": "Matte paper on flat saturated background.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Deep-plum portrait field; thin white headline above; upright purple report cover enters from the bottom, with a narrow second page cropped at right. Mood: Quiet, authoritative, spacious. Palette: deep plum, dusty violet, white. Rendering: Minimal print-cover mockup, restrained interface inset. Lighting: Low-contrast studio lighting and soft cover-edge shadow. Texture: Matte paper on flat saturated background. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Create a restrained monochrome publication cover and an original small diagram for {{product}}.",
+          "Position the cover upright in the bottom third and crop a second sheet at the right, preserving broad empty plum above.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Large thin sans, short ragged-right lines.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Use no glossy chrome or busy decoration; thin type must remain legible.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "1369670098214244",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "start": "2026-03-26",
+      "readDate": "2026-12-14",
+      "copies": 2,
+      "source": "https://www.facebook.com/ads/library/?id=1369670098214244",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/1369670098214244.jpg"
+      },
+      "observedStyle": "Airy open-report desk",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Airy open-report desk",
+        "mood": "Fresh, organized, tactile",
+        "composition": "Pale-blue portrait field; compact dark heading in the upper third; angled open white book sweeps in from bottom left beside a navy closed report.",
+        "palette": [
+          "powder blue",
+          "navy",
+          "white",
+          "violet",
+          "yellow"
+        ],
+        "rendering": "Photorealistic object-only paper mockups, geometric chart artwork.",
+        "lighting": "Soft overhead daylight, gentle page curvature shadows.",
+        "typography": "Regular sans headline with editorial line breaks.",
+        "texture": "Paper grain, crisp printed charts, smooth blue backdrop.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Pale-blue portrait field; compact dark heading in the upper third; angled open white book sweeps in from bottom left beside a navy closed report. Mood: Fresh, organized, tactile. Palette: powder blue, navy, white, violet, yellow. Rendering: Photorealistic object-only paper mockups, geometric chart artwork. Lighting: Soft overhead daylight, gentle page curvature shadows. Texture: Paper grain, crisp printed charts, smooth blue backdrop. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Design original chart pages and a coordinated navy cover for an unrelated {{product}} topic.",
+          "Render or photograph the open book and closed cover at opposing angles on powder blue, leaving a clear top text zone.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Regular sans headline with editorial line breaks.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "No real people anywhere; open-page curvature should feel physical rather than flat pasted rectangles.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "1411262203751221",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "start": "2026-09-29",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1411262203751221",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/1411262203751221.jpg"
+      },
+      "observedStyle": "Candy interface cutaway",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Candy interface cutaway",
+        "mood": "Playful, capable, high contrast",
+        "composition": "Deep-indigo square; white headline upper half; bright pink framed UI panel fills lower half with white floating labels and a classification card.",
+        "palette": [
+          "deep indigo",
+          "bubblegum pink",
+          "white",
+          "lavender"
+        ],
+        "rendering": "Simplified flat software illustration with stacked floating UI cards.",
+        "lighting": "Flat vector lighting with small card shadows.",
+        "typography": "Large regular sans heading; dark concise microcopy on cards.",
+        "texture": "Smooth surfaces and fine straight borders.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Deep-indigo square; white headline upper half; bright pink framed UI panel fills lower half with white floating labels and a classification card. Mood: Playful, capable, high contrast. Palette: deep indigo, bubblegum pink, white, lavender. Rendering: Simplified flat software illustration with stacked floating UI cards. Lighting: Flat vector lighting with small card shadows. Texture: Smooth surfaces and fine straight borders. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Draw a fictional interface relevant to {{product}} using pastel rows, two small status labels and one larger floating card.",
+          "Place it inside a pink lower-half viewport under a deep-indigo headline area.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Large regular sans heading; dark concise microcopy on cards.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Floating cards need separate depth levels; no copied source labels or made-up results.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "2202161760612752",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "start": "2026-03-26",
+      "readDate": "2026-12-14",
+      "copies": 2,
+      "source": "https://www.facebook.com/ads/library/?id=2202161760612752",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/2202161760612752.jpg"
+      },
+      "observedStyle": "Lilac chrome publication",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Lilac chrome publication",
+        "mood": "Optimistic, polished, slightly magical",
+        "composition": "Lilac portrait field; dark left-aligned heading above; two tilted plum publication panels cross the lower half with translucent chrome four-point sparkles in front.",
+        "palette": [
+          "lilac",
+          "plum",
+          "white",
+          "pale pink",
+          "chrome"
+        ],
+        "rendering": "3D paper mockups plus translucent inflated star-like geometry.",
+        "lighting": "Soft studio shadows; bright rim highlights on translucent forms.",
+        "typography": "Bold sans main heading, small light supporting labels.",
+        "texture": "Matte print contrasted with glassy metallic highlights.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Lilac portrait field; dark left-aligned heading above; two tilted plum publication panels cross the lower half with translucent chrome four-point sparkles in front. Mood: Optimistic, polished, slightly magical. Palette: lilac, plum, white, pale pink, chrome. Rendering: 3D paper mockups plus translucent inflated star-like geometry. Lighting: Soft studio shadows; bright rim highlights on translucent forms. Texture: Matte print contrasted with glassy metallic highlights. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Design two original plum editorial panels for {{product}} and build two rounded four-point glass forms.",
+          "Tilt panels in opposite directions, overlap them at the bottom, and place small bright forms in front without covering titles.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Bold sans main heading, small light supporting labels.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Glass accents stay secondary; paper panels must share one consistent perspective and palette.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "1296165115768933",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "start": "2026-03-26",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1296165115768933",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/1296165115768933.jpg"
+      },
+      "observedStyle": "Magenta optical report",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Magenta optical report",
+        "mood": "Vivid, future-facing, sculptural",
+        "composition": "Hot-magenta portrait field; thin white heading high left; a large tilted white cover dominates the lower area and features one iridescent orb; sliver of second sheet at right.",
+        "palette": [
+          "magenta",
+          "white",
+          "rainbow iridescence",
+          "soft gray"
+        ],
+        "rendering": "Perspective print cover with a glossy original abstract orb.",
+        "lighting": "Soft studio light on paper, bright refractive highlights on orb.",
+        "typography": "Light sans heading and fine editorial cover type.",
+        "texture": "Matte paper versus smooth reflective glass.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Hot-magenta portrait field; thin white heading high left; a large tilted white cover dominates the lower area and features one iridescent orb; sliver of second sheet at right. Mood: Vivid, future-facing, sculptural. Palette: magenta, white, rainbow iridescence, soft gray. Rendering: Perspective print cover with a glossy original abstract orb. Lighting: Soft studio light on paper, bright refractive highlights on orb. Texture: Matte paper versus smooth reflective glass. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Create an original abstract glass object for {{product}} and a white publication cover with editable typography.",
+          "Place the cover diagonally over magenta, crop a second sheet at right, and add a subtle cover shadow.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Light sans heading and fine editorial cover type.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Use one sculptural focal point; avoid adding extra shiny objects or photographic people.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "1445939609710781",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "start": "2026-03-27",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1445939609710781",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/1445939609710781.jpg"
+      },
+      "observedStyle": "Neon ribbon landscape",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Neon ribbon landscape",
+        "mood": "Futuristic, flowing, luminous",
+        "composition": "Dark-plum square; white heading at top and small pale-pink action; lower two thirds is a rounded dark viewport filled with layered curved ribbons of cyan and magenta light.",
+        "palette": [
+          "dark plum",
+          "midnight blue",
+          "electric cyan",
+          "hot pink",
+          "lavender"
+        ],
+        "rendering": "Abstract layered 3D ribbons with smooth continuous contours.",
+        "lighting": "Self-luminous edges and dark troughs, bright cyan crest.",
+        "typography": "Bold white sans heading; dark CTA text on pink pill.",
+        "texture": "Glossy smooth ribbons with fine parallel edge lines.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Dark-plum square; white heading at top and small pale-pink action; lower two thirds is a rounded dark viewport filled with layered curved ribbons of cyan and magenta light. Mood: Futuristic, flowing, luminous. Palette: dark plum, midnight blue, electric cyan, hot pink, lavender. Rendering: Abstract layered 3D ribbons with smooth continuous contours. Lighting: Self-luminous edges and dark troughs, bright cyan crest. Texture: Glossy smooth ribbons with fine parallel edge lines. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Create a new abstract flowing ribbon surface for {{product}} using several parallel layers; no text in the render.",
+          "Crop it into a large rounded lower viewport, then typeset {{promise}} and {{cta}} separately above.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Bold white sans heading; dark CTA text on pink pill.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Curves should flow continuously without broken bands; darkest areas retain depth and clear negative space.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "27106521155714001",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "start": "2026-06-30",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=27106521155714001",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/27106521155714001.jpg"
+      },
+      "observedStyle": "Luminous grid horizon",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Luminous grid horizon",
+        "mood": "Analytical, warm, spacious",
+        "composition": "Near-black upper half with thin white headline and peach emphasized line; lower section is a precise grid over a magenta-to-peach gradient with one small rounded icon.",
+        "palette": [
+          "near black",
+          "white",
+          "peach",
+          "magenta",
+          "pale gold"
+        ],
+        "rendering": "Flat typographic poster over a softly luminous geometric grid.",
+        "lighting": "Glow lives in lower gradient only.",
+        "typography": "Light geometric sans with one italic or colored emphasis line.",
+        "texture": "Fine warm hairline grid over smooth color transitions.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Near-black upper half with thin white headline and peach emphasized line; lower section is a precise grid over a magenta-to-peach gradient with one small rounded icon. Mood: Analytical, warm, spacious. Palette: near black, white, peach, magenta, pale gold. Rendering: Flat typographic poster over a softly luminous geometric grid. Lighting: Glow lives in lower gradient only. Texture: Fine warm hairline grid over smooth color transitions. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Build a large modular grid with thin warm lines and a soft horizontal gradient; invent an original small rounded symbol.",
+          "Keep the upper field black, set a short headline in thin white type, and highlight only one line in peach.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Light geometric sans with one italic or colored emphasis line.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Grid remains geometrically exact; highlight color appears sparingly in the text area.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "911499695170906",
+      "brand": "Airtable",
+      "page": "Airtable",
+      "start": "2026-09-29",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=911499695170906",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/911499695170906.jpg"
+      },
+      "observedStyle": "Forest data window",
+      "category": "graphic",
+      "styleBlueprint": {
+        "title": "Forest data window",
+        "mood": "Clear, measured, calm",
+        "composition": "Deep-forest square; large white heading above; butter-yellow frame holds a cropped white chart with pastel horizontal bars and a thin vertical marker.",
+        "palette": [
+          "deep forest green",
+          "white",
+          "butter yellow",
+          "pale peach",
+          "mint"
+        ],
+        "rendering": "Flat vector data diagram in a restrained editorial layout.",
+        "lighting": "Flat illustration lighting, no photographic shadows.",
+        "typography": "Large regular white sans; small black chart labels.",
+        "texture": "Smooth fills, faint divider lines, rounded bars.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Deep-forest square; large white heading above; butter-yellow frame holds a cropped white chart with pastel horizontal bars and a thin vertical marker. Mood: Clear, measured, calm. Palette: deep forest green, white, butter yellow, pale peach, mint. Rendering: Flat vector data diagram in a restrained editorial layout. Lighting: Flat illustration lighting, no photographic shadows. Texture: Smooth fills, faint divider lines, rounded bars. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Draw an original illustrative chart using neutral categories for {{product}}; mark example values as illustrative.",
+          "Crop the chart into a yellow lower window on forest green, with generous headline margins above.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Large regular white sans; small black chart labels.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "No implied performance evidence from synthetic values; chart bars remain clean and rhythmically spaced.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "graphic",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    },
+    {
+      "id": "1145550738453455",
+      "brand": "Asana",
+      "page": "Asana",
+      "start": "2026-12-10",
+      "readDate": "2026-12-14",
+      "copies": null,
+      "source": "https://www.facebook.com/ads/library/?id=1145550738453455",
+      "media": {
+        "localPath": "/tmp/rose-software-batch2/1145550738453455.jpg"
+      },
+      "observedStyle": "Dark chaos-to-order interface",
+      "category": "product-demo",
+      "styleBlueprint": {
+        "title": "Dark chaos-to-order interface",
+        "mood": "Technical, satisfying, orderly",
+        "composition": "Black square with a faint dotted grid; two headings compare left scattered tilted task chips against a right aligned dark list card; small central comparison label.",
+        "palette": [
+          "black",
+          "charcoal",
+          "white",
+          "mint",
+          "peach",
+          "pale blue",
+          "pink"
+        ],
+        "rendering": "Flat app UI illustration, lightly beveled cards and colored status tags.",
+        "lighting": "Soft edge highlights, subtle shadows around scattered chips.",
+        "typography": "Regular white sans headings; compact interface labels.",
+        "texture": "Tiny dot matrix and smooth charcoal panels.",
+        "prompt": "Create an ORIGINAL still ad for {{product}} with this visual language: Black square with a faint dotted grid; two headings compare left scattered tilted task chips against a right aligned dark list card; small central comparison label. Mood: Technical, satisfying, orderly. Palette: black, charcoal, white, mint, peach, pale blue, pink. Rendering: Flat app UI illustration, lightly beveled cards and colored status tags. Lighting: Soft edge highlights, subtle shadows around scattered chips. Texture: Tiny dot matrix and smooth charcoal panels. Replace every source identity and subject with your own original assets. Reserve editable text zones for {{promise}} and {{cta}}; do not generate written labels. No realistic people, portraits, copied characters, logos or claims.",
+        "steps": [
+          "Create five original task chips for {{product}}; duplicate their content into a tidy queue without adding outcome claims.",
+          "Scatter and slightly rotate the left chips, align the right rows in one rounded card, and place a small comparison marker between them.",
+          "Typeset your own {{promise}} and {{cta}} as editable layers using this treatment: Regular white sans headings; compact interface labels.",
+          "Export a mobile-first version, verify every small inset contains no realistic people, and inspect readability at 25% size."
+        ],
+        "checks": [
+          "Both sides must use the same task set; maintain generous separation and readable status colors.",
+          "Composition and palette remain recognizable when your new content is an unrelated subject.",
+          "All typography is editable; source identity, claims and assets have been replaced."
+        ]
+      },
+      "visualReview": {
+        "category": "product-demo",
+        "realisticPeople": false,
+        "scope": "Full downloaded still, including interface insets",
+        "date": "2026-12-14",
+        "notes": "Inspected original downloaded image. Designed graphic/object-only interface composition; no realistic people or portraits observed."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "note": "Original creation tools unknown; visual eligibility only."
+      }
+    }
+  ],
+  "counts": {
+    "Airtable": 9,
+    "Asana": 1,
+    "Figma": 2,
+    "Webflow": 3
+  },
+  "exclusions": [
+    "Figma duplicate 1341351371411516",
+    "All videos, including Framer and Spline",
+    "All webinar images with realistic speakers",
+    "Airtable1336975051199309 held: tiny embedded photographic thumbnails unclear",
+    "Duplicated format/size variants and repeated Airtable book layouts not selected"
+  ],
+  "provenance": "Harvested public Meta Ad Library with active_status=active and country=US. Creation methods and performance unknown. Each selected image fully inspected. No official AI-generation proof claimed."
+}
