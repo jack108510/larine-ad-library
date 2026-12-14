@@ -1,0 +1,23 @@
+STYLE REPRODUCTION PILOT — COMPLETE PROMPTS
+
+1. Generic cartoon baseline
+
+Create an ORIGINAL stylized cartoon storyboard for an everyday commuter and a plain reusable travel mug. The problem is spilling coffee while rushing for a bus. Invent a new woman in her fifties with short curly auburn hair, a blue knitted hat and a coral work shirt. Keep her face, proportions and wardrobe consistent. Show three shots: (1) a medium shot of the commuter at a bus stop noticing a small coffee spill; (2) a close-up of her exaggerated frustrated expression; (3) a playful cutaway into the mug, showing original ice-cube characters in knitted scarves. Do not make product-performance claims. No logos, existing characters, celebrity likenesses, captions or other text. Output one landscape storyboard sheet with three equal portrait panels side by side, narrow white gutters, each panel fully drawn. Do not use conversation images as visual references; follow this generic cartoon instruction only.
+
+2. Style description plus reference images
+
+Create an ORIGINAL cartoon storyboard. The three supplied images are STYLE REFERENCES ONLY, extracted at 0, 8 and 24 seconds from a Larine ad run by Oral Health Tip: https://www.facebook.com/ads/library/?id=1869918490809740. Transfer the rendering grammar, not their assets, characters, script or claims.
+STYLE SPECIFICATION: Hand-inked 2D adult editorial/comic illustration. Slightly irregular dark contour strokes, finer internal facial lines, lanky human proportions, large expressive eyelids and brows, deliberately exaggerated facial acting. Mostly flat muted colours with restrained soft shading. Warm ochre/cream backgrounds, earthy desaturated colours, lightly brushed paper-like texture; no glossy 3D, photorealism, slick vector icons, anime or polished children's-book watercolour. Stage readable medium shots and caricature close-ups. Cutaway visual metaphors use the same ink and flat-colour language.
+NEW CONTENT: An everyday commuter with a plain reusable travel mug; the problem is spilling coffee while rushing for a bus. Invent a new woman in her fifties with short curly auburn hair, a blue knitted hat and a coral work shirt. Keep her face, proportions and wardrobe consistent. Show three shots: (1) a medium shot of the commuter at a bus stop noticing a small coffee spill; (2) a close-up of her exaggerated frustrated expression; (3) a playful cutaway into the mug, showing original ice-cube characters in knitted scarves.
+CONSTRAINTS: New silhouettes and facial identity; do not reuse the source couple, clothes, rooms, green bacteria, green breath, dialogue or product. Do not make product-performance claims. No logos, existing characters, celebrity likenesses, captions or other text. Output one landscape storyboard sheet with three equal portrait panels side by side, narrow white gutters, each panel fully drawn.
+
+3. Style description only
+
+Create an ORIGINAL cartoon storyboard. This is a text-only style-fidelity test. No reference images are supplied; follow the visual specification below.
+STYLE SPECIFICATION: Hand-inked 2D adult editorial/comic illustration. Slightly irregular dark contour strokes, finer internal facial lines, lanky human proportions, large expressive eyelids and brows, deliberately exaggerated facial acting. Mostly flat muted colours with restrained soft shading. Warm ochre/cream backgrounds, earthy desaturated colours, lightly brushed paper-like texture; no glossy 3D, photorealism, slick vector icons, anime or polished children's-book watercolour. Stage readable medium shots and caricature close-ups. Cutaway visual metaphors use the same ink and flat-colour language.
+NEW CONTENT: An everyday commuter with a plain reusable travel mug; the problem is spilling coffee while rushing for a bus. Invent a new woman in her fifties with short curly auburn hair, a blue knitted hat and a coral work shirt. Keep her face, proportions and wardrobe consistent. Show three shots: (1) a medium shot of the commuter at a bus stop noticing a small coffee spill; (2) a close-up of her exaggerated frustrated expression; (3) a playful cutaway into the mug, showing original ice-cube characters in knitted scarves.
+CONSTRAINTS: New silhouettes and facial identity; do not reuse the source couple, clothes, rooms, green bacteria, green breath, dialogue or product. Do not make product-performance claims. No logos, existing characters, celebrity likenesses, captions or other text. Output one landscape storyboard sheet with three equal portrait panels side by side, narrow white gutters, each panel fully drawn.
+
+REFERENCE CREDIT
+Larine · Ran by Oral Health Tip
+https://www.facebook.com/ads/library/?id=1869918490809740

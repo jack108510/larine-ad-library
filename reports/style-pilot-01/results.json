@@ -1,0 +1,56 @@
+{
+  "status": "completed-still-image-pilot",
+  "scope": "Visual style transfer only; no animation, soundtrack, pacing or complete ad produced.",
+  "reference": {
+    "brand": "Larine",
+    "page": "Oral Health Tip",
+    "source": "https://www.facebook.com/ads/library/?id=1869918490809740",
+    "inspectedWindowSeconds": [0, 40],
+    "referenceFramesSeconds": [0, 8, 24],
+    "audio": "Not inspected; no claims about singing or soundtrack."
+  },
+  "execution": {
+    "tool": "Built-in image_gen",
+    "modelVersion": "Not exposed by the tool",
+    "generationCalls": 3,
+    "outputsPerCondition": 1,
+    "retries": 0,
+    "perCallCost": "Not exposed; no external subscription or paid API account used.",
+    "note": "Not a controlled tool comparison. The reference-guided condition changes both wording and supplied reference images. The text-only condition probes the detailed wording without supplied image references."
+  },
+  "observations": [
+    {
+      "condition": "generic-baseline",
+      "file": "baseline.png",
+      "promptKey": "baseline",
+      "note": "A task-specific generic cartoon baseline, not a verbatim execution of the complete published recipe.",
+      "result": "Rendered the three requested scenes, but used more polished shading, saturated colors and glossy ice-cube characters than the source. Broad cartoon category matched; distinctive rendering style did not."
+    },
+    {
+      "condition": "style-description-and-source-frames",
+      "file": "reference-guided.png",
+      "promptKey": "styleLocked",
+      "result": "Closest of the three in this review: flatter colors, irregular dark contours, exaggerated eyelids/expressions and cutaway logic. Still more textured and illustration-like than the source. The character appears consistent within one combined sheet; independent-shot consistency was not tested."
+    },
+    {
+      "condition": "style-description-only",
+      "file": "style-description-only.png",
+      "promptKey": "styleDescriptionOnly",
+      "result": "Closer to hand-inked comic rendering than the generic baseline, but overemphasized orange/aged-paper texture and used a less similar expression treatment. Detailed wording alone did not reproduce the reference as closely as the reference-guided sample in this one run."
+    }
+  ],
+  "conclusion": "Promising approximation of the visual language, not proof of reliable full-ad style reproduction.",
+  "limitations": [
+    "One output per condition; no reliability estimate or blind human review.",
+    "Reviewer also wrote the prompts; qualitative judgment, not independent scoring.",
+    "Only one reference style and one fictional scenario were tested.",
+    "Three panels generated together do not establish independent-shot continuity.",
+    "No animation, lip sync, voice, music, edit pacing or advertising effectiveness test.",
+    "No external tool recommendation or full guide should be promoted to production-tested from this pilot."
+  ],
+  "nextTests": [
+    "Refine the style description to reduce aged-paper texture and overly polished shading.",
+    "Generate each shot separately from one approved original character sheet and compare identity and style drift.",
+    "Animate a short representative shot in a documented video tool, then inspect movement, expression and background stability before attempting a complete ad."
+  ]
+}

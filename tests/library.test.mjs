@@ -159,3 +159,15 @@ test('recommendation evidence stays scoped to documentation until real test reco
  await p.setViewportSize({width:320,height:800});assert.equal(await p.locator('#detail').evaluate(n=>n.scrollWidth>n.clientWidth),false);
  }finally{await context.close();}
 });
+
+test('style case study shows the original and all three real samples with credited prompts and downloads',async()=>{
+ const {p,context}=await page({viewport:{width:1440,height:1000}});try{
+ await p.goto(base+'case-study.html');await p.locator('[data-prompt="baseline"]').filter({hasText:'Create an ORIGINAL'}).waitFor({state:'attached'});
+ assert.equal(await p.locator('.case-result').count(),3);assert.ok((await p.locator('#original').boundingBox()).y<(await p.locator('#generic').boundingBox()).y);
+ for(const image of await p.locator('.original-frame,.case-result img').all()){await image.scrollIntoViewIfNeeded();await image.evaluate(img=>img.complete&&img.naturalWidth>0?Promise.resolve():new Promise((resolve,reject)=>{img.addEventListener('load',resolve,{once:true});img.addEventListener('error',reject,{once:true});}));assert.ok(await image.evaluate(img=>img.naturalWidth>0));}
+ for(const key of ['baseline','styleLocked','styleDescriptionOnly']){const detail=p.locator('.case-prompt').filter({has:p.locator('[data-prompt="'+key+'"]')});await detail.locator('summary').click();await detail.locator('button').click();const copied=await p.evaluate(()=>window.__copied);assert.match(copied,/REFERENCE CREDIT/);assert.match(copied,/Larine/);assert.match(copied,/Original ad:/);assert.ok(copied.length>600);}
+ assert.match(await p.locator('#findings').innerText(),/Not a proven ad workflow/);assert.equal(await p.locator('.source-video video').evaluate(v=>v.autoplay),false);
+ assert.ok((await p.locator('.case-download a[download]').first().getAttribute('href')).endsWith('.zip'));
+ for(const width of [390,320]){await p.setViewportSize({width,height:844});assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);}
+ }finally{await context.close();}
+});
