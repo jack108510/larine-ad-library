@@ -1,6 +1,8 @@
-# Ad Formula Library
+# Wildrose Ad Library
 
 **A winning ad style, and a practical recipe for making your own version.**
+
+A Wildrose Automations library. The existing layout, typography and orange/black/white palette are preserved; the rose mark is the official asset from wildroseautomations.ca.
 
 A buildless static curator gallery, using 22 public entries from the existing 25 Larine source ads read in Meta's Ad Library on December 12, 2026. The build guide is the product; the ad is the credited reference. The UI takes visual inspiration from Prompt Motion without using its branding or assets.
 
