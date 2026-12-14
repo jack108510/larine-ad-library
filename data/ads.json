@@ -382,7 +382,9 @@
       "source": "https://www.facebook.com/ads/library/?id=1118753404269078",
       "media": {
         "width": 360,
-        "height": 640
+        "height": 640,
+        "src": "videos/1118753404269078.mp4",
+        "poster": "posters/1118753404269078.jpg"
       },
       "reference": {
         "product": "Larine remineralizing gum",
@@ -413,7 +415,9 @@
       "source": "https://www.facebook.com/ads/library/?id=1180226684955046",
       "media": {
         "width": 360,
-        "height": 640
+        "height": 640,
+        "src": "videos/1180226684955046.mp4",
+        "poster": "posters/1180226684955046.jpg"
       },
       "reference": {
         "product": "Larine remineralizing gum",
@@ -546,7 +550,9 @@
       "source": "https://www.facebook.com/ads/library/?id=29899745329711713",
       "media": {
         "width": 360,
-        "height": 640
+        "height": 640,
+        "src": "videos/29899745329711713_1.mp4",
+        "poster": "posters/29899745329711713_1.jpg"
       },
       "reference": {
         "product": "Larine remineralizing gum",
