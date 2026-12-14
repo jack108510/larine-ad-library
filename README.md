@@ -7,7 +7,7 @@ A buildless static curator gallery, using 22 public entries from the existing 25
 - `index.html` and `formula.html`: the same gallery, filterable by style, angle and format, with evidence-based sorting and deep-linked detail guides.
 - `customize.html?ad=<slug>`: live recipe customization with highlighted substitutions, copying and text export.
 - `data/ads.json`: source credits, dated evidence, media, slugs, style assignments and reference framing.
-- `data/recipes.json`: 10 stored production guides, nine currently public. Singing cartoon, Confession story and 3D animation each have 8 distinct production steps.
+- `data/recipes.json`: 10 stored production guides, nine currently public. Comic/cartoon (optional musical adaptation), Confession story and 3D animation each have 8 distinct production steps.
 - `assets/app.js` and `assets/app.css`: shared static behavior and presentation. No API keys, account, build or paid generation service is used by the site.
 
 ## Run locally
@@ -37,7 +37,7 @@ Guide text supports six named variables: `{{product}}`, `{{buyer}}`, `{{problem}
 
 ## Evidence and limitations
 
-- The public view contains 12 playable videos, 7 image ads, and 3 original-link-only video entries. Three influencer-led Creator entries are hidden from the application, including direct detail/customization URLs; the full 25-entry source archive and its media remain in the repository. Their IDs are `1118753404269078`, `1180226684955046` and `29899745329711713`. The gallery and detail state preview unavailability honestly.
+- The public view contains 12 playable videos, 7 image ads, and 3 original-link-only video entries. Three influencer-led Creator entries are hidden from the application, including direct detail/customization URLs; the full 25-entry source archive and its media remain in the repository. Unavailable-video IDs are `1118753404269078`, `1180226684955046` and `29899745329711713`. Hidden influencer-entry IDs are `2128217131191314`, `4595100574097538` and `1611066643600175`. The gallery and detail state preview unavailability honestly.
 - Counts reflect the December 12 sample, not live advertising metrics. Day counts compute from the launch date at render time and are labelled **days since start**, not proof of uninterrupted delivery. Popular sorts by observed copy count, then age.
 - The three cartoon sources are tagged Comic / cartoon. The Singing cartoon guide is explicitly a proposed original musical adaptation; the source audio has not been verified as singing. Customized output is labelled Untested.
 - Recipes are reverse-engineered editorial instructions, not the advertiser's actual production files or promised performance. Transfer mechanics, not source characters, music, scripts, claims or assets.
@@ -49,3 +49,13 @@ Guide text supports six named variables: `{{product}}`, `{{buyer}}`, `{{problem}
 `media-manifest.json` retains source IDs and download status. `python3 scripts/fetch-media.py` resumes compact public video downloads using yt-dlp and ffmpeg, preserves completed files, and keeps an 80 MB free-space reserve. `python3 scripts/sync-media.py` validates local media, makes missing posters and updates media availability in `data/ads.json`. All existing media remains credited to its owner.
 
 GitHub Pages publishes the root of `main`. Exclude `node_modules` and scratch downloads from Git.
+
+## Guide-first redesign — December 13, 2026
+
+The homepage leads with three detailed guides, followed by the credited reference wall. The main action opens a guide; there is no visual builder. Existing optional text substitution remains available at its direct URL and is described as substitution rather than completed production.
+
+Every recipe is labelled **Written guide — not production-tested**. Each production step has explicit `inputs`, `output` and `handoff` fields alongside the existing instructions, prompt and quality check. Guides include a preparation list, a collapsible checklist and troubleshooting. The three lead recipes have not yet been used to complete paid-tool production tests. Short public styles have their own shot/layout plans; still offers are not assigned a four-shot video narrative.
+
+Desktop guides place the reference beside a wider instruction pane. Phone layouts lead with instructions and provide jump links to the reference and back. Previews attach video sources only when visible and playback is allowed; paused/reduced-motion galleries retain posters without requesting every video.
+
+See [redesign verification and screenshots](reports/redesign/verification.md).

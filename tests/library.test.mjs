@@ -30,6 +30,7 @@ test('all 25 dated sources have real style guides, known credits and valid local
 
 test('gallery combines filters and contextual counts, persists URL, pauses motion and sorts observed evidence',async()=>{
  const {p,context}=await page();try{await gallery(p);assert.equal(await p.locator('.gallery-card').count(),22);assert.equal(await p.locator('.submit-tile').count(),1);assert.equal(await p.locator('.wall-column').count(),4);
+ await p.locator('.gallery-card').first().scrollIntoViewIfNeeded();
  await p.waitForFunction(()=>{const vs=[...document.querySelectorAll('.gallery video')].filter(v=>{const r=v.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;});return vs.length>=2&&vs.every(v=>!v.paused&&v.muted&&v.loop&&!v.controls);});
  await p.locator('#pause-previews').click();assert.equal(await p.locator('#pause-previews').getAttribute('aria-pressed'),'true');assert.equal(await p.locator('.gallery video').evaluateAll(vs=>vs.every(v=>v.paused)),true);
  await p.locator('[data-filter="format"][data-value="Image"]').click();assert.equal(await p.locator('.gallery-card').count(),7);assert.equal(await p.locator('[data-filter="style"][data-value="creator-selfie"]').count(),0);assert.equal(await p.locator('[data-filter="style"][data-value="stunt"]').isDisabled(),true);assert.match(p.url(),/format=Image/);
@@ -108,5 +109,26 @@ test('publication excludes influencer-led entries from gallery, filters and dire
    await p.goto(base+'formula.html?ad='+a.slug);await p.locator('.gallery-card').first().waitFor();assert.equal(await p.locator('#detail').evaluate(d=>d.open),false);
    await p.goto(base+'customize.html?ad='+a.slug);await p.getByRole('heading',{name:'This guide isn’t in the collection.'}).waitFor();assert.equal(await p.locator('#custom-form').count(),0);
   }
+ }finally{await context.close();}
+});
+
+
+test('guide-first navigation exposes real handoffs and keeps untested recipes honest',async()=>{
+ const {p,context}=await page({reducedMotion:'reduce'});try{
+ await gallery(p);assert.equal(await p.locator('.lead-guide').count(),3);
+ assert.match(await p.locator('#start-customize').innerText(),/Read a build guide/);
+ assert.ok(!(await p.locator('#start-customize').getAttribute('href')).includes('customize.html'));
+ assert.equal(await p.locator('.gallery video').evaluateAll(vs=>vs.every(v=>!v.getAttribute('src'))),true);
+ await p.locator('.guide-link').first().click();
+ assert.match(await p.locator('.guide-title-row').innerText(),/not production-tested/);
+ const before=await p.locator('.preparation').boundingBox(),step=await p.locator('.recipe-step').first().boundingBox();assert.ok(before.y<step.y);
+ assert.equal(await p.locator('.recipe-step .step-input').count(),8);assert.equal(await p.locator('.recipe-step .handoff').count(),8);
+ await p.locator('[data-copy-recipe]').click();const copied=await p.evaluate(()=>window.__copied);assert.match(copied,/BEFORE YOU START/);assert.match(copied,/Inputs:/);assert.match(copied,/Expected output:/);assert.match(copied,/TROUBLESHOOTING/);assert.match(copied,/Credit: Larine/);
+ await p.setViewportSize({width:390,height:844});await p.locator('.detail-sidebar').evaluate(n=>n.scrollTop=0);await p.locator('#detail').evaluate(n=>n.scrollTop=0);
+ const route=p.url();await p.getByRole('link',{name:'View reference',exact:true}).click();await p.waitForFunction(()=>document.querySelector('#guide-reference').getBoundingClientRect().top<innerHeight);assert.equal(p.url(),route);
+ assert.equal(await p.locator('#detail').evaluate(n=>n.scrollWidth>n.clientWidth),false);
+ assert.equal(recipes['offer-graphic'].shotPlan.length,3);assert.match(recipes['offer-graphic'].shotPlan[2].text,/still/);
+ assert.notDeepEqual(recipes['offer-graphic'].shotPlan,recipes['meme-pov'].shotPlan);
+ for(const a of publicEntries)for(const s of recipes[a.styleId].steps)assert.ok(s.inputs&&s.output&&s.handoff);
  }finally{await context.close();}
 });
