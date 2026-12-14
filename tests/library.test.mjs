@@ -132,3 +132,30 @@ test('guide-first navigation exposes real handoffs and keeps untested recipes ho
  for(const a of publicEntries)for(const s of recipes[a.styleId].steps)assert.ok(s.inputs&&s.output&&s.handoff);
  }finally{await context.close();}
 });
+
+test('recommendation evidence stays scoped to documentation until real test records exist',async()=>{
+ const catalog=JSON.parse(await readFile(path.join(root,'data/tool-evidence.json'),'utf8'));
+ assert.deepEqual(catalog.levels.map(x=>x.id),['documented','tested','production']);
+ for(const t of Object.values(catalog.tools)){assert.ok(t.capability&&t.fit&&t.limitation&&t.documentationReviewed);assert.ok(t.sources.length);for(const source of t.sources)assert.ok(source.title&&source.url.startsWith('https://'));assert.equal(t.test,null);}
+ for(const r of Object.values(recipes)){assert.equal(r.productionTest,null);assert.ok(r.stylePriorities.length);for(const s of r.steps){assert.ok(Array.isArray(s.toolRefs));for(const id of s.toolRefs)assert.ok(catalog.tools[id]);}}
+ const source=await readFile(path.join(root,'assets/app.js'),'utf8');
+ const fn=source.match(/function toolLevel\(t,styleId=current\?\.styleId\)\{[^\n]+\}/)[0];
+ const level=vm.runInNewContext('const current={styleId:"singing-cartoon"};'+fn+';toolLevel');
+ assert.equal(level(catalog.tools.suno),'documented');assert.equal(level(catalog.tools['hedra-character-3']),'suggested');
+ // Synthetic records exercise the gate; these are not provider/output tests.
+ const fixture={...catalog.tools.suno,test:{date:'2026-12-13',model:'fixture-model',styleId:'singing-cartoon',method:'Synthetic gate test',resultUrl:'https://example.test/result'}};
+ assert.equal(level(fixture),'tested');assert.equal(level(fixture,'3d-animation'),'documented');
+ assert.equal(level({...fixture,test:{date:'2026-12-13'}}),'documented');
+ const productionFn=source.match(/function guideProductionTest\(r\)\{[^\n]+\}/)[0];const production=vm.runInNewContext(productionFn+';guideProductionTest');
+ assert.equal(production({productionTest:null}),false);assert.equal(production({productionTest:{date:'2026-12-13',resultUrl:'https://example.test/ad'}}),false);
+ assert.equal(production({productionTest:{date:'2026-12-13',resultUrl:'https://example.test/ad',tools:['fixture-model'],costUsd:1,handsOnMinutes:2,lessons:'Synthetic gate check'}}),true);
+ const {p,context}=await page({reducedMotion:'reduce'});try{
+ await gallery(p);await p.locator('.home-evidence summary').click();assert.match(await p.locator('#evidence-legend').innerText(),/Documented/);assert.match(await p.locator('#evidence-legend').innerText(),/Tested by us/);assert.match(await p.locator('#evidence-legend').innerText(),/Production-tested/);
+ await p.locator('.guide-link').first().click();await p.locator('#guide-tool-evidence summary').first().click();
+ assert.ok(await p.locator('#guide-tool-evidence [data-evidence-level="documented"]').count());assert.equal(await p.locator('#detail [data-evidence-level="tested"]').count(),0);
+ const hedra=p.locator('#guide-tool-evidence .tool-evidence-card').filter({has:p.getByRole('heading',{name:'Hedra Character-3',exact:true})});assert.match(await hedra.innerText(),/Suggested · verify first/);assert.match(await hedra.innerText(),/availability remain unverified/);
+ await p.locator('[data-copy-recipe]').click();let text=await p.evaluate(()=>window.__copied);assert.match(text,/TOOL SELECTION & EVIDENCE/);assert.match(text,/No style-specific output test recorded/);assert.match(text,/https:\/\/suno.com\/tools\/song-maker/);assert.match(text,/Credit: Larine/);
+ await p.locator('[data-copy-prompt]').first().click();text=await p.evaluate(()=>window.__copied);assert.match(text,/not part of the generation prompt/);assert.match(text,/Documentation reviewed:/);assert.match(text,/Credit: Larine/);
+ await p.setViewportSize({width:320,height:800});assert.equal(await p.locator('#detail').evaluate(n=>n.scrollWidth>n.clientWidth),false);
+ }finally{await context.close();}
+});

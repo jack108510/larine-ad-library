@@ -1,0 +1,198 @@
+{
+  "levels": [
+    {
+      "id": "documented",
+      "label": "Documented",
+      "description": "A linked provider source describes the required capability. We have not tested its output for this style."
+    },
+    {
+      "id": "tested",
+      "label": "Tested by us",
+      "description": "We have run a style-specific test and published the model/version, date, method and result."
+    },
+    {
+      "id": "production",
+      "label": "Production-tested",
+      "description": "We have completed an original ad using the full guide and published the result, tools, time, spend and lessons."
+    }
+  ],
+  "tools": {
+    "chatgpt": {
+      "name": "ChatGPT",
+      "capability": "The provider describes drafting, rewriting and working with text and files.",
+      "fit": "Useful for turning your supplied style specification and facts into structured scripts and shot lists.",
+      "limitation": "This supports text drafting, not a claim that our prompts or this ad style have been tested.",
+      "documentationReviewed": "2026-12-13",
+      "sources": [
+        {
+          "title": "ChatGPT capabilities",
+          "url": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview"
+        }
+      ],
+      "documented": true,
+      "test": null
+    },
+    "claude": {
+      "name": "Claude",
+      "capability": "The provider offers learning resources covering writing and creative work.",
+      "fit": "An alternative for drafting and revising original scripts from the same style specification.",
+      "limitation": "We have not compared its outputs with ChatGPT for this style.",
+      "documentationReviewed": "2026-12-13",
+      "sources": [
+        {
+          "title": "Claude Academy resources",
+          "url": "https://academy.claude.com/all"
+        }
+      ],
+      "documented": true,
+      "test": null
+    },
+    "chatgpt-images": {
+      "name": "ChatGPT Images",
+      "capability": "The provider documents image creation and editing, including working from uploaded images.",
+      "fit": "A candidate for original character sheets and product references that establish a shared visual direction.",
+      "limitation": "Reference support does not guarantee identical characters, correct packaging or consistent views.",
+      "documentationReviewed": "2026-12-13",
+      "sources": [
+        {
+          "title": "Images in ChatGPT",
+          "url": "https://help-lb.openai.com/en/articles/11084440-images-in-chatgpt"
+        }
+      ],
+      "documented": true,
+      "test": null
+    },
+    "suno": {
+      "name": "Suno",
+      "capability": "The provider describes generating music and vocals from supplied lyrics and style direction.",
+      "fit": "The musical adaptation needs an original song before shots can be timed to lyric lines.",
+      "limitation": "We have not tested diction, lyric adherence or musical style fidelity for this recipe. Confirm the applicable paid-plan and download conditions for commercial use.",
+      "documentationReviewed": "2026-12-13",
+      "sources": [
+        {
+          "title": "Song creation",
+          "url": "https://suno.com/tools/song-maker"
+        },
+        {
+          "title": "Paid subscription rights",
+          "url": "https://help.suno.com/en/articles/9601665"
+        }
+      ],
+      "documented": true,
+      "test": null
+    },
+    "hedra-character-3": {
+      "name": "Hedra Character-3",
+      "capability": "Related Hedra Avatar documentation describes portrait-plus-audio talking video; it does not establish current Character-3 access or singing quality.",
+      "fit": "Audio-driven facial performance is a candidate method for the singing close-ups.",
+      "limitation": "Suggested only: the exact legacy model and its availability remain unverified. Check the current selector. If unavailable, use silent original character animation under the song; that fallback is not lip sync.",
+      "documentationReviewed": "2026-12-13",
+      "sources": [
+        {
+          "title": "Current Hedra model catalog",
+          "url": "https://www.hedra.com/models"
+        },
+        {
+          "title": "Related model: Hedra Avatar",
+          "url": "https://www.hedra.com/models/video/hedra/avatar"
+        }
+      ],
+      "documented": false,
+      "test": null
+    },
+    "kling": {
+      "name": "Kling via fal",
+      "capability": "The model page documents image-to-video generation.",
+      "fit": "An approved still can establish the look before a short, separately directed motion shot.",
+      "limitation": "This does not prove character continuity, packaging accuracy or style fidelity. The linked API endpoint and the consumer app can have different controls.",
+      "documentationReviewed": "2026-12-13",
+      "sources": [
+        {
+          "title": "Kling V3 image-to-video",
+          "url": "https://fal.ai/models/fal-ai/kling-video/v3/standard/image-to-video"
+        }
+      ],
+      "documented": true,
+      "test": null
+    },
+    "blender": {
+      "name": "Blender",
+      "capability": "The manual documents keyframe editing and rendering animation.",
+      "fit": "Explicit keyframes are a candidate route when product geometry and movement need direct control.",
+      "limitation": "This is a manual 3D workflow. Our guide has not been used to build and render a complete example.",
+      "documentationReviewed": "2026-12-13",
+      "sources": [
+        {
+          "title": "Keyframe editing",
+          "url": "https://docs.blender.org/manual/en/latest/animation/keyframes/editing.html"
+        },
+        {
+          "title": "Rendering animation",
+          "url": "https://docs.blender.org/manual/en/5.0/render/output/animation.html"
+        }
+      ],
+      "documented": true,
+      "test": null
+    },
+    "resolve": {
+      "name": "DaVinci Resolve",
+      "capability": "The provider describes editing, compositing, motion graphics and audio post-production.",
+      "fit": "Use the timeline to control the style’s pacing and composite exact labels, captions and end cards.",
+      "limitation": "Editing capabilities do not demonstrate that this recipe produces the intended style.",
+      "documentationReviewed": "2026-12-13",
+      "sources": [
+        {
+          "title": "DaVinci Resolve features",
+          "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+        }
+      ],
+      "documented": true,
+      "test": null
+    },
+    "capcut": {
+      "name": "CapCut",
+      "capability": "The provider documents subtitle text, position and timing controls alongside video editing.",
+      "fit": "A candidate for arranging short clips and manually checking readable, correctly timed captions.",
+      "limitation": "Features can differ by version and region. We have not compared its editing workflow against Resolve for this guide.",
+      "documentationReviewed": "2026-12-13",
+      "sources": [
+        {
+          "title": "Subtitle editor",
+          "url": "https://www.capcut.com/tools/subtitle-edit-online"
+        }
+      ],
+      "documented": true,
+      "test": null
+    },
+    "canva": {
+      "name": "Canva",
+      "capability": "The provider describes uploading brand assets, arranging ad layouts and exporting images or video.",
+      "fit": "Useful for a still offer hierarchy, a comparison layout or an exact text end card.",
+      "limitation": "Templates are not evidence of the reference style. Compose an original layout and verify offer terms yourself.",
+      "documentationReviewed": "2026-12-13",
+      "sources": [
+        {
+          "title": "Ad design workflow",
+          "url": "https://www.canva.com/create/ads/"
+        }
+      ],
+      "documented": true,
+      "test": null
+    },
+    "figma": {
+      "name": "Figma",
+      "capability": "The provider describes a design canvas and visual design tools.",
+      "fit": "A candidate for manually composing an original still layout with editable text and product assets.",
+      "limitation": "This is a layout recommendation, not a tested automated ad-generation workflow.",
+      "documentationReviewed": "2026-12-13",
+      "sources": [
+        {
+          "title": "Figma Design",
+          "url": "https://www.figma.com/design/"
+        }
+      ],
+      "documented": true,
+      "test": null
+    }
+  }
+}

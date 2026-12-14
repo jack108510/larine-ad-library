@@ -41,7 +41,11 @@
         "good": "One specific persona with a visual problem you can stage. Their fear feels human without shaming the buyer.",
         "inputs": "Product facts, buyer, problem, previous attempts, verified promise and CTA.",
         "output": "A persona card with an original visual identity.",
-        "handoff": "Take this output into step 2. The persona card from step 1 and your verified product facts."
+        "handoff": "Take this output into step 2. The persona card from step 1 and your verified product facts.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Write lyrics on a fresh skeleton",
@@ -51,7 +55,11 @@
         "good": "The first line makes sense without context. The product name and chorus are easy to pronounce; each line can become one shot.",
         "inputs": "The persona card from step 1 and your verified product facts.",
         "output": "An approved lyric sheet with one idea per line and a marked chorus.",
-        "handoff": "Take this output into step 3. The approved lyrics from step 2; paste lyrics into the lyrics field and the style prompt into the style field."
+        "handoff": "Take this output into step 3. The approved lyrics from step 2; paste lyrics into the lyrics field and the style prompt into the style field.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Make the song before any video",
@@ -61,7 +69,10 @@
         "good": "You can understand the words on a phone speaker. The chosen audio has one continuous arc and a clean ending.",
         "inputs": "The approved lyrics from step 2; paste lyrics into the lyrics field and the style prompt into the style field.",
         "output": "A downloaded, licensed full-song audio file and the exact final lyric sheet.",
-        "handoff": "Take this output into step 4. Your own product photos, the persona card and the final lyric sheet."
+        "handoff": "Take this output into step 4. Your own product photos, the persona card and the final lyric sheet.",
+        "toolRefs": [
+          "suno"
+        ]
       },
       {
         "title": "Lock character and product references",
@@ -71,7 +82,10 @@
         "good": "The same face, body proportions and wardrobe survive every view. The product shape matches your own reference photos.",
         "inputs": "Your own product photos, the persona card and the final lyric sheet.",
         "output": "A consistent character sheet and an accurate product reference sheet.",
-        "handoff": "Take this output into step 5. The finished song, its lyric sheet, character sheet and product references."
+        "handoff": "Take this output into step 5. The finished song, its lyric sheet, character sheet and product references.",
+        "toolRefs": [
+          "chatgpt-images"
+        ]
       },
       {
         "title": "Storyboard one shot per lyric line",
@@ -81,7 +95,11 @@
         "good": "Every lyric has a picture and a duration. Each shot asks for one action, and the final CTA has time to be read.",
         "inputs": "The finished song, its lyric sheet, character sheet and product references.",
         "output": "A timed shot list: one lyric line per shot, with singing or silent B-roll marked.",
-        "handoff": "Take this output into step 6. The approved character image and an audio slice for that exact singing shot from step 5."
+        "handoff": "Take this output into step 6. The approved character image and an audio slice for that exact singing shot from step 5.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Animate the singing close-ups",
@@ -91,7 +109,10 @@
         "good": "The mouth follows the supplied line, the face stays recognizable, and teeth, hands and framing remain stable.",
         "inputs": "The approved character image and an audio slice for that exact singing shot from step 5.",
         "output": "Singing close-up clips matching each labelled lyric slice, or the silent-animation fallback.",
-        "handoff": "Take this output into step 7. The timed shot list and the approved still image for each B-roll shot."
+        "handoff": "Take this output into step 7. The timed shot list and the approved still image for each B-roll shot.",
+        "toolRefs": [
+          "hedra-character-3"
+        ]
       },
       {
         "title": "Generate silent B-roll",
@@ -101,7 +122,10 @@
         "good": "The action is understandable with the sound off. Packaging does not morph and the shot can cut cleanly on a lyric beat.",
         "inputs": "The timed shot list and the approved still image for each B-roll shot.",
         "output": "Silent B-roll clips named to match the shot list.",
-        "handoff": "Take this output into step 8. The uncut master song, all selected clips, final lyrics, logo and exact CTA."
+        "handoff": "Take this output into step 8. The uncut master song, all selected clips, final lyrics, logo and exact CTA.",
+        "toolRefs": [
+          "kling"
+        ]
       },
       {
         "title": "Edit around the uncut song",
@@ -111,7 +135,11 @@
         "good": "The song never jumps, captions are readable on a phone, and the last frame gives one clear action.",
         "inputs": "The uncut master song, all selected clips, final lyrics, logo and exact CTA.",
         "output": "An edited 9:16 master with captions, checked product details and an original end card.",
-        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing."
+        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing.",
+        "toolRefs": [
+          "resolve",
+          "capcut"
+        ]
       }
     ],
     "estimate": {
@@ -222,7 +250,13 @@
         "fix": "Check that every required input was supplied. Ask for one output at a time and compare it with the expected output before continuing."
       }
     ],
-    "adaptation": "Optional musical adaptation · untested"
+    "adaptation": "Optional musical adaptation · untested",
+    "productionTest": null,
+    "stylePriorities": [
+      "Original cartoon identity and expressive performance",
+      "Song-led pacing and intelligible lyrics",
+      "Consistent character and product references"
+    ]
   },
   "confession-story": {
     "label": "Confession story",
@@ -266,7 +300,8 @@
         "good": "A short fact sheet states who speaks, what really happened and which evidence supports the message.",
         "inputs": "A real interview with permission, verified product facts and any evidence behind the experience.",
         "output": "A speaker brief and evidence sheet, with fictional material clearly labelled.",
-        "handoff": "Take this output into step 2. The approved speaker brief and evidence sheet from step 1."
+        "handoff": "Take this output into step 2. The approved speaker brief and evidence sheet from step 1.",
+        "toolRefs": []
       },
       {
         "title": "Build the six-beat story",
@@ -276,7 +311,11 @@
         "good": "Each beat advances the story. The change of mind follows from a real event or piece of evidence.",
         "inputs": "The approved speaker brief and evidence sheet from step 1.",
         "output": "An approved six-beat outline that introduces the product honestly.",
-        "handoff": "Take this output into step 3. The six-beat outline, evidence sheet and your chosen still or video format."
+        "handoff": "Take this output into step 3. The six-beat outline, evidence sheet and your chosen still or video format.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Write the script or image-ad text",
@@ -286,7 +325,11 @@
         "good": "It sounds like a person explaining a decision, not an exposé. The opening is specific and the claim remains bounded.",
         "inputs": "The six-beat outline, evidence sheet and your chosen still or video format.",
         "output": "Approved script or still-ad copy with unsupported statements removed.",
-        "handoff": "Take this output into step 4. The approved script and owned product assets; mark which lines need supporting visuals."
+        "handoff": "Take this output into step 4. The approved script and owned product assets; mark which lines need supporting visuals.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Plan restrained supporting visuals",
@@ -296,7 +339,8 @@
         "good": "Every image either establishes the scene or demonstrates a supplied fact. The ad still makes sense with the visuals removed.",
         "inputs": "The approved script and owned product assets; mark which lines need supporting visuals.",
         "output": "A shot list with original references and clear illustration labels.",
-        "handoff": "Take this output into step 5. The approved script, consenting speaker and a quiet recording space."
+        "handoff": "Take this output into step 5. The approved script, consenting speaker and a quiet recording space.",
+        "toolRefs": []
       },
       {
         "title": "Record the voice honestly",
@@ -306,7 +350,11 @@
         "good": "The words are intelligible without aggressive processing. The speaker’s identity and relationship to the product are clear.",
         "inputs": "The approved script, consenting speaker and a quiet recording space.",
         "output": "Clean original voice/performance takes; for a still, approved text instead.",
-        "handoff": "Take this output into step 6. The approved copy, selected voice take, original visuals, logo and CTA."
+        "handoff": "Take this output into step 6. The approved copy, selected voice take, original visuals, logo and CTA.",
+        "toolRefs": [
+          "resolve",
+          "capcut"
+        ]
       },
       {
         "title": "Assemble the story",
@@ -316,7 +364,12 @@
         "good": "The emotional turn survives without dramatic music. Text is readable at feed size and evidence is not misleadingly cropped.",
         "inputs": "The approved copy, selected voice take, original visuals, logo and CTA.",
         "output": "A first edit or still layout ready for factual review.",
-        "handoff": "Take this output into step 7. The complete first version and the original evidence sheet, side by side."
+        "handoff": "Take this output into step 7. The complete first version and the original evidence sheet, side by side.",
+        "toolRefs": [
+          "resolve",
+          "capcut",
+          "canva"
+        ]
       },
       {
         "title": "Run a line-by-line truth check",
@@ -326,7 +379,8 @@
         "good": "A second reader can distinguish personal experience, product fact and opinion. Nothing relies on a fabricated insider story.",
         "inputs": "The complete first version and the original evidence sheet, side by side.",
         "output": "A reviewed version with every explicit and implied claim checked.",
-        "handoff": "Take this output into step 8. The reviewed version, source project and two independently written openings."
+        "handoff": "Take this output into step 8. The reviewed version, source project and two independently written openings.",
+        "toolRefs": []
       },
       {
         "title": "Export and prepare a distinct second opening",
@@ -336,7 +390,12 @@
         "good": "Both versions are complete and ready for a measured test, with the same factual claims and offer.",
         "inputs": "The reviewed version, source project and two independently written openings.",
         "output": "An export plus a distinct alternate opening and retained editable project.",
-        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing."
+        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing.",
+        "toolRefs": [
+          "resolve",
+          "capcut",
+          "canva"
+        ]
       }
     ],
     "estimate": {
@@ -421,6 +480,12 @@
         "problem": "The prompt gives an unusable result",
         "fix": "Check that every required input was supplied. Ask for one output at a time and compare it with the expected output before continuing."
       }
+    ],
+    "productionTest": null,
+    "stylePriorities": [
+      "Believable original delivery",
+      "A recognizable emotional turn",
+      "Restrained supporting visuals and readable copy"
     ]
   },
   "3d-animation": {
@@ -465,7 +530,11 @@
         "good": "One sentence states the explanatory job, and each visual claim has a supplied source or is explicitly marked illustrative.",
         "inputs": "Verified product facts, accurate photos and the feature you want to explain.",
         "output": "An approved mechanism statement that does not invent a biological or technical effect.",
-        "handoff": "Take this output into step 2. The approved mechanism statement and the supporting product facts."
+        "handoff": "Take this output into step 2. The approved mechanism statement and the supporting product facts.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Write a 30–60-second causal outline",
@@ -475,7 +544,11 @@
         "good": "Someone can explain the product’s role after reading the six beats, without relying on a dramatic transformation.",
         "inputs": "The approved mechanism statement and the supporting product facts.",
         "output": "An approved causal outline with one visual idea per beat.",
-        "handoff": "Take this output into step 3. The approved outline and your owned product references."
+        "handoff": "Take this output into step 3. The approved outline and your owned product references.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Create a new visual system",
@@ -485,7 +558,10 @@
         "good": "Objects stay recognizable in silhouette, the product matches owned references, and the metaphor cannot be mistaken for clinical evidence.",
         "inputs": "The approved outline and your owned product references.",
         "output": "An original visual system with consistent materials, shapes and product proportions.",
-        "handoff": "Take this output into step 4. The visual system, product references and causal outline."
+        "handoff": "Take this output into step 4. The visual system, product references and causal outline.",
+        "toolRefs": [
+          "blender"
+        ]
       },
       {
         "title": "Build six keyframes before motion",
@@ -495,7 +571,10 @@
         "good": "All six frames look like the same world, and the product remains the same size and shape through the sequence.",
         "inputs": "The visual system, product references and causal outline.",
         "output": "Six approved keyframes in story order, with exact labels kept separate.",
-        "handoff": "Take this output into step 5. An approved start frame and one simple motion instruction per shot."
+        "handoff": "Take this output into step 5. An approved start frame and one simple motion instruction per shot.",
+        "toolRefs": [
+          "blender"
+        ]
       },
       {
         "title": "Animate simple actions shot by shot",
@@ -505,7 +584,11 @@
         "good": "The intended action is clear at feed size, objects do not morph, and nothing visually claims more than the fact sheet allows.",
         "inputs": "An approved start frame and one simple motion instruction per shot.",
         "output": "Selected motion clips that preserve product identity and the approved mechanism.",
-        "handoff": "Take this output into step 6. The approved outline, product evidence and rough clip durations."
+        "handoff": "Take this output into step 6. The approved outline, product evidence and rough clip durations.",
+        "toolRefs": [
+          "kling",
+          "blender"
+        ]
       },
       {
         "title": "Write and record precise narration",
@@ -515,7 +598,11 @@
         "good": "The narration remains truthful without the pictures, and the pictures remain honest without the narration.",
         "inputs": "The approved outline, product evidence and rough clip durations.",
         "output": "A checked narration script and licensed or original clean audio.",
-        "handoff": "Take this output into step 7. Selected clips, narration, exact labels, logo and CTA."
+        "handoff": "Take this output into step 7. Selected clips, narration, exact labels, logo and CTA.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Composite exact labels and edit the explanation",
@@ -525,7 +612,12 @@
         "good": "A viewer can follow the causal chain without frantic cuts. Every on-screen label is spelled correctly and supported.",
         "inputs": "Selected clips, narration, exact labels, logo and CTA.",
         "output": "An assembled explanation with readable text composited in the editor.",
-        "handoff": "Take this output into step 8. The full edit, evidence sheet and original product references."
+        "handoff": "Take this output into step 8. The full edit, evidence sheet and original product references.",
+        "toolRefs": [
+          "blender",
+          "resolve",
+          "capcut"
+        ]
       },
       {
         "title": "Review accuracy and export a usable master",
@@ -535,7 +627,8 @@
         "good": "The explanation has factual sign-off, readable mobile labels and a clean export with the recipe’s source credit retained.",
         "inputs": "The full edit, evidence sheet and original product references.",
         "output": "A reviewer-approved master with editable sources retained.",
-        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing."
+        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing.",
+        "toolRefs": []
       }
     ],
     "estimate": {
@@ -628,6 +721,12 @@
         "problem": "The prompt gives an unusable result",
         "fix": "Check that every required input was supplied. Ask for one output at a time and compare it with the expected output before continuing."
       }
+    ],
+    "productionTest": null,
+    "stylePriorities": [
+      "Accurate product form and defensible mechanism",
+      "Consistent materials and lighting",
+      "Controlled movement that makes the explanation clear"
     ]
   },
   "creator-selfie": {
@@ -664,7 +763,11 @@
         "good": "The speaker can say every point honestly in their own voice.",
         "inputs": "Verified facts and original assets.",
         "output": "Approved original production material.",
-        "handoff": "Take this output into step 2. Verified facts and original assets."
+        "handoff": "Take this output into step 2. Verified facts and original assets.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Film the speaker and one demonstration",
@@ -673,7 +776,8 @@
         "good": "The delivery feels natural, the product is recognizable and the demonstration is genuine.",
         "inputs": "Verified facts and original assets.",
         "output": "Approved original production material.",
-        "handoff": "Take this output into step 3. Verified facts and original assets."
+        "handoff": "Take this output into step 3. Verified facts and original assets.",
+        "toolRefs": []
       },
       {
         "title": "Edit for one thought at a time",
@@ -683,7 +787,11 @@
         "good": "The hook works with captions and the spoken explanation still makes sense without B-roll.",
         "inputs": "Verified facts and original assets.",
         "output": "Approved original production material.",
-        "handoff": "Take this output into step 4. Verified facts and original assets."
+        "handoff": "Take this output into step 4. Verified facts and original assets.",
+        "toolRefs": [
+          "resolve",
+          "capcut"
+        ]
       },
       {
         "title": "Export two original openings",
@@ -692,7 +800,8 @@
         "good": "Two complete original ads, each with a real speaker, readable captions and the same clear action.",
         "inputs": "Verified facts and original assets.",
         "output": "Approved original production material.",
-        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing."
+        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing.",
+        "toolRefs": []
       }
     ],
     "estimate": {
@@ -768,6 +877,12 @@
         "problem": "The prompt gives an unusable result",
         "fix": "Check that every required input was supplied. Ask for one output at a time and compare it with the expected output before continuing."
       }
+    ],
+    "productionTest": null,
+    "stylePriorities": [
+      "Truthful original performance",
+      "A clear demonstration",
+      "Readable captions"
     ]
   },
   "meme-pov": {
@@ -804,7 +919,11 @@
         "good": "The joke or recognition is clear in one sentence and does not need context from the source ad.",
         "inputs": "A real buyer situation and verified product facts.",
         "output": "An original setup and payoff that work without the source joke.",
-        "handoff": "Take this output into step 2. The approved two-beat outline and your own props or character references."
+        "handoff": "Take this output into step 2. The approved two-beat outline and your own props or character references.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Film the two beats",
@@ -813,7 +932,8 @@
         "good": "The situation is understandable with sound off, and the product appears as part of the scene.",
         "inputs": "The approved two-beat outline and your own props or character references.",
         "output": "Two original takes with a clear setup and visible payoff.",
-        "handoff": "Take this output into step 3. The selected footage and exact approved caption text."
+        "handoff": "Take this output into step 3. The selected footage and exact approved caption text.",
+        "toolRefs": []
       },
       {
         "title": "Compose the caption yourself",
@@ -823,7 +943,11 @@
         "good": "A phone viewer can read every word once without pausing.",
         "inputs": "The selected footage and exact approved caption text.",
         "output": "A readable captioned cut with deliberately timed setup and reveal.",
-        "handoff": "Take this output into step 4. The finished cut, claim facts and licensed audio details."
+        "handoff": "Take this output into step 4. The finished cut, claim facts and licensed audio details.",
+        "toolRefs": [
+          "capcut",
+          "canva"
+        ]
       },
       {
         "title": "Review and export",
@@ -832,7 +956,8 @@
         "good": "The piece stands on its own and is clearly a new execution, not a near-copy of the reference.",
         "inputs": "The finished cut, claim facts and licensed audio details.",
         "output": "A checked export that makes sense to a fresh viewer.",
-        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing."
+        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing.",
+        "toolRefs": []
       }
     ],
     "estimate": {
@@ -900,6 +1025,12 @@
         "problem": "The prompt gives an unusable result",
         "fix": "Check that every required input was supplied. Ask for one output at a time and compare it with the expected output before continuing."
       }
+    ],
+    "productionTest": null,
+    "stylePriorities": [
+      "Immediate setup and payoff",
+      "Deliberate caption timing",
+      "An original performance or animation"
     ]
   },
   "stunt": {
@@ -936,7 +1067,11 @@
         "good": "The challenge is easy to explain, safe to repeat and visually linked to the product.",
         "inputs": "Product facts, safe constraints and a genuinely observable result.",
         "output": "A safe original challenge with a question and a truthful payoff.",
-        "handoff": "Take this output into step 2. The approved challenge, props and participant permissions."
+        "handoff": "Take this output into step 2. The approved challenge, props and participant permissions.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Rehearse the complete action",
@@ -945,7 +1080,8 @@
         "good": "The action works reliably and the product stays visible.",
         "inputs": "The approved challenge, props and participant permissions.",
         "output": "A repeatable rehearsal with safety and filming decisions resolved.",
-        "handoff": "Take this output into step 3. The rehearsed action and a coverage plan showing the whole result."
+        "handoff": "Take this output into step 3. The rehearsed action and a coverage plan showing the whole result.",
+        "toolRefs": []
       },
       {
         "title": "Film the question and payoff",
@@ -955,7 +1091,8 @@
         "good": "The viewer understands what happened and sees the payoff without deceptive edits.",
         "inputs": "The rehearsed action and a coverage plan showing the whole result.",
         "output": "Original footage of the question, attempt and actual payoff.",
-        "handoff": "Take this output into step 4. The original footage, verified result and CTA."
+        "handoff": "Take this output into step 4. The original footage, verified result and CTA.",
+        "toolRefs": []
       },
       {
         "title": "Edit down to the curiosity arc",
@@ -964,7 +1101,11 @@
         "good": "The reveal arrives before interest drops and the action leads naturally to the product.",
         "inputs": "The original footage, verified result and CTA.",
         "output": "An honest curiosity-led cut without misleading omissions.",
-        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing."
+        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing.",
+        "toolRefs": [
+          "resolve",
+          "capcut"
+        ]
       }
     ],
     "estimate": {
@@ -1040,6 +1181,12 @@
         "problem": "The prompt gives an unusable result",
         "fix": "Check that every required input was supplied. Ask for one output at a time and compare it with the expected output before continuing."
       }
+    ],
+    "productionTest": null,
+    "stylePriorities": [
+      "A clearly staged question",
+      "An observable, honestly shown result",
+      "Timing that preserves the real action"
     ]
   },
   "before-after": {
@@ -1076,7 +1223,8 @@
         "good": "You have permissioned real evidence and a repeatable matched setup.",
         "inputs": "Evidence, dates and conditions for the actual comparison.",
         "output": "A fair comparison brief with the limits clearly stated.",
-        "handoff": "Take this output into step 2. The comparison brief and a fixed camera/lighting setup."
+        "handoff": "Take this output into step 2. The comparison brief and a fixed camera/lighting setup.",
+        "toolRefs": []
       },
       {
         "title": "Capture matched originals",
@@ -1085,7 +1233,8 @@
         "good": "The difference cannot be explained by lighting, pose, crop, filters or selective measurement.",
         "inputs": "The comparison brief and a fixed camera/lighting setup.",
         "output": "Matched original images or clips with consistent conditions.",
-        "handoff": "Take this output into step 3. The matched originals, accurate labels and any necessary qualifier."
+        "handoff": "Take this output into step 3. The matched originals, accurate labels and any necessary qualifier.",
+        "toolRefs": []
       },
       {
         "title": "Lay out the comparison",
@@ -1095,7 +1244,10 @@
         "good": "The labels are legible on a phone and the visual is no stronger than the evidence.",
         "inputs": "The matched originals, accurate labels and any necessary qualifier.",
         "output": "One comparison layout with equal treatment of both sides.",
-        "handoff": "Take this output into step 4. The full comparison layout and its supporting evidence."
+        "handoff": "Take this output into step 4. The full comparison layout and its supporting evidence.",
+        "toolRefs": [
+          "canva"
+        ]
       },
       {
         "title": "Check the implied claim",
@@ -1104,7 +1256,8 @@
         "good": "The difference and its limitations are understandable without fine print.",
         "inputs": "The full comparison layout and its supporting evidence.",
         "output": "A reviewed export with no unsupported implied result.",
-        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing."
+        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing.",
+        "toolRefs": []
       }
     ],
     "estimate": {
@@ -1172,6 +1325,12 @@
         "problem": "The prompt gives an unusable result",
         "fix": "Check that every required input was supplied. Ask for one output at a time and compare it with the expected output before continuing."
       }
+    ],
+    "productionTest": null,
+    "stylePriorities": [
+      "Matched composition and lighting",
+      "Accurate labels and fair conditions",
+      "A readable, evidence-backed comparison"
     ]
   },
   "offer-graphic": {
@@ -1208,7 +1367,8 @@
         "good": "The offer is exactly what a buyer will find on the destination page.",
         "inputs": "Your live storefront, offer dates, eligibility and terms.",
         "output": "An exact offer brief checked against the destination.",
-        "handoff": "Take this output into step 2. Your own product photo and the offer brief."
+        "handoff": "Take this output into step 2. Your own product photo and the offer brief.",
+        "toolRefs": []
       },
       {
         "title": "Prepare your own product asset",
@@ -1217,7 +1377,8 @@
         "good": "The image represents the actual item and bundle the buyer receives.",
         "inputs": "Your own product photo and the offer brief.",
         "output": "An accurate clean product asset with packaging intact.",
-        "handoff": "Take this output into step 3. The product asset, verified offer, exact terms, brand assets and CTA."
+        "handoff": "Take this output into step 3. The product asset, verified offer, exact terms, brand assets and CTA.",
+        "toolRefs": []
       },
       {
         "title": "Build one clear hierarchy",
@@ -1227,7 +1388,11 @@
         "good": "The offer can be read at thumbnail size, with terms still readable when opened.",
         "inputs": "The product asset, verified offer, exact terms, brand assets and CTA.",
         "output": "One still layout with product, offer, terms and action in clear hierarchy.",
-        "handoff": "Take this output into step 4. The complete layout and live destination page."
+        "handoff": "Take this output into step 4. The complete layout and live destination page.",
+        "toolRefs": [
+          "canva",
+          "figma"
+        ]
       },
       {
         "title": "Check the destination and export",
@@ -1236,7 +1401,11 @@
         "good": "Price, quantity, conditions and CTA agree across ad and destination.",
         "inputs": "The complete layout and live destination page.",
         "output": "A readable still export whose offer matches the destination.",
-        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing."
+        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing.",
+        "toolRefs": [
+          "canva",
+          "figma"
+        ]
       }
     ],
     "estimate": {
@@ -1304,6 +1473,12 @@
         "problem": "The prompt gives an unusable result",
         "fix": "Check that every required input was supplied. Ask for one output at a time and compare it with the expected output before continuing."
       }
+    ],
+    "productionTest": null,
+    "stylePriorities": [
+      "Clear product/offer/action hierarchy",
+      "Exact text and terms",
+      "A readable original layout"
     ]
   },
   "drama-scene": {
@@ -1340,7 +1515,11 @@
         "good": "The conflict is understandable and the product’s role feels plausible rather than magical.",
         "inputs": "One real buyer problem, verified facts and a product role.",
         "output": "An original two-person scene with one clear emotional turn.",
-        "handoff": "Take this output into step 2. The approved scene, consenting performers and location."
+        "handoff": "Take this output into step 2. The approved scene, consenting performers and location.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Plan the coverage",
@@ -1349,7 +1528,8 @@
         "good": "The viewer always knows who is speaking and what they are reacting to.",
         "inputs": "The approved scene, consenting performers and location.",
         "output": "A coverage plan with a master shot, reactions and product insert.",
-        "handoff": "Take this output into step 3. The coverage plan and approved original dialogue."
+        "handoff": "Take this output into step 3. The coverage plan and approved original dialogue.",
+        "toolRefs": []
       },
       {
         "title": "Record original performances",
@@ -1359,7 +1539,8 @@
         "good": "The interaction reads naturally and product facts stay intact across takes.",
         "inputs": "The coverage plan and approved original dialogue.",
         "output": "Original performance takes with clean audio and continuity.",
-        "handoff": "Take this output into step 4. Selected takes, exact CTA and verified claim list."
+        "handoff": "Take this output into step 4. Selected takes, exact CTA and verified claim list.",
+        "toolRefs": []
       },
       {
         "title": "Edit the scene into one turn",
@@ -1368,7 +1549,11 @@
         "good": "The emotional turn and action are clear in one viewing, with no borrowed footage or misleading result.",
         "inputs": "Selected takes, exact CTA and verified claim list.",
         "output": "An edited scene with a clear turn, honest product role and readable end card.",
-        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing."
+        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing.",
+        "toolRefs": [
+          "resolve",
+          "capcut"
+        ]
       }
     ],
     "estimate": {
@@ -1444,6 +1629,12 @@
         "problem": "The prompt gives an unusable result",
         "fix": "Check that every required input was supplied. Ask for one output at a time and compare it with the expected output before continuing."
       }
+    ],
+    "productionTest": null,
+    "stylePriorities": [
+      "Consistent performances and coverage",
+      "One clear emotional turn",
+      "Dialogue and reaction timing"
     ]
   },
   "product-shot": {
@@ -1480,7 +1671,11 @@
         "good": "Each shot shows something real and contributes a distinct useful fact.",
         "inputs": "Verified product facts and the feature to demonstrate.",
         "output": "One approved visual message and a choice of still or video.",
-        "handoff": "Take this output into step 2. The actual product, packaging and consistent neutral lighting."
+        "handoff": "Take this output into step 2. The actual product, packaging and consistent neutral lighting.",
+        "toolRefs": [
+          "chatgpt",
+          "claude"
+        ]
       },
       {
         "title": "Capture accurate references",
@@ -1489,7 +1684,8 @@
         "good": "The label, shape, colour and quantity agree with the product the buyer can purchase.",
         "inputs": "The actual product, packaging and consistent neutral lighting.",
         "output": "Accurate reference photos with proportions and label details intact.",
-        "handoff": "Take this output into step 3. The approved references and one planned movement or still composition."
+        "handoff": "Take this output into step 3. The approved references and one planned movement or still composition.",
+        "toolRefs": []
       },
       {
         "title": "Shoot or animate controlled motion",
@@ -1499,7 +1695,10 @@
         "good": "The product stays consistent frame to frame and the shot works without exaggerated effects.",
         "inputs": "The approved references and one planned movement or still composition.",
         "output": "Selected product visuals without invented features or distorted packaging.",
-        "handoff": "Take this output into step 4. The selected visuals, exact brand text, logo and CTA."
+        "handoff": "Take this output into step 4. The selected visuals, exact brand text, logo and CTA.",
+        "toolRefs": [
+          "kling"
+        ]
       },
       {
         "title": "Compose the message and export",
@@ -1508,7 +1707,12 @@
         "good": "The viewer recognizes the product immediately and knows one honest reason to consider it.",
         "inputs": "The selected visuals, exact brand text, logo and CTA.",
         "output": "A checked hero still or short sequence with readable composited text.",
-        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing."
+        "handoff": "Keep the editable project and source files. Review claims, permissions, audio rights and destination before publishing.",
+        "toolRefs": [
+          "resolve",
+          "capcut",
+          "canva"
+        ]
       }
     ],
     "estimate": {
@@ -1584,6 +1788,12 @@
         "problem": "The prompt gives an unusable result",
         "fix": "Check that every required input was supplied. Ask for one output at a time and compare it with the expected output before continuing."
       }
+    ],
+    "productionTest": null,
+    "stylePriorities": [
+      "Accurate packaging and materials",
+      "Controlled lighting and camera motion",
+      "One visible feature and exact brand text"
     ]
   }
 }

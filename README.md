@@ -59,3 +59,14 @@ Every recipe is labelled **Written guide — not production-tested**. Each produ
 Desktop guides place the reference beside a wider instruction pane. Phone layouts lead with instructions and provide jump links to the reference and back. Previews attach video sources only when visible and playback is allowed; paused/reduced-motion galleries retain posters without requesting every video.
 
 See [redesign verification and screenshots](reports/redesign/verification.md).
+
+## Tool recommendation evidence
+
+`data/tool-evidence.json` stores provider capability summaries, the editorial reason for recommending a tool, limitations, primary-source URLs, documentation-review dates and optional test records. Steps reference these profiles using `toolRefs`; guides store `stylePriorities` and an optional `productionTest`. The homepage explains the evidence levels; the guide and each applicable step expose the linked rationale. Full-guide copies/exports include the evidence. Individual prompt copies delimit recommendation notes and source credit from the actual generation prompt.
+
+- **Documented:** the linked source supports the capability; this does not establish output quality for the style.
+- **Tested by us:** a tool test must have a date, model/version, matching style ID, method and result URL. A test of another style does not promote the current recommendation.
+- **Production-tested:** a guide must record a completed-ad result URL, date, tools/versions, actual USD spend, hands-on minutes and lessons. A complete record reveals the production evidence link in the guide.
+- **Suggested · verify first:** the exact recommendation/model is not substantiated. Hedra Character-3 remains in this category; related Avatar documentation is not proof of Character-3 availability or singing quality.
+
+No provider-output tests or completed productions are currently recorded. Manual camera/interview/review steps and unnamed alternatives remain editorial advice. Do not populate test records from browser/protocol tests. Source evidence about Larine ad delivery remains separate from this tool evidence. See [tool-evidence verification](reports/tool-evidence/verification.md).
