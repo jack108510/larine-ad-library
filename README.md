@@ -38,7 +38,7 @@ Checks cover seed integrity, the wall-first homepage, legacy URLs, autoplay/paus
 
 ## Find strategy and similar brands
 
-The home page includes two browser-only discovery tools. The ad strategy matcher ranks published ads by shared terms across their editorial audience, problem, offer, hook, angle and style notes. The company matcher asks for a website URL and a short business description, then ranks the 25 brands already represented in the library against its curated brand profiles and ad notes. It does not crawl the submitted website, call an AI service, send the form data or save it. These are keyword matches for exploration, not semantic analysis or evidence that a brand is successful. Both tools link into the credited reference guides.
+The home page includes two browser-only discovery tools. The ad strategy matcher ranks published ads by shared terms across their editorial audience, problem, offer, hook, angle and style notes. The company matcher accepts a company name or website link. It searches the 25 brands represented in the library, opens that company’s credited ads when found, and shows related brands based on business-profile overlap. Unknown names can only match words present in library data. It does not crawl websites, call an AI service, send the query or save it. These are editorial keyword matches, not semantic analysis or evidence that a brand is successful. Both tools link into the credited reference guides.
 
 ## Add a source or a style
 
