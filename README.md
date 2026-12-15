@@ -36,6 +36,10 @@ The tests start their own local HTTP server and run Chrome with Playwright. Goog
 
 Checks cover seed integrity, the wall-first homepage, legacy URLs, autoplay/pause/reduced motion, persistent poster fallback under blocked video playback, modal focus/Escape/deep links/prev-next, video controls, safe live substitution, source credit on copies and exports, and layouts at 1440, 768, 390 and 320 pixels.
 
+## Find strategy and similar brands
+
+The home page includes two browser-only discovery tools. The ad strategy matcher ranks published ads by shared terms across their editorial audience, problem, offer, hook, angle and style notes. The company matcher asks for a website URL and a short business description, then ranks the 25 brands already represented in the library against its curated brand profiles and ad notes. It does not crawl the submitted website, call an AI service, send the form data or save it. These are keyword matches for exploration, not semantic analysis or evidence that a brand is successful. Both tools link into the credited reference guides.
+
 ## Add a source or a style
 
 Add an entry to `data/ads.json` using an existing entry's schema and point `styleId` to a guide in `data/recipes.json`. Classify `contentType` and explicitly set `publication.status` to `published` after review. Influencer-led ads use `contentType: "influencer-led"` and remain hidden. App walkthroughs are eligible, including software walkthroughs; a creator credit alone never disqualifies an entry. Missing publication/classification stays unpublished. Include the actual brand, Page, creator where known, original source link, evidence read date, copies only when explicitly observed (otherwise `null`), and the stated start date. Never infer sales or ROAS from delivery signals. An unknown creator is omitted, not invented. No markup edit is needed for a new brand or style. For new entries include audience, problem, offer, buying motivation, hook, evidence shown, CTA, destination, adaptation and inspection scope under `strategy`. Keep source observations separate from editorial interpretations.
