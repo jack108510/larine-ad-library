@@ -6,14 +6,14 @@ The product is the reference ad’s **style and vibe**, applied to completely di
 
 A Wildrose Automations library. The existing layout, typography and orange/black/white palette are preserved; the rose mark is the official asset from wildroseautomations.ca.
 
-A buildless static gallery with 69 visually selected references: cartoons, animation, product/app demos and designed graphics, with no realistic-looking people. Formal proof of AI generation is not required. Original generation tools remain unknown unless sourced. Excluded entries and assets remain archived; the shared visual-review gate controls gallery, detail and customization access.
+A buildless static gallery with 71 visually selected references: cartoons, animation, product/app demos and designed graphics, with no realistic-looking people. Formal proof of AI generation is not required. Original generation tools remain unknown unless sourced. Excluded entries and assets remain archived; the shared visual-review gate controls gallery, detail and customization access.
 
 - `index.html` and `formula.html`: the same reference wall, with all published ads interleaved by brand and deep-linked detail guides. The introduction, lead-guide shelf and filter bar have been removed.
 - `customize.html?ad=<slug>`: live recipe customization with highlighted substitutions, copying and text export.
 - `data/ads.json`: source credits, dated evidence, media, slugs, style assignments, reference framing and per-ad `strategy` matching fields.
 - `data/brands.json`: sourced business profiles and editorial matching context for the new brands.
 - `data/research/`: candidate campaigns and Meta curation records; research candidates are not automatically public entries.
-- `data/style-blueprints.json`: 69 per-reference style/vibe guides, prompts, four-step instructions and fidelity checks. This is the primary editorial product.
+- `data/style-blueprints.json`: 71 per-reference style/vibe guides, prompts, four-step instructions and fidelity checks. This is the primary editorial product.
 - `data/recipes.json`: 13 stored optional general production guides, with active public styles determined by the entries. Comic/cartoon (optional musical adaptation), Confession story and 3D animation each have 8 distinct production steps.
 - `assets/app.js` and `assets/app.css`: shared static behavior and presentation. No API keys, account, build or paid generation service is used by the site.
 
@@ -88,8 +88,12 @@ The owner’s clarification supersedes the earlier provenance-only restriction. 
 
 ## Reviewed style expansion — December 14, 2026
 
-The latest batch adds 31 full-still references across nine new brands, plus a specific style guide for every public reference. One previously included drawing-hand reference was excluded after closer review. Totals: 69 references, 25 brands, 65 images and four videos. Detail views lead with style/vibe, composition, palette, rendering, lighting, typography, texture, an original-content prompt, four build steps and three checks. Source messaging and general tools sit in optional collapsed sections. Production tools of the original advertiser are unknown; guides are not production-tested.
+The latest batch adds 31 full-still references across nine new brands, plus a specific style guide for every public reference. One previously included drawing-hand reference was excluded after closer review. Totals after the Dec 15 video addition: 71 references, 25 brands, 65 images and six videos. Detail views lead with style/vibe, composition, palette, rendering, lighting, typography, texture, an original-content prompt, four build steps and three checks. Source messaging and general tools sit in optional collapsed sections. Production tools of the original advertiser are unknown; guides are not production-tested.
 
 For a future reviewed batch, use `python3 scripts/import-style-batch.py --help`. The importer requires Python with Pillow and `--reviewed` after inspecting full stills under AGENTS.md. It validates source IDs, dates, credits, local assets, duplicate pixels and complete style fields before updating the static JSON files. These maintenance requirements are not needed to view the site.
 
 See [expansion checks and local screenshots](reports/style-expansion-2/verification.md).
+
+## Added CGI video references — December 15, 2026
+
+Two six-second Old Spice videos were added from the existing Meta research capture: a toy-like holiday character reveal and a tropical CGI product tableau. Both were sampled every 0.5 seconds across their complete timelines (12 frames each); neither contains realistic-looking people. The source card was read Dec 14; visual review was completed Dec 15. Copy counts and generative-AI provenance remain unverified. The references are credited and have distinct original-content style guides. Contact sheets and notes: [video expansion report](reports/video-expansion-2026-12-15/README.md). The new local videos total about 0.5 MB.

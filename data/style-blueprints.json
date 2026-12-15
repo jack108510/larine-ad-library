@@ -1895,5 +1895,61 @@
       "White headline has a readable area within the dense pattern.",
       "Silhouette and internal map are original and nonrealistic; no people or borrowed anatomy asset."
     ]
+  },
+  "1496997958950799": {
+    "title": "Toy-like holiday character reveal",
+    "mood": "Playful, festive and deliberately toy-like, with a quick visual joke before a clean product close.",
+    "composition": "Vertical 9:16. Begin with a centered pair of products framed by dense evergreen branches and a short headline near the top. Reveal a small mascot close to camera, then cut through a brief motion blur into a tidy retail end card with the product group centered.",
+    "palette": [
+      "deep evergreen",
+      "warm cream",
+      "cranberry red",
+      "pinecone brown",
+      "soft gold"
+    ],
+    "rendering": "Smooth CGI packaging with glossy labels and a small, rounded 3D mascot. Keep the character clearly fictional and toy-like; avoid human-realistic skin, faces or anatomy.",
+    "lighting": "Soft winter-green ambient fill, warm highlights on the package, and a gentle key light on the mascot. The final card is bright and evenly lit.",
+    "typography": "Heavy uppercase sans-serif headline at the top; short stacked words over the mascot for the joke; finish with compact offer and action text. Keep lettering separate from generated imagery so it stays crisp.",
+    "texture": "Layered fir needles, small pinecones and a lightly reflective package surface; smooth molded character materials; clean red end-card blocks.",
+    "prompt": "Create a completely original 6-second vertical CGI product ad for {{product}}. Use a playful seasonal retail mood, a centered hero package against rich evergreen branches, and one original toy-like mascot with clearly non-realistic proportions. Build a fast visual reveal, then finish on a clean product end card. Use new characters, package design, typography and wording. Do not borrow another brand\u2019s mascot, copy, package art, music or claims. Headline idea: {{problem}}. End-card message: {{promise}}. Action: {{cta}}.",
+    "steps": [
+      "Sketch a vertical opening frame with the product group centered, evergreen framing at the edges, and an empty band above for a short headline.",
+      "Design an original toy-like mascot in a simple 3D turntable sheet. Keep the face and proportions obviously stylized; match its colors to your own package.",
+      "Animate a short sequence: hold on the package tableau, reveal the mascot with one clear gesture, then use a brief camera push or blur cut to the end card. Let the product remain readable.",
+      "Composite the exact headline, one short supporting line and CTA as crisp type over a bright final card. Keep all copy and product claims original and verified."
+    ],
+    "checks": [
+      "The mascot is original and unmistakably stylized rather than human-realistic.",
+      "The product package is visible before and after the character beat.",
+      "Headline and CTA remain legible on a phone; no source-brand words, mascot, package art or claims are reused."
+    ]
+  },
+  "29494624786856328": {
+    "title": "Tropical CGI product tableau",
+    "mood": "Calm, playful and escapist, with a miniature destination built around a single product.",
+    "composition": "Vertical 9:16 with a large product package centered in the foreground. Build a miniature beach horizon behind it: low sun, palm fronds, sand, water and a few small props near the base. Hold the composition while small elements move and the headline changes.",
+    "palette": [
+      "sea-glass teal",
+      "sunset peach",
+      "warm sand",
+      "palm green",
+      "coral pink"
+    ],
+    "rendering": "Stylized CGI set with a clean hero package, soft miniature props and simple looping environmental motion. Keep the scene designed and artificial; no people or photographic travel footage.",
+    "lighting": "Low sunset key light with warm reflections on the package and a cool teal fill in the sky. Use soft shadows so small props read against the sand.",
+    "typography": "Large rounded display lettering centered across the upper third. Use a contrasting outline or shadow for separation. Reveal one short line at a time and reserve a solid button area at the bottom for the CTA.",
+    "texture": "Fine sand, smooth water, simplified palm leaves, glossy packaging and soft gradients in the sky. Keep visual texture restrained so the product and headline lead.",
+    "prompt": "Create a completely original 6-second vertical CGI product tableau for {{product}}. Place the product large and centered in a miniature world that expresses {{promise}}. Use a pastel sunset sky, a simple designed horizon, a few small props and restrained looping motion. Let one bold original headline appear in two short beats, then add a clear CTA: {{cta}}. Use your own package, scene design and copy. Do not recreate another brand\u2019s package, exact landscape, wording, typography lockup or claims.",
+    "steps": [
+      "Choose one feeling or use occasion your product can honestly suggest. Build a miniature setting around that mood using a simple horizon, foreground surface and three or fewer recognizable props.",
+      "Create a centered product hero render with readable original packaging. Separate the product from the background with soft rim light and a gentle contact shadow.",
+      "Animate only a few background elements\u2014a small wave, drifting prop or palm movement\u2014while holding the camera nearly still. Reveal a short headline in two timed stages.",
+      "Finish with a compact CTA at the bottom and a clean product view. Set the exact type in an editor and verify the copy and any product claims before export."
+    ],
+    "checks": [
+      "The product remains the largest, clearest object throughout.",
+      "The miniature environment supports the product mood without turning into a travel scene or adding people.",
+      "Two short text beats are readable on a phone and use entirely original wording."
+    ]
   }
 }

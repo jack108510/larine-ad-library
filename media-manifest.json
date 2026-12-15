@@ -1,7 +1,7 @@
 {
   "brand": "Larine (Larineco)",
   "created": "2026-12-12",
-  "count": 25,
+  "count": 27,
   "mac_video_command": "yt-dlp -f 'best[height<=720]/best' --merge-output-format mp4 --write-thumbnail --convert-thumbnails jpg -o 'videos/<id>.%(ext)s' -o 'thumbnail:posters/<id>.%(ext)s' '<ad_library_url>'",
   "notes": [
     "Videos over 100 MB cannot be pushed to GitHub; keep 720p or lower.",
@@ -160,8 +160,9 @@
       "poster_url": null,
       "target": "videos/1118753404269078.mp4",
       "poster_target": "posters/1118753404269078.jpg",
-      "status": "unavailable",
-      "note": "Public media could not be resolved on 2026-12-13; the original Meta ad link remains available."
+      "status": "available",
+      "note": "Playable local video; ad remains excluded because realistic-looking people appear in its timeline. Original Meta ad linked.",
+      "bytes": 19261321
     },
     {
       "id": "1180226684955046",
@@ -172,8 +173,9 @@
       "poster_url": null,
       "target": "videos/1180226684955046.mp4",
       "poster_target": "posters/1180226684955046.jpg",
-      "status": "unavailable",
-      "note": "Public media could not be resolved on 2026-12-13; the original Meta ad link remains available."
+      "status": "available",
+      "note": "Playable local video; timeline approved as stylized animation. Original Meta ad linked.",
+      "bytes": 32917314
     },
     {
       "id": "4595100574097538",
@@ -315,11 +317,37 @@
       "status": "available",
       "note": "Image downloaded from this exact ad\u2019s public Meta dialog; original ad linked and credited.",
       "bytes": 56606
+    },
+    {
+      "id": "1496997958950799",
+      "type": "video",
+      "length": "0:06",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1496997958950799",
+      "media_url": null,
+      "poster_url": null,
+      "target": "videos/1496997958950799.mp4",
+      "poster_target": "posters/1496997958950799.jpg",
+      "status": "available",
+      "note": "Playable local 6-second video; timeline reviewed and original Meta ad credited.",
+      "bytes": 320092
+    },
+    {
+      "id": "29494624786856328",
+      "type": "video",
+      "length": "0:06",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=29494624786856328",
+      "media_url": null,
+      "poster_url": null,
+      "target": "videos/29494624786856328.mp4",
+      "poster_target": "posters/29494624786856328.jpg",
+      "status": "available",
+      "note": "Playable local 6-second video; timeline reviewed and original Meta ad credited.",
+      "bytes": 183172
     }
   ],
-  "updated": "2026-12-13T21:37:40.969924+00:00",
+  "updated": "2026-12-15T22:46:59.976640+00:00",
   "available": {
-    "videos": 15,
+    "videos": 19,
     "images": 7
   }
 }

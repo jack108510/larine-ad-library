@@ -534,10 +534,11 @@
       "readDate": "2026-12-12",
       "source": "https://www.facebook.com/ads/library/?id=1118753404269078",
       "media": {
-        "width": 360,
-        "height": 640,
         "src": "videos/1118753404269078.mp4",
-        "poster": "posters/1118753404269078.jpg"
+        "poster": "posters/1118753404269078.jpg",
+        "width": 720,
+        "height": 1280,
+        "duration": 180.114331
       },
       "reference": {
         "product": "Larine remineralizing gum",
@@ -581,10 +582,11 @@
       "readDate": "2026-12-12",
       "source": "https://www.facebook.com/ads/library/?id=1180226684955046",
       "media": {
-        "width": 360,
-        "height": 640,
         "src": "videos/1180226684955046.mp4",
-        "poster": "posters/1180226684955046.jpg"
+        "poster": "posters/1180226684955046.jpg",
+        "width": 716,
+        "height": 1276,
+        "duration": 252.585375
       },
       "reference": {
         "product": "Larine remineralizing gum",
@@ -6079,6 +6081,130 @@
         "performanceVerified": false
       },
       "collectionBatch": "style-expansion-2"
+    },
+    {
+      "id": "1496997958950799",
+      "slug": "old-spice-1496997958950799",
+      "styleId": "3d-animation",
+      "observedStyle": "Toy-like holiday character reveal",
+      "brand": "Old Spice",
+      "page": "Old Spice",
+      "angle": "Seasonal scent",
+      "format": "Video",
+      "start": "2026-12-01",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=1496997958950799",
+      "media": {
+        "src": "videos/1496997958950799.mp4",
+        "poster": "posters/1496997958950799.jpg",
+        "width": 360,
+        "height": 640,
+        "duration": 6.016
+      },
+      "reference": {
+        "product": "Your seasonal product",
+        "buyer": "Your intended shopper",
+        "problem": "A familiar category needs a fresh seasonal expression",
+        "tried": "Their current routine or product",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "animation",
+      "publication": {
+        "status": "published",
+        "reason": "Short CGI product ad with a clearly stylized toy-like character; no realistic-looking people in the inspected timeline samples."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "animation",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-15",
+        "scope": "Video sampled every 0.5 seconds across the full 6.016-second duration (12 frames).",
+        "notes": "A toy-like 3D nutcracker mascot appears with product packaging, followed by an illustrated retail end card. No realistic-looking people appear in the inspected timeline samples."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "strategy": {
+        "audience": "People considering a seasonal personal-care purchase",
+        "problem": "A familiar everyday item can feel ordinary during a seasonal shopping moment",
+        "offer": "Seasonal grooming products presented through a playful character-led concept",
+        "buyingMotivation": "Novelty, giftability and a memorable seasonal identity",
+        "hook": "Opens on evergreen product packaging, then introduces a toy-like character as the visual punchline.",
+        "proofShown": "Packaging and character establish the seasonal concept; product efficacy is not demonstrated.",
+        "CTA": "Shop the seasonal product",
+        "adaptation": "Use an original mascot, product and message. Transfer the short character reveal and festive CGI treatment only; do not reuse the source character, copy, package design or claims.",
+        "inspection": "Editorial strategy interpretation. Visual timeline reviewed at 0.5-second intervals on Dec 15, 2026."
+      }
+    },
+    {
+      "id": "29494624786856328",
+      "slug": "old-spice-29494624786856328",
+      "styleId": "product-shot",
+      "observedStyle": "Tropical CGI product tableau",
+      "brand": "Old Spice",
+      "page": "Old Spice",
+      "angle": "Tropical scent",
+      "format": "Video",
+      "start": "2026-12-01",
+      "copies": null,
+      "readDate": "2026-12-14",
+      "source": "https://www.facebook.com/ads/library/?id=29494624786856328",
+      "media": {
+        "src": "videos/29494624786856328.mp4",
+        "poster": "posters/29494624786856328.jpg",
+        "width": 360,
+        "height": 450,
+        "duration": 6.059
+      },
+      "reference": {
+        "product": "Your product",
+        "buyer": "Your intended shopper",
+        "problem": "Your customer\u2019s need or occasion",
+        "tried": "Their current alternative",
+        "promise": "A benefit you can substantiate",
+        "cta": "Your next action"
+      },
+      "contentType": "animation",
+      "publication": {
+        "status": "published",
+        "reason": "Stylized CGI product tableau with animated beach details and type; no realistic-looking people in the inspected timeline samples."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "animation",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-15",
+        "scope": "Video sampled every 0.5 seconds across the full 6.059-second duration (12 frames).",
+        "notes": "The product sits in a miniature tropical sunset scene with small animated props and changing text. No people appear in the inspected timeline samples."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "strategy": {
+        "audience": "People choosing a body-care product by scent preference",
+        "problem": "The buyer wants a sensory identity that feels distinct from an everyday routine",
+        "offer": "A tropical-scent personal-care product presented as an escapist mini-world",
+        "buyingMotivation": "Scent preference and an evocative visual mood",
+        "hook": "A large centered product package anchors a tiny beach tableau; oversized type changes the interpretation of the scene.",
+        "proofShown": "Product packaging and a stylized setting communicate the scent concept; duration-of-freshness is not visually demonstrated.",
+        "CTA": "Shop the product",
+        "adaptation": "Stage your own product in a small designed world that suggests its mood. Use original copy, art direction and substantiated claims; do not reuse the source package, wording or scene assets.",
+        "inspection": "Editorial strategy interpretation. Visual timeline reviewed at 0.5-second intervals on Dec 15, 2026."
+      }
     }
   ],
   "latestReadDate": "2026-12-14",
