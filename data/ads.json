@@ -10678,6 +10678,1833 @@
         "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
         "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
       }
+    },
+    {
+      "id": "1122662750234289",
+      "slug": "rippling-1122662750234289",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Customer quote on violet gradient",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Customer quote on violet gradient",
+      "format": "Image",
+      "start": "2026-10-09",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1122662750234289",
+      "media": {
+        "src": "images/batch4-1122662750234289.jpg",
+        "poster": "images/batch4-1122662750234289.jpg",
+        "width": 666,
+        "height": 833
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: violet-plum gradient, quote 'I've gone from a week's worth of work to 10 minutes...', attributed to a CTO, co-branded wordmarks. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "A specific time saving in a customer\u2019s own words is more believable than a claim.",
+        "proofShown": "A named customer quote about time saved.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "984257767597389",
+      "slug": "rippling-984257767597389",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Black field with glowing earbuds",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Black field with glowing earbuds",
+      "format": "Image",
+      "start": "2026-04-08",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=984257767597389",
+      "media": {
+        "src": "images/batch4-984257767597389.jpg",
+        "poster": "images/batch4-984257767597389.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall black frame, amber headline 'Rippling customer?', amber 'Learn more' button, large AirPods Pro photo. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "Asking \"already a customer?\" targets an upsell audience precisely.",
+        "proofShown": "The gift product is shown; terms in fine print.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1611318263307041",
+      "slug": "rippling-1611318263307041",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Sunny letter with sticker gifts",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Sunny letter with sticker gifts",
+      "format": "Image",
+      "start": "2026-05-26",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1611318263307041",
+      "media": {
+        "src": "images/batch4-1611318263307041.jpg",
+        "poster": "images/batch4-1611318263307041.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Book a demo"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: amber tall frame, 'Hey HR!' wave, letter offering a $150 gift card after a demo, sticker leggings and sneakers. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "A personal note addressed to a job title (\"Hey HR!\") feels like a message, not an ad.",
+        "proofShown": "A gift offer described in a letter; terms in fine print.",
+        "CTA": "Book a demo",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1589898469470295",
+      "slug": "rippling-1589898469470295",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Tilted gift cards over gradient corner",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Tilted gift cards over gradient corner",
+      "format": "Image",
+      "start": "2026-08-17",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1589898469470295",
+      "media": {
+        "src": "images/batch4-1589898469470295.jpg",
+        "poster": "images/batch4-1589898469470295.jpg",
+        "width": 666,
+        "height": 666
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white square, plum headline 'Rippling Customer?', offer copy with bold '$150 Lululemon or Nike gift card', orange and red gift cards, halftone gradient. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "Mixing bold value words into the sentence lets the offer be skimmed.",
+        "proofShown": "Two gift card options are shown; terms in fine print.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2859975357718332",
+      "slug": "rippling-2859975357718332",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Cost-saving quote on violet gradient",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Cost-saving quote on violet gradient",
+      "format": "Image",
+      "start": "2026-10-09",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2859975357718332",
+      "media": {
+        "src": "images/batch4-2859975357718332.jpg",
+        "poster": "images/batch4-2859975357718332.jpg",
+        "width": 666,
+        "height": 833
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: violet gradient, quote 'What we pay for Rippling IT annually, we spent monthly on other IT tools...', attributed to a CIO. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "A before-and-after cost comparison in a buyer\u2019s words makes savings concrete.",
+        "proofShown": "A named customer quote on cost savings.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "826887043813068",
+      "slug": "rippling-826887043813068",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Report cover with table of contents",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Report cover with table of contents",
+      "format": "Image",
+      "start": "2026-05-11",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=826887043813068",
+      "media": {
+        "src": "images/batch4-826887043813068.jpg",
+        "poster": "images/batch4-826887043813068.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Download"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall blush-to-plum frame, headline 'The ChatGPT prompts OpenAI's accounting team actually uses', amber Download button, plum table of contents. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "Showing the contents proves the guide is substantial before the click.",
+        "proofShown": "A contents list of the guide.",
+        "CTA": "Download",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1488778883112073",
+      "slug": "rippling-1488778883112073",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Framed gift card on coral glow",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Framed gift card on coral glow",
+      "format": "Image",
+      "start": "2026-11-12",
+      "copies": 9,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1488778883112073",
+      "media": {
+        "src": "images/batch4-1488778883112073.jpg",
+        "poster": "images/batch4-1488778883112073.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Book a demo"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall coral gradient, Starbucks gift card in a frosted frame, headline 'Demo Rippling Spend. Get a $100 Starbucks gift card.', amber 'Take a demo' button. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "A familiar everyday gift makes a demo feel worth the time.",
+        "proofShown": "A gift card is shown; terms in fine print.",
+        "CTA": "Book a demo",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2623124988158236",
+      "slug": "rippling-2623124988158236",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Plum template giveaway with fanned pages",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Plum template giveaway with fanned pages",
+      "format": "Image",
+      "start": "2026-08-20",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2623124988158236",
+      "media": {
+        "src": "images/batch4-2623124988158236.jpg",
+        "poster": "images/batch4-2623124988158236.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Download"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall plum frame, headline 'Steal our 30-60-90 day plan template', amber Download, three fanned onboarding template pages. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "\"Steal our template\" frames a free resource as insider advantage.",
+        "proofShown": "Template pages are shown.",
+        "CTA": "Download",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "4375116966076547",
+      "slug": "rippling-4375116966076547",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Cream field with tilted guide cover",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Cream field with tilted guide cover",
+      "format": "Image",
+      "start": "2026-08-20",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=4375116966076547",
+      "media": {
+        "src": "images/batch4-4375116966076547.jpg",
+        "poster": "images/batch4-4375116966076547.jpg",
+        "width": 666,
+        "height": 666
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Download"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: cream square, headline 'Bookmark these termination scripts', amber Download, tilted plum guide cover '3 Termination Scripts & Expert Guidance'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "Offering scripts for a hard conversation meets an urgent, private need.",
+        "proofShown": "A guide cover is shown.",
+        "CTA": "Download",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1642274313956670",
+      "slug": "rippling-1642274313956670",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Coral glow with framed earbuds",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Coral glow with framed earbuds",
+      "format": "Image",
+      "start": "2026-10-29",
+      "copies": 3,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1642274313956670",
+      "media": {
+        "src": "images/batch4-1642274313956670.jpg",
+        "poster": "images/batch4-1642274313956670.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Book a demo"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall coral gradient, headline 'Effortless HR and payroll. Demo to get free AirPods.', AirPods in a frosted panel. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "Pairing the product benefit and the gift in two short sentences keeps the ask simple.",
+        "proofShown": "The gift product is shown.",
+        "CTA": "Book a demo",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1247170407361590",
+      "slug": "rippling-1247170407361590",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Stone field with prompt playbook pages",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Stone field with prompt playbook pages",
+      "format": "Image",
+      "start": "2026-07-01",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1247170407361590",
+      "media": {
+        "src": "images/batch4-1247170407361590.jpg",
+        "poster": "images/batch4-1247170407361590.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Download"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: stone tall frame, headline 'Steal our AI prompts', amber 'Download the prompt playbook', fanned 'The AI Prompt Playbook' pages. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "A specific number of ready prompts sells instant usefulness.",
+        "proofShown": "Playbook pages are shown.",
+        "CTA": "Download",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1673064441158122",
+      "slug": "rippling-1673064441158122",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Gaming gift card on coral glow",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Gaming gift card on coral glow",
+      "format": "Image",
+      "start": "2026-11-19",
+      "copies": 3,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1673064441158122",
+      "media": {
+        "src": "images/batch4-1673064441158122.jpg",
+        "poster": "images/batch4-1673064441158122.jpg",
+        "width": 666,
+        "height": 666
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Book a demo"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: coral square, PlayStation $100 gift card in a frosted panel, headline 'Some things are worth the wait. IT automation isn't one.', amber 'Take a demo'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "A twisted saying (\"some things are worth the wait\") makes waiting the enemy.",
+        "proofShown": "A gift card offer; terms in fine print.",
+        "CTA": "Book a demo",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1682076630167512",
+      "slug": "rippling-1682076630167512",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Checklist cover with page spread",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Checklist cover with page spread",
+      "format": "Image",
+      "start": "2026-10-06",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1682076630167512",
+      "media": {
+        "src": "images/batch4-1682076630167512.jpg",
+        "poster": "images/batch4-1682076630167512.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Download"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: stone tall frame, headline 'An HR advisor's full compliance checklist', amber 'Download now', plum 'Compliance Checklist' cover with gavel illustration and pages. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "\"Borrow an expert\u2019s checklist\" removes the fear of missing a rule.",
+        "proofShown": "Guide pages are shown.",
+        "CTA": "Download",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1416410510646638",
+      "slug": "rippling-1416410510646638",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Letter with badge of gift logos",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Letter with badge of gift logos",
+      "format": "Image",
+      "start": "2026-11-05",
+      "copies": 16,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1416410510646638",
+      "media": {
+        "src": "images/batch4-1416410510646638.jpg",
+        "poster": "images/batch4-1416410510646638.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Book a demo"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall white frame, plum 'Hey there!', letter offering a $150 Amazon or DoorDash gift card, wavy badge with both logos, warm halftone bloom. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "A plain-spoken thank-you note makes the demo ask feel human.",
+        "proofShown": "Gift options are shown; terms in fine print.",
+        "CTA": "Book a demo",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1384154960468051",
+      "slug": "lemonade-1384154960468051",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Twist headline with pink underline",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Twist headline with pink underline",
+      "format": "Image",
+      "start": "2026-10-19",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1384154960468051",
+      "media": {
+        "src": "images/batch4-1384154960468051.jpg",
+        "poster": "images/batch4-1384154960468051.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white tall frame, 'We will charge you more for car insurance', pink underlined 'more', script 'If you're a bad driver.'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "A headline that seems to say the opposite of a sales pitch stops the scroll.",
+        "proofShown": "The flip line names who the claim is really about.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1892444661919255",
+      "slug": "lemonade-1892444661919255",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Warning icon with fake consent choices",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Warning icon with fake consent choices",
+      "format": "Image",
+      "start": "2026-11-03",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1892444661919255",
+      "media": {
+        "src": "images/batch4-1892444661919255.jpg",
+        "poster": "images/batch4-1892444661919255.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white tall frame, pink warning triangle, renters-insurance risk statement, radio options 'Sounds good' and 'No, that's insane!'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "Fake form choices make the reader answer in their head.",
+        "proofShown": "The statement names the risk in plain words.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1011400145304112",
+      "slug": "lemonade-1011400145304112",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Thumbs-up cartoon under a fairness question",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Thumbs-up cartoon under a fairness question",
+      "format": "Image",
+      "start": "2026-10-19",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1011400145304112",
+      "media": {
+        "src": "images/batch4-1011400145304112.jpg",
+        "poster": "images/batch4-1011400145304112.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white tall frame, 'Good drivers paying the same as bad drivers?', pink 'Make it make sense.', grey cartoon man with two thumbs up. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "Framing the offer as fairness makes good customers feel seen.",
+        "proofShown": "A one-line promise answers the question.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "4411764109041362",
+      "slug": "lemonade-4411764109041362",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Condensed italic PSA-style headline",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Condensed italic PSA-style headline",
+      "format": "Image",
+      "start": "2026-11-03",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=4411764109041362",
+      "media": {
+        "src": "images/batch4-4411764109041362.jpg",
+        "poster": "images/batch4-4411764109041362.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white tall frame, condensed italic 'IF YOU OR SOMEONE YOU KNOW IS BEING FORCED TO GET RENTERS INSURANCE...'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "Parodying a PSA opener makes a dull product feel like a joke worth finishing.",
+        "proofShown": "The ellipsis invites the reader to open the ad.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1531972152200885",
+      "slug": "lemonade-1531972152200885",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Handwritten message on a parked car",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Handwritten message on a parked car",
+      "format": "Image",
+      "start": "2026-11-18",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1531972152200885",
+      "media": {
+        "src": "images/batch4-1531972152200885.jpg",
+        "poster": "images/batch4-1531972152200885.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white sedan on cracked street, marker scrawl 'don't give up! good car insurance exists' on door, house and trees behind. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "A handwritten note on a real object feels found rather than advertised.",
+        "proofShown": "The message carries the whole pitch in three short lines.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2109016196716613",
+      "slug": "lemonade-2109016196716613",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Tilted condensed headline with emoji aside",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Tilted condensed headline with emoji aside",
+      "format": "Image",
+      "start": "2026-07-02",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2109016196716613",
+      "media": {
+        "src": "images/batch4-2109016196716613.jpg",
+        "poster": "images/batch4-2109016196716613.jpg",
+        "width": 666,
+        "height": 833
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white frame, tilted 'DON'T OVERPAY FOR YOUR TEEN DRIVER WHO BARELY DRIVES YOUR CAR.', pink 'YOUR', '(and barely leaves their room)' with eye-roll emoji. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "Naming a specific audience and their in-joke makes the ad feel written for them.",
+        "proofShown": "The headline names the exact situation the product fixes.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1543362990758694",
+      "slug": "lemonade-1543362990758694",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Line-art keys on a wall hook",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Line-art keys on a wall hook",
+      "format": "Image",
+      "start": "2026-07-02",
+      "copies": 3,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1543362990758694",
+      "media": {
+        "src": "images/batch4-1543362990758694.jpg",
+        "poster": "images/batch4-1543362990758694.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white tall frame, 'Why pay so much for insurance on a car you barely drive?', line-art keys on hook, pink 'We wondered the same thing.' with arrow. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "An unused object says \"you barely drive\" without a word.",
+        "proofShown": "The aside agrees with the reader before the pitch.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1120139747460538",
+      "slug": "lemonade-1120139747460538",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Line-art dusty car at a parking sign",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Line-art dusty car at a parking sign",
+      "format": "Image",
+      "start": "2026-11-18",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1120139747460538",
+      "media": {
+        "src": "images/batch4-1120139747460538.jpg",
+        "poster": "images/batch4-1120139747460538.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white tall frame, 'Does your car collect more dust than miles?', line-art parked car by P sign, 'Pay less!' and smiley in dust. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "A hidden detail in the illustration rewards a second look.",
+        "proofShown": "The question names the low-mileage driver directly.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1857891425527444",
+      "slug": "lemonade-1857891425527444",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Stat headline over a lounging cat",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Stat headline over a lounging cat",
+      "format": "Image",
+      "start": "2026-12-02",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1857891425527444",
+      "media": {
+        "src": "images/batch4-1857891425527444.jpg",
+        "poster": "images/batch4-1857891425527444.jpg",
+        "width": 666,
+        "height": 666
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, cat lounging in cardboard box, pink 'DID YOU KNOW?' sticker, 'An emergency vet visit costs $100-$300'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "A relaxed pet next to a scary cost creates the contrast that sells cover.",
+        "proofShown": "A specific cost range with a short caveat.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1769483874173312",
+      "slug": "lemonade-1769483874173312",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Meme format with a push notification",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Meme format with a push notification",
+      "format": "Image",
+      "start": "2026-10-19",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1769483874173312",
+      "media": {
+        "src": "images/batch4-1769483874173312.jpg",
+        "poster": "images/batch4-1769483874173312.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white tall frame, 'No one:' / 'Us if we detect a crash:', notification card 'We've told EVERYONE! Not your mom tho.'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "A familiar meme format makes a safety feature feel light.",
+        "proofShown": "The notification shows the feature in action.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "985487560958351",
+      "slug": "lemonade-985487560958351",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Line-art dog rear with a quote",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Line-art dog rear with a quote",
+      "format": "Image",
+      "start": "2026-12-02",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=985487560958351",
+      "media": {
+        "src": "images/batch4-985487560958351.jpg",
+        "poster": "images/batch4-985487560958351.jpg",
+        "width": 666,
+        "height": 833
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white frame, line-art dog from behind with pink X, quote 'PET INSURANCE IS COMPLICATED...', pink 'Jimbo, hasn't pooped in a week'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "Putting the objection in the pet\u2019s mouth, then undercutting it, disarms the reader.",
+        "proofShown": "The quote voices the common objection the product answers.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1778650563204152",
+      "slug": "lemonade-1778650563204152",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Headline over a cloud of coverage tags",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Headline over a cloud of coverage tags",
+      "format": "Image",
+      "start": "2026-12-02",
+      "copies": 5,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1778650563204152",
+      "media": {
+        "src": "images/batch4-1778650563204152.jpg",
+        "poster": "images/batch4-1778650563204152.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: light grey tall frame, 'Pet insurance covers more than you think', pill tags BLOOD TESTS, X-RAYS, MRIS... pink 'AND MORE...'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "A wall of specific items proves breadth faster than a sentence.",
+        "proofShown": "Eleven named coverage items plus \"and more\".",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2807078886354525",
+      "slug": "lemonade-2807078886354525",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Grey illustrated room with a sofa",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Grey illustrated room with a sofa",
+      "format": "Image",
+      "start": "2026-11-03",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2807078886354525",
+      "media": {
+        "src": "images/batch4-2807078886354525.jpg",
+        "poster": "images/batch4-2807078886354525.jpg",
+        "width": 499,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: grey illustrated basement, two sofas, one with cushions on floor, 'Renters Insurance covers every room, from $5/mo.'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "A small odd detail in an ordinary room makes the viewer look twice.",
+        "proofShown": "The offer line states coverage and a starting price.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1098122019738239",
+      "slug": "lemonade-1098122019738239",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Line-art road sign with a pink button",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Line-art road sign with a pink button",
+      "format": "Image",
+      "start": "2026-10-19",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1098122019738239",
+      "media": {
+        "src": "images/batch4-1098122019738239.jpg",
+        "poster": "images/batch4-1098122019738239.jpg",
+        "width": 503,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white tall frame, line-art signpost, sign 'DON'T OVERPAY FOR CAR INSURANCE', glowing pink 'CHECK OUR PRICES' button. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "Putting the message on a road sign ties it to driving at a glance.",
+        "proofShown": "A short imperative headline and a price-check button.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2142519206374784",
+      "slug": "lemonade-2142519206374784",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Tilted phone with a giant pink button",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Tilted phone with a giant pink button",
+      "format": "Image",
+      "start": "2026-10-19",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2142519206374784",
+      "media": {
+        "src": "images/batch4-2142519206374784.jpg",
+        "poster": "images/batch4-2142519206374784.jpg",
+        "width": 504,
+        "height": 895
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white tall frame, tilted line-art phone, pink 3D button 'HEEEEEELP', 'Car insurance with roadside assistance a tap away'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-4",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "One oversized button turns a feature into a joke you get at once.",
+        "proofShown": "The headline names the feature and how easy it is to use.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
     }
   ],
   "latestReadDate": "2026-12-16",

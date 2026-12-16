@@ -3882,5 +3882,776 @@
       "The headline reads in under two seconds at thumbnail size.",
       "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
     ]
+  },
+  "1122662750234289": {
+    "title": "Customer quote on violet gradient",
+    "mood": "Credible, warm, testimonial-led",
+    "composition": "Small spark icon top left and co-branded wordmarks top right; a five-line customer quote in large white type fills the middle; the speaker name and role sit below; the rest is soft gradient.",
+    "palette": [
+      "#4b3ba8",
+      "#7b1e78",
+      "#b28ad6",
+      "#ffffff"
+    ],
+    "rendering": "Flat typographic layout on a smooth colour gradient.",
+    "lighting": "No lighting; a soft diagonal gradient provides depth.",
+    "typography": "Large white grotesk quote with hanging quotation mark; smaller white attribution.",
+    "texture": "Smooth blurred gradient with no texture.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a smooth violet-to-plum diagonal gradient; a large customer quote with a name and role under it, plus small co-branding at the top. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a smooth violet-to-plum diagonal gradient.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a large customer quote with a name and role under it, plus small co-branding at the top.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The quote is real, approved and attributed to your own customer.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "984257767597389": {
+    "title": "Black field with glowing earbuds",
+    "mood": "Premium, sharp, reward-led",
+    "composition": "Tall black frame; small wordmark, an amber question headline, one line of offer copy and an amber button stack in the upper third; a large studio product shot fills the lower half.",
+    "palette": [
+      "#000000",
+      "#f5a623",
+      "#ffffff",
+      "#2f2f2f"
+    ],
+    "rendering": "Photoreal studio product render on pure black.",
+    "lighting": "Dramatic soft key light from above with deep shadow.",
+    "typography": "Bold amber question headline; small white body; black text on amber button.",
+    "texture": "Pure flat black with glossy product.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall pure-black field; a large glossy cut-out of your gift product in the lower half. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall pure-black field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a large glossy cut-out of your gift product in the lower half.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "Only the headline and button carry colour.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1611318263307041": {
+    "title": "Sunny letter with sticker gifts",
+    "mood": "Friendly, informal, generous",
+    "composition": "Tall amber frame; small wordmark, a wave-emoji greeting and a short centred letter with emoji and bold offer; two sticker-style gift illustrations with white outlines sit near the bottom; fine print at the foot.",
+    "palette": [
+      "#fbb51a",
+      "#5a1e57",
+      "#2a2a2a",
+      "#ffffff"
+    ],
+    "rendering": "Flat colour layout with die-cut sticker-style product illustrations.",
+    "lighting": "No lighting; stickers have a hard white outline.",
+    "typography": "Plum bold greeting with emoji; centred rounded sans body with bold offer words.",
+    "texture": "Flat warm colour field with glossy sticker edges.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall flat warm-amber field; a short friendly letter with emoji, then two sticker-style gift items with white outlines and small spark marks. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall flat warm-amber field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a short friendly letter with emoji, then two sticker-style gift items with white outlines and small spark marks.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The letter stays under six short lines.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1589898469470295": {
+    "title": "Tilted gift cards over gradient corner",
+    "mood": "Bright, simple, incentive-led",
+    "composition": "Square white field; a plum question headline across the top; a mixed-weight offer paragraph on the left; two tilted coloured gift cards overlap on the right; a warm halftone gradient blooms from the bottom right; wordmark bottom left.",
+    "palette": [
+      "#ffffff",
+      "#7a1564",
+      "#f24a12",
+      "#f5a623"
+    ],
+    "rendering": "Flat product cards with a halftone gradient bloom.",
+    "lighting": "No lighting; flat colour.",
+    "typography": "Plum bold question headline; body mixing regular and bold weights.",
+    "texture": "Clean white with halftone dot gradient in one corner.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a white square with a warm halftone gradient blooming from the lower right; two tilted flat gift cards from your own offer overlapping on the right. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a white square with a warm halftone gradient blooming from the lower right.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: two tilted flat gift cards from your own offer overlapping on the right.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "Bold weight marks only the value and the product name.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "2859975357718332": {
+    "title": "Cost-saving quote on violet gradient",
+    "mood": "Matter-of-fact, credible, money-minded",
+    "composition": "Small spark icon top left and co-branded wordmarks top right; a five-line customer quote in large white type centred vertically; attribution below; soft gradient elsewhere.",
+    "palette": [
+      "#4c3fa6",
+      "#7d1a74",
+      "#c39ad8",
+      "#ffffff"
+    ],
+    "rendering": "Flat typographic layout on a smooth colour gradient.",
+    "lighting": "No lighting; diagonal gradient gives depth.",
+    "typography": "Large white grotesk quote; smaller white attribution.",
+    "texture": "Smooth blurred gradient.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a smooth violet-to-plum diagonal gradient; a large customer quote comparing yearly versus monthly cost, with a name and role under it. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a smooth violet-to-plum diagonal gradient.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a large customer quote comparing yearly versus monthly cost, with a name and role under it.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The comparison in the quote is accurate for your customer.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "826887043813068": {
+    "title": "Report cover with table of contents",
+    "mood": "Insider, useful, editorial",
+    "composition": "Tall frame: top half a blush-to-plum glow with wordmark, three-line headline, one-line subline and an amber button; bottom half a deep plum panel showing a table of contents in three numbered sections.",
+    "palette": [
+      "#f3c4c0",
+      "#7a145f",
+      "#4a0a3a",
+      "#f5a623"
+    ],
+    "rendering": "Flat layout with a soft colour glow and a document page preview.",
+    "lighting": "Soft pink glow at the top fading into plum.",
+    "typography": "White bold grotesk headline; small white subline; table of contents in small white type.",
+    "texture": "Smooth gradient over flat plum.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall frame fading from blush pink at the top into deep plum; a table-of-contents panel from your own guide, with numbered sections and page numbers. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall frame fading from blush pink at the top into deep plum.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a table-of-contents panel from your own guide, with numbered sections and page numbers.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The contents list matches your real guide.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1488778883112073": {
+    "title": "Framed gift card on coral glow",
+    "mood": "Upbeat, generous, quick",
+    "composition": "Tall coral-to-red gradient; a large gift card sits inside a translucent frame with dotted borders in the upper half; a three-line white headline sits below it; an amber button and wordmark share the next row; fine print at the foot.",
+    "palette": [
+      "#f26b4b",
+      "#e2463a",
+      "#f5a623",
+      "#ffffff"
+    ],
+    "rendering": "Flat gift-card graphic inside a frosted frame on a gradient.",
+    "lighting": "No lighting; frosted panel adds soft depth.",
+    "typography": "Bold white grotesk headline; black text on amber button; small fine print.",
+    "texture": "Smooth warm gradient with dotted line borders.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall coral-to-red gradient; a frosted rectangle holding a flat gift card from your own offer, edged by dotted lines. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall coral-to-red gradient.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a frosted rectangle holding a flat gift card from your own offer, edged by dotted lines.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The gift card is clearly separate from your product.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "2623124988158236": {
+    "title": "Plum template giveaway with fanned pages",
+    "mood": "Practical, bold, generous",
+    "composition": "Tall plum frame; centred wordmark, two-line headline, three-line subline and amber button in the upper half; three template pages fan out across the lower half, cropped at the right edge.",
+    "palette": [
+      "#7a0a5c",
+      "#ffffff",
+      "#f5a623",
+      "#e9e6ef"
+    ],
+    "rendering": "Flat layout with photoreal paper document mock-ups.",
+    "lighting": "Soft shadows under the paper pages.",
+    "typography": "White bold grotesk headline; small white subline; black text on amber button.",
+    "texture": "Flat plum with crisp white paper.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall flat plum field; three of your own template pages fanned across the lower half. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall flat plum field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: three of your own template pages fanned across the lower half.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "Pages are readable enough to show they are real templates.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "4375116966076547": {
+    "title": "Cream field with tilted guide cover",
+    "mood": "Serious, helpful, expert",
+    "composition": "Square cream field; wordmark, two-line headline, three-line subline and amber button on the left; a plum guide cover tilts in from the lower right, bleeding off the frame, with speech-bubble illustrations.",
+    "palette": [
+      "#f6f3ef",
+      "#4f0a3c",
+      "#f5a623",
+      "#b896d6"
+    ],
+    "rendering": "Flat layout with a 3D-tilted book cover mock-up.",
+    "lighting": "Soft shadow along the book spine.",
+    "typography": "Black bold grotesk headline; small black subline; white title type on the cover.",
+    "texture": "Flat cream field with matte cover.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a flat warm cream square; a tilted guide cover from your own content entering from the lower right with simple illustrations. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a flat warm cream square.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a tilted guide cover from your own content entering from the lower right with simple illustrations.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The cover title matches the headline promise.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1642274313956670": {
+    "title": "Coral glow with framed earbuds",
+    "mood": "Fresh, light, simple",
+    "composition": "Tall coral-to-orange gradient; wordmark, two-line headline and fine print at the top; a large frosted panel holds a centred product photo in the middle; empty glow below.",
+    "palette": [
+      "#f05a3a",
+      "#f7a072",
+      "#fde2d4",
+      "#ffffff"
+    ],
+    "rendering": "Photoreal product cut-out on a frosted panel over a gradient.",
+    "lighting": "Soft frontal light with a gentle shadow.",
+    "typography": "White bold grotesk headline in two sentences; tiny fine print.",
+    "texture": "Smooth warm gradient with frosted glass.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall coral-to-orange gradient; a frosted rounded panel holding a centred cut-out of your gift product. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall coral-to-orange gradient.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a frosted rounded panel holding a centred cut-out of your gift product.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The panel frames the product with even padding.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1247170407361590": {
+    "title": "Stone field with prompt playbook pages",
+    "mood": "Useful, calm, insider",
+    "composition": "Tall stone-grey frame; centred wordmark, one-line headline, two-line subline and wide amber button; three playbook pages fan across the middle, cropped on the right.",
+    "palette": [
+      "#efece8",
+      "#111111",
+      "#f5a623",
+      "#7a1564"
+    ],
+    "rendering": "Flat layout with paper document mock-ups.",
+    "lighting": "Soft shadows under the pages.",
+    "typography": "Black bold grotesk headline; small black subline; plum heading on the first page.",
+    "texture": "Flat matte stone field with crisp paper.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall flat stone-grey field; three fanned pages from your own playbook with a coloured heading on the first. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall flat stone-grey field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: three fanned pages from your own playbook with a coloured heading on the first.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The page count or prompt count in the copy is real.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1673064441158122": {
+    "title": "Gaming gift card on coral glow",
+    "mood": "Playful, punchy, witty",
+    "composition": "Square coral gradient; a frosted panel with dotted borders holds a gift card in the upper half; a two-sentence white headline sets up and twists a phrase; a one-line offer, amber button and wordmark fill the bottom.",
+    "palette": [
+      "#f36a45",
+      "#e4483b",
+      "#f5a623",
+      "#ffffff"
+    ],
+    "rendering": "Flat gift card graphic on a frosted panel over a gradient.",
+    "lighting": "No lighting; frosted panel adds soft depth.",
+    "typography": "Bold white grotesk two-sentence headline; small white offer line.",
+    "texture": "Smooth warm gradient with dotted borders.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a coral-to-red square gradient; a frosted panel holding a flat gift card from your own offer. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a coral-to-red square gradient.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a frosted panel holding a flat gift card from your own offer.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The joke in the headline still states the product benefit.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1682076630167512": {
+    "title": "Checklist cover with page spread",
+    "mood": "Reassuring, thorough, expert",
+    "composition": "Tall stone frame; centred wordmark, two-line headline, three-line subline and amber button in the upper half; a plum checklist cover and several text pages are laid out in a grid across the lower half, cropped at the edges.",
+    "palette": [
+      "#efece8",
+      "#5a0b45",
+      "#f5a623",
+      "#ffffff"
+    ],
+    "rendering": "Flat layout with document cover and page thumbnails.",
+    "lighting": "Soft shadows under the pages.",
+    "typography": "Black bold grotesk headline; small black subline; white and amber cover type.",
+    "texture": "Flat stone field with crisp pages.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall flat stone-grey field; a coloured checklist cover beside several text pages laid out in a loose grid. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall flat stone-grey field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a coloured checklist cover beside several text pages laid out in a loose grid.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "Pages show real checklist sections from your own guide.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1416410510646638": {
+    "title": "Letter with badge of gift logos",
+    "mood": "Friendly, personal, generous",
+    "composition": "Tall white frame; a plum wave-emoji greeting and a short black letter fill the left two thirds; a wavy-edged badge holding two gift-card tiles sits lower right on a warm gradient bloom; wordmark lower left.",
+    "palette": [
+      "#ffffff",
+      "#7a1564",
+      "#f5a623",
+      "#b0201f"
+    ],
+    "rendering": "Flat letter layout with a sticker badge and halftone gradient bloom.",
+    "lighting": "No lighting; flat.",
+    "typography": "Plum bold greeting; large black sans body with bold offer.",
+    "texture": "Clean white with halftone gradient in one corner.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall white field with a warm halftone bloom in the lower right; a wavy-edged sticker badge holding the gift options you offer. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall white field with a warm halftone bloom in the lower right.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a wavy-edged sticker badge holding the gift options you offer.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The letter reads as one short paragraph and one sentence of benefit.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1384154960468051": {
+    "title": "Twist headline with pink underline",
+    "mood": "Cheeky, confident, plain-spoken",
+    "composition": "Tall white frame; a four-line charcoal headline centred, one word in pink with a hand-drawn underline; a small script punchline under it; the wordmark near the bottom.",
+    "palette": [
+      "#ffffff",
+      "#4a4a4a",
+      "#ff0083"
+    ],
+    "rendering": "Flat typographic layout on plain white.",
+    "lighting": "No lighting; flat colour.",
+    "typography": "Rounded bold sans headline; one pink underlined word; small handwritten-style script line.",
+    "texture": "Plain flat white.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall plain white field; a centred four-line headline that sounds alarming until a small script line flips its meaning. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall plain white field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a centred four-line headline that sounds alarming until a small script line flips its meaning.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The punchline is legible at thumbnail size.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1892444661919255": {
+    "title": "Warning icon with fake consent choices",
+    "mood": "Wry, pointed, interactive-looking",
+    "composition": "Tall white frame; a pink outlined warning triangle near the top; a four-line bold statement under it; two grey radio-button options below as if it were a form; wordmark underneath.",
+    "palette": [
+      "#ffffff",
+      "#4a4a4a",
+      "#ff0083"
+    ],
+    "rendering": "Flat layout styled like an interface dialog.",
+    "lighting": "No lighting; flat colour.",
+    "typography": "Bold rounded sans statement; small regular sans option labels.",
+    "texture": "Plain flat white.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall plain white field; a pink warning icon over a blunt statement, followed by two radio-button answers, one sensible and one absurd. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall plain white field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a pink warning icon over a blunt statement, followed by two radio-button answers, one sensible and one absurd.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The radio buttons look tappable but carry no real action.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1011400145304112": {
+    "title": "Thumbs-up cartoon under a fairness question",
+    "mood": "Upbeat, friendly, fair-minded",
+    "composition": "Tall white frame; small wordmark top; a three-line charcoal question; a two-line pink answer; a grey line-art cartoon character giving two thumbs up fills the bottom third, cropped at the chest.",
+    "palette": [
+      "#ffffff",
+      "#4a4a4a",
+      "#ff0083"
+    ],
+    "rendering": "Monochrome line illustration with soft grey shading.",
+    "lighting": "No lighting; soft grey fills on line art.",
+    "typography": "Bold rounded charcoal question; bold pink answer line.",
+    "texture": "Plain flat white with grey cartoon shading.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall plain white field; a question about fairness, a short pink answer, and a grinning grey line-art character giving two thumbs up at the bottom. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall plain white field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a question about fairness, a short pink answer, and a grinning grey line-art character giving two thumbs up at the bottom.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The character is an original cartoon, not a photo.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "4411764109041362": {
+    "title": "Condensed italic PSA-style headline",
+    "mood": "Mock-serious, punchy, shareable",
+    "composition": "Tall white frame; a six-line condensed bold italic headline in charcoal fills the upper middle, ending in an ellipsis; wordmark below.",
+    "palette": [
+      "#ffffff",
+      "#444444"
+    ],
+    "rendering": "Flat typographic layout on plain white.",
+    "lighting": "No lighting; flat colour.",
+    "typography": "Heavy condensed italic all-caps sans, tightly leaded.",
+    "texture": "Plain flat white.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall plain white field; one big condensed italic headline written like a public-service announcement, trailing off with an ellipsis. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall plain white field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: one big condensed italic headline written like a public-service announcement, trailing off with an ellipsis.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "Only one colour of type is used.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1531972152200885": {
+    "title": "Handwritten message on a parked car",
+    "mood": "Street-level, scrappy, guerrilla",
+    "composition": "Tall photo of a white sedan parked on a cracked street in front of a house and trees; a short handwritten message in black marker runs along the car door with the wordmark beside it; small white wordmark on the asphalt below.",
+    "palette": [
+      "#f2f2f2",
+      "#2b2b2b",
+      "#5d6b3a",
+      "#7a7a74"
+    ],
+    "rendering": "Natural documentary photo.",
+    "lighting": "Overcast daylight, soft and even.",
+    "typography": "Casual black marker handwriting; small script wordmark.",
+    "texture": "Real asphalt cracks, foliage and car paint.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall overcast street photo with a parked white car; a short handwritten marker message on the car door, like guerrilla street art. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall overcast street photo with a parked white car.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a short handwritten marker message on the car door, like guerrilla street art.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "No people appear in the photo.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "2109016196716613": {
+    "title": "Tilted condensed headline with emoji aside",
+    "mood": "Parent-to-parent, teasing, warm",
+    "composition": "White 4:5 frame; a five-line condensed bold italic headline tilted slightly, one word in pink with a brush underline; a small parenthetical aside with an eye-roll emoji; wordmark below.",
+    "palette": [
+      "#ffffff",
+      "#4a4a4a",
+      "#ff0083"
+    ],
+    "rendering": "Flat typographic layout on plain white.",
+    "lighting": "No lighting; flat colour.",
+    "typography": "Heavy condensed italic caps, slightly rotated; small rounded sans aside with emoji.",
+    "texture": "Plain flat white.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a plain white 4:5 field; a slightly tilted condensed headline aimed at one audience, with one pink underlined word and a small joking aside. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a plain white 4:5 field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a slightly tilted condensed headline aimed at one audience, with one pink underlined word and a small joking aside.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The aside reads as a joke, not fine print.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1543362990758694": {
+    "title": "Line-art keys on a wall hook",
+    "mood": "Gentle, relatable, low-pressure",
+    "composition": "Tall white frame; wordmark top; a three-line question; a grey line-art set of car keys and a car-shaped keyring hanging on a wall hook fills the middle; a pink handwritten aside with a curly arrow at the bottom.",
+    "palette": [
+      "#ffffff",
+      "#4a4a4a",
+      "#ff0083"
+    ],
+    "rendering": "Monochrome line illustration with soft grey shading.",
+    "lighting": "No lighting; soft grey fills on line art.",
+    "typography": "Rounded bold charcoal question; pink handwritten aside.",
+    "texture": "Plain flat white with grey line art.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall plain white field; a grey line-art keyring hanging unused on a wall hook, with a pink handwritten aside and arrow pointing down. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall plain white field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a grey line-art keyring hanging unused on a wall hook, with a pink handwritten aside and arrow pointing down.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The illustration stays monochrome so the pink aside stands out.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1120139747460538": {
+    "title": "Line-art dusty car at a parking sign",
+    "mood": "Wry, observant, calm",
+    "composition": "Tall white frame; a three-line question at the top; a grey line-art rear view of a parked car beside a P sign, with a smiley and a short message finger-written in the dust on the rear window; wordmark at the bottom.",
+    "palette": [
+      "#ffffff",
+      "#4a4a4a",
+      "#ff0083"
+    ],
+    "rendering": "Monochrome line illustration with soft grey shading.",
+    "lighting": "No lighting; soft grey fills and faded background cars.",
+    "typography": "Rounded bold charcoal question; tiny handwritten dust text.",
+    "texture": "Plain flat white with soft grey line art.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall plain white field; a grey line-art rear view of a parked car with a joke written in the dust on its back window. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall plain white field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a grey line-art rear view of a parked car with a joke written in the dust on its back window.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The dust message is small enough to be a reward for looking closer.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1857891425527444": {
+    "title": "Stat headline over a lounging cat",
+    "mood": "Cosy, informative, gently alarming",
+    "composition": "Square frame; a tilted pink sticker reading \"did you know?\" top left; wordmark top centre; a two-line stat headline with the price range in pink and a small caveat line; a grey cat lounging in a cardboard box fills the lower half.",
+    "palette": [
+      "#f4f2ef",
+      "#3f3f3f",
+      "#ff0083",
+      "#9a8f86"
+    ],
+    "rendering": "Soft natural pet photo with text in the light upper area.",
+    "lighting": "Bright diffused window light, high key.",
+    "typography": "Bold sans headline with pink figure; small grey caveat; pink tilted handwritten sticker.",
+    "texture": "Soft fur and cardboard texture.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a bright high-key square photo of a pet relaxing; a tilted pink \"did you know\" sticker and a cost stat headline over the empty top of the photo. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a bright high-key square photo of a pet relaxing.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a tilted pink \"did you know\" sticker and a cost stat headline over the empty top of the photo.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The pet photo shows no people.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1769483874173312": {
+    "title": "Meme format with a push notification",
+    "mood": "Internet-native, funny, product-led",
+    "composition": "Tall white frame; a two-part meme setup in bold charcoal text; under the second line a light grey phone notification card with a pink app icon and a joking message; wordmark below.",
+    "palette": [
+      "#ffffff",
+      "#4a4a4a",
+      "#ff0083"
+    ],
+    "rendering": "Flat meme layout with an interface notification card.",
+    "lighting": "No lighting; a faint shadow lifts the notification card.",
+    "typography": "Bold rounded sans setup lines; regular sans notification text.",
+    "texture": "Plain flat white with a soft card shadow.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall plain white field; a \"No one: / Us if...\" meme setup with a push notification card as the punchline. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall plain white field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a \"No one: / Us if...\" meme setup with a push notification card as the punchline.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The notification message is your own joke about your own feature.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "985487560958351": {
+    "title": "Line-art dog rear with a quote",
+    "mood": "Silly, cheeky, pet-owner humour",
+    "composition": "White 4:5 frame; a large white line-art dog seen from behind fills the left two-thirds, with a small pink X; a caps quote in grey sits top right, attributed in pink handwriting to the dog; wordmark below the quote.",
+    "palette": [
+      "#ffffff",
+      "#4a4a4a",
+      "#ff0083"
+    ],
+    "rendering": "Monochrome line illustration with soft grey shading.",
+    "lighting": "No lighting; soft grey ground shadow.",
+    "typography": "Grey all-caps quote; pink handwritten attribution.",
+    "texture": "Plain white with a soft grey ground.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a white 4:5 field with a soft grey ground; a large line-art dog seen from behind, with a doubting quote attributed to the dog and a funny pink caption. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a white 4:5 field with a soft grey ground.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a large line-art dog seen from behind, with a doubting quote attributed to the dog and a funny pink caption.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The joke is mild and the drawing stays simple.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1778650563204152": {
+    "title": "Headline over a cloud of coverage tags",
+    "mood": "Reassuring, thorough, scannable",
+    "composition": "Tall light grey frame; wordmark; a two-line headline with one pink word; a centred cloud of rounded grey pill tags listing what is covered; a final pink-tinted pill saying there is more.",
+    "palette": [
+      "#f6f6f6",
+      "#4a4a4a",
+      "#e6e6e6",
+      "#ff0083"
+    ],
+    "rendering": "Flat layout with rounded pill tags.",
+    "lighting": "No lighting; flat colour.",
+    "typography": "Bold rounded sans headline; small caps sans in pills.",
+    "texture": "Plain flat light grey.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall flat light grey field; a headline with one pink word over a centred cloud of rounded pill tags naming each thing covered. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall flat light grey field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a headline with one pink word over a centred cloud of rounded pill tags naming each thing covered.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "Every tag names something your product really covers.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "2807078886354525": {
+    "title": "Grey illustrated room with a sofa",
+    "mood": "Quiet, deadpan, homey",
+    "composition": "Tall grey frame; an illustrated basement room in soft greys with a ceiling, a small window and two sofas, one with its cushions pulled off onto the floor; wordmark and a two-line offer under the scene.",
+    "palette": [
+      "#d6d6d6",
+      "#f2f2f2",
+      "#4a4a4a",
+      "#8a8a8a"
+    ],
+    "rendering": "Monochrome textured illustration of an interior.",
+    "lighting": "Soft overhead light from a ceiling panel.",
+    "typography": "Bold rounded sans offer line.",
+    "texture": "Fabric hatching on the sofas; plain walls and floor.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall soft-grey illustrated room; two illustrated sofas, one with its cushions pulled off on the floor, with a short offer line below. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall soft-grey illustrated room.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: two illustrated sofas, one with its cushions pulled off on the floor, with a short offer line below.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The scene stays monochrome and free of people.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "1098122019738239": {
+    "title": "Line-art road sign with a pink button",
+    "mood": "Direct, roadside, simple",
+    "composition": "Tall white frame; a line-art signpost runs top to bottom with a small wordmark plate on top, a large grey sign carrying a four-line caps message in the middle, and a glowing pink button below; faint clouds behind.",
+    "palette": [
+      "#ffffff",
+      "#4a4a4a",
+      "#ff0083"
+    ],
+    "rendering": "Monochrome line illustration with soft grey shading.",
+    "lighting": "No lighting; a soft pink glow around the button.",
+    "typography": "Bold caps sans on the sign; small white caps on the button.",
+    "texture": "Plain white with faint grey cloud shapes.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall white field with faint clouds; a line-art road sign carrying the headline, with a glowing pink button mounted on the post below. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall white field with faint clouds.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a line-art road sign carrying the headline, with a glowing pink button mounted on the post below.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The button looks like a call to action but the real button is the ad\u2019s own.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
+  },
+  "2142519206374784": {
+    "title": "Tilted phone with a giant pink button",
+    "mood": "Playful, urgent, helpful",
+    "composition": "Tall white frame; a line-art phone tilts in from the top, cropped at the top edge, with a 3D pink button labelled with a long shout of \"help\"; a three-line benefit headline sits below; wordmark at the bottom.",
+    "palette": [
+      "#ffffff",
+      "#4a4a4a",
+      "#ff0083"
+    ],
+    "rendering": "Line-art phone with one glossy 3D button.",
+    "lighting": "Soft light gives the pink button depth.",
+    "typography": "Heavy condensed italic caps on the button; rounded bold charcoal headline.",
+    "texture": "Plain flat white.",
+    "prompt": "Create an original 4:5 ad for {{product}} in this style: a tall plain white field; a line-art phone tilting in from the top with a big glossy pink panic button on its screen. Give it a short headline stating {{promise}}, and put {{cta}} in one button or the caption. Use your own product, interface, numbers and offer only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build the background: a tall plain white field.",
+      "Write a short headline about your own benefit and set it in the type style described above.",
+      "Create the hero element with your own product, interface or offer: a line-art phone tilting in from the top with a big glossy pink panic button on its screen.",
+      "Arrange everything as in the composition notes, add one call to action, keep wide margins and export at 4:5."
+    ],
+    "checks": [
+      "The phone shows no real interface, only the one button.",
+      "The headline reads in under two seconds at thumbnail size.",
+      "Every product, figure, label and offer shown is your own, with no logos or claims from the source."
+    ]
   }
 }
