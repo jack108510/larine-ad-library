@@ -25,7 +25,7 @@ const slug=style=>seed.entries.find(a=>a.styleId===style).slug;
 
 test('dated sources retain the Larine archive and add credited references with valid local media',async()=>{
  assert.ok(seed.entries.length>25);assert.ok(Object.keys(recipes).length>=12);assert.equal(new Set(seed.entries.map(a=>a.id)).size,seed.entries.length);
- const counts={};for(const a of seed.entries){if(a.brand==='Larine')counts[a.styleId]=(counts[a.styleId]||0)+1;assert.ok(a.brand&&a.page&&a.source.startsWith('https://www.facebook.com/ads/library/?id='));assert.ok(['2026-12-12','2026-12-14'].includes(a.readDate));assert.ok(recipes[a.styleId]);if(a.media.src){assert.ok((await stat(path.join(root,a.media.src))).size>100);assert.ok(a.media.width&&a.media.height);}}
+ const counts={};for(const a of seed.entries){if(a.brand==='Larine')counts[a.styleId]=(counts[a.styleId]||0)+1;assert.ok(a.brand&&a.page&&a.source.startsWith('https://www.facebook.com/ads/library/?id='));assert.ok(['2026-12-12','2026-12-14','2026-12-16'].includes(a.readDate));assert.ok(recipes[a.styleId]);if(a.media.src){assert.ok((await stat(path.join(root,a.media.src))).size>100);assert.ok(a.media.width&&a.media.height);}}
  assert.deepEqual(counts,{'creator-selfie':3,'3d-animation':6,'product-shot':1,'singing-cartoon':3,'meme-pov':2,stunt:2,'drama-scene':1,'offer-graphic':1,'before-after':1,'confession-story':5});
  for(const [id,r] of Object.entries(recipes)){assert.ok(r.why.length>=2&&r.formula.length>=3&&r.steps.length>=4&&r.estimate.text&&r.guardrails.length);for(const s of r.steps)assert.ok(s.tool&&s.instruction&&s.good);assert.doesNotMatch(JSON.stringify(r),/lorem ipsum|Not recorded/);if(['singing-cartoon','confession-story','3d-animation'].includes(id))assert.ok(r.steps.length>=7&&r.steps.filter(s=>s.prompt).length>=6);}
 });
@@ -192,7 +192,7 @@ test('style case study shows the original and all three real samples with credit
 
 test('expanded references expose honest strategy notes, omit unknown copy counts and preserve copied attribution',async()=>{
  const added=publicEntries.filter(a=>a.strategy);assert.ok(added.length>=50);assert.ok(new Set(added.map(a=>a.brand)).size>=15);
- for(const a of added){assert.equal(a.format,'Image');assert.equal(a.readDate,'2026-12-14');assert.equal(a.evidence.winningVerified,false);assert.equal(a.evidence.performanceVerified,false);assert.ok(a.strategy.audience&&a.strategy.problem&&a.strategy.offer&&a.strategy.hook&&a.strategy.proofShown&&a.strategy.adaptation);assert.ok(a.copies===null||Number.isInteger(a.copies));assert.ok(a.start<=a.readDate);assert.ok((await stat(path.join(root,a.media.poster))).size>100);}
+ for(const a of added){assert.equal(a.format,'Image');assert.ok(['2026-12-14','2026-12-16'].includes(a.readDate));assert.equal(a.evidence.winningVerified,false);assert.equal(a.evidence.performanceVerified,false);assert.ok(a.strategy.audience&&a.strategy.problem&&a.strategy.offer&&a.strategy.hook&&a.strategy.proofShown&&a.strategy.adaptation);assert.ok(a.copies===null||Number.isInteger(a.copies));assert.ok(a.start<=a.readDate);assert.ok((await stat(path.join(root,a.media.poster))).size>100);}
  const unknown=added.find(a=>a.copies===null);const {p,context}=await page({reducedMotion:'reduce'});try{
  await gallery(p);await p.locator('.gallery img').evaluateAll(imgs=>{for(const img of imgs)img.loading='eager';});await p.waitForFunction(()=>[...document.querySelectorAll('.gallery img')].every(img=>img.complete&&img.naturalWidth>0));await p.goto(base+'formula.html?ad='+unknown.slug);await p.locator('.strategy-notes').waitFor();assert.match(await p.locator('.strategy-notes').innerText(),/HOW THIS AD SELLS/);assert.match(await p.locator('.evidence-strip').innerText(),/Sales, spend and profitability are not verified/);assert.doesNotMatch(await p.locator('.metadata').innerText(),/null|undefined/);assert.equal(await p.locator('.metadata th').filter({hasText:/^Copies$/}).count(),0);
  await p.locator('[data-copy-recipe]').click();const text=await p.evaluate(()=>window.__copied);assert.match(text,/STRATEGY NOTES/);assert.ok(text.includes(unknown.strategy.hook));assert.ok(text.includes('Credit: '+unknown.brand));assert.ok(text.includes(unknown.source));
@@ -203,7 +203,7 @@ test('expanded references expose honest strategy notes, omit unknown copy counts
 
 test('actual catalog restores cartoons and demos while excluding realistic people on every route',async()=>{
  assert.equal(seed.eligibilityPolicy.realisticPeopleAllowed,false);assert.equal(seed.eligibilityPolicy.productionDisclosureRequired,false);
- const actual=seed.entries.filter(a=>a.publication.status==='published');assert.equal(actual.length,69);assert.equal(actual.filter(a=>a.format==='Video').length,4);
+ const actual=seed.entries.filter(a=>a.publication.status==='published');assert.equal(actual.length,116);assert.equal(actual.filter(a=>a.format==='Video').length,6);
  for(const a of actual){assert.equal(a.visualReview.status,'approved');assert.equal(a.visualReview.realisticPeople,false);assert.ok(a.visualReview.notes&&a.visualReview.scope&&a.visualReview.reviewedAt);}
  const {p,context}=await page({actualCatalog:true,reducedMotion:'reduce'});try{
  await gallery(p);assert.equal(await p.locator('.gallery-card').count(),actual.length);assert.ok(await p.locator('.gallery video').count());

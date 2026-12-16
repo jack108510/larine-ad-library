@@ -11,7 +11,7 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-BATCH = 'style-expansion-2'
+DEFAULT_BATCH = 'style-expansion-2'
 CATEGORIES = {'cartoon', 'animation', 'product-demo', 'motion-graphic', 'graphic'}
 FIELDS = ('title', 'mood', 'composition', 'rendering', 'lighting', 'typography', 'texture', 'prompt')
 
@@ -35,8 +35,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--selection', action='append', required=True)
     parser.add_argument('--existing-blueprints', required=True)
+    parser.add_argument('--batch', default=DEFAULT_BATCH, help='Collection batch name; existing entries of this batch are replaced.')
+    parser.add_argument('--image-prefix', default='batch2-', help='File name prefix for saved stills in images/.')
     parser.add_argument('--reviewed', action='store_true', help='Full stills were reviewed; no realistic human imagery or duplicate styles accepted.')
     args = parser.parse_args()
+    BATCH = args.batch
     if not args.reviewed:
         parser.error('Review full stills under AGENTS.md before using --reviewed.')
     seed = read(ROOT / 'data/ads.json')
@@ -83,14 +86,14 @@ def main():
         styles[entry_id] = validate_blueprint(candidate['styleBlueprint'], entry_id)
     for candidate in candidates:
         entry_id, brand = candidate['id'], candidate['brand']
-        target = ROOT / 'images' / ('batch2-' + entry_id + '.jpg')
+        target = ROOT / 'images' / (args.image_prefix + entry_id + '.jpg')
         with Image.open(candidate['media']['localPath']) as image:
             image = image.convert('RGB')
             image.thumbnail((900, 1100))
             image.save(target, quality=88)
             width, height = image.size
         media_path = str(target.relative_to(ROOT))
-        additions.append({
+        entry = {
             'id': entry_id, 'slug': re.sub(r'[^a-z0-9]+', '-', brand.lower()).strip('-') + '-' + entry_id,
             'styleId': 'benefit-graphic', 'observedStyle': candidate['observedStyle'],
             'brand': brand, 'page': candidate['page'], 'angle': candidate['styleBlueprint']['title'],
@@ -104,7 +107,12 @@ def main():
             'aiProvenance': {'status': 'unverified', 'sources': []},
             'evidence': {'observedActive': True, 'winningVerified': False, 'performanceVerified': False},
             'collectionBatch': BATCH,
-        })
+        }
+        if candidate.get('reference'):
+            entry['reference'] = candidate['reference']
+        if candidate.get('strategy'):
+            entry['strategy'] = candidate['strategy']
+        additions.append(entry)
     seed['entries'] = retained + additions
     seed['latestReadDate'] = max(a['readDate'] for a in seed['entries'])
     (ROOT / 'data/ads.json').write_text(json.dumps(seed, indent=2) + '\n')

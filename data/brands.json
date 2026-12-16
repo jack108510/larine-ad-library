@@ -284,6 +284,96 @@
       "problem": "Disconnected video engagement and marketing follow-up",
       "offer": "Video and webinar tools",
       "buyingMotivation": "Connect content to the next marketing action"
+    },
+    {
+      "name": "Ramp",
+      "category": "Finance and spend management software",
+      "productUrl": "https://ramp.com/",
+      "audience": "Finance teams at growing companies",
+      "problem": "Manual expense approvals and scattered spend data",
+      "offer": "Corporate cards with spend controls and automation",
+      "buyingMotivation": "Control spend without slowing the team"
+    },
+    {
+      "name": "Mercury",
+      "category": "Business banking",
+      "productUrl": "https://mercury.com/",
+      "audience": "Startup founders and small business operators",
+      "problem": "Clunky business banking and money management",
+      "offer": "Business banking accounts, cards and treasury tools",
+      "buyingMotivation": "Run company finances from one modern dashboard"
+    },
+    {
+      "name": "Rippling",
+      "category": "HR and payroll software",
+      "productUrl": "https://www.rippling.com/",
+      "audience": "HR, IT and finance leaders",
+      "problem": "Running people operations across too many disconnected tools",
+      "offer": "Unified HR, payroll, IT and spend platform",
+      "buyingMotivation": "Consolidate admin work into one system"
+    },
+    {
+      "name": "Lemonade",
+      "category": "Insurance and insurance agency services",
+      "productUrl": "https://www.lemonade.com/",
+      "audience": "Pet owners, drivers and renters shopping for insurance",
+      "problem": "Insurance that feels expensive, slow or unfair",
+      "offer": "App-based pet, car, home and renters insurance",
+      "buyingMotivation": "Get coverage that feels fair and easy"
+    },
+    {
+      "name": "Magic Spoon",
+      "category": "Food and snacks",
+      "productUrl": "https://magicspoon.com/",
+      "audience": "Health-conscious adults who miss sweet breakfast foods",
+      "problem": "Favourite breakfast foods are high in sugar and low in protein",
+      "offer": "High-protein, low-sugar cereal, oatmeal and snacks",
+      "buyingMotivation": "Enjoy comfort food that fits their goals"
+    },
+    {
+      "name": "Chime",
+      "category": "Consumer banking app",
+      "productUrl": "https://www.chime.com/",
+      "audience": "Everyday consumers looking for a fee-free bank account",
+      "problem": "Bank fees and slow access to money",
+      "offer": "Fee-free checking account and debit card with sign-up bonus",
+      "buyingMotivation": "Keep more of their money"
+    },
+    {
+      "name": "Squarespace",
+      "category": "Website builder",
+      "productUrl": "https://www.squarespace.com/",
+      "audience": "Small business owners and creators building a web presence",
+      "problem": "Getting a professional website and online store live",
+      "offer": "Website builder, domains and online store tools",
+      "buyingMotivation": "Launch a polished site without a developer"
+    },
+    {
+      "name": "ClickUp",
+      "category": "Work management software",
+      "productUrl": "https://clickup.com/",
+      "audience": "Teams and managers juggling work across many tools",
+      "problem": "Too many apps and AI tools for one job",
+      "offer": "All-in-one workspace with AI agents and calendar",
+      "buyingMotivation": "Consolidate work and let AI do the busywork"
+    },
+    {
+      "name": "Shopify",
+      "category": "Ecommerce platform",
+      "productUrl": "https://www.shopify.com/",
+      "audience": "Online and retail merchants",
+      "problem": "Growing sales across channels with limited time",
+      "offer": "Commerce platform, product updates and AI tools",
+      "buyingMotivation": "Sell more with less effort"
+    },
+    {
+      "name": "Klarna",
+      "category": "Shopping and payments app",
+      "productUrl": "https://www.klarna.com/",
+      "audience": "Online shoppers",
+      "problem": "Ordinary cards and checkout feel dull and unrewarding",
+      "offer": "Shopping app with card, cashback and flexible payment options",
+      "buyingMotivation": "Get rewarded for shopping they already do"
     }
   ]
 }

@@ -6205,9 +6205,2844 @@
         "adaptation": "Stage your own product in a small designed world that suggests its mood. Use original copy, art direction and substantiated claims; do not reuse the source package, wording or scene assets.",
         "inspection": "Editorial strategy interpretation. Visual timeline reviewed at 0.5-second intervals on Dec 15, 2026."
       }
+    },
+    {
+      "id": "1105577812248846",
+      "slug": "ramp-1105577812248846",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Blurred-gradient workflow cards",
+      "brand": "Ramp",
+      "page": "Ramp",
+      "angle": "Blurred-gradient workflow cards",
+      "format": "Image",
+      "start": "2026-11-01",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1105577812248846",
+      "media": {
+        "src": "images/batch3-1105577812248846.jpg",
+        "poster": "images/batch3-1105577812248846.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Ramp",
+        "buyer": "Finance teams at growing companies",
+        "problem": "Manual expense approvals and scattered spend data",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: blurred rust-to-slate gradient, white headline 'Govern spend before it becomes a commitment.', two floating UI cards (Requested $11,000 / New Purchase Order) joined by an Approve button and cursor. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Finance and spend management software",
+        "audience": "Finance teams at growing companies",
+        "problem": "Manual expense approvals and scattered spend data",
+        "offer": "Corporate cards with spend controls and automation",
+        "buyingMotivation": "Control spend without slowing the team",
+        "hook": "A two-step approval flow shown as floating cards states the control promise without words.",
+        "proofShown": "Interface cards show a request and an approval step; no customer result is shown.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "29895819873336825",
+      "slug": "ramp-29895819873336825",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Olive dashboard with floating stat chips",
+      "brand": "Ramp",
+      "page": "Ramp",
+      "angle": "Olive dashboard with floating stat chips",
+      "format": "Image",
+      "start": "2026-11-22",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=29895819873336825",
+      "media": {
+        "src": "images/batch3-29895819873336825.jpg",
+        "poster": "images/batch3-29895819873336825.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Ramp",
+        "buyer": "Finance teams at growing companies",
+        "problem": "Manual expense approvals and scattered spend data",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: blurred olive-green gradient, white headline 'AI spend changed. Know why.', dashboard card 'AI token spend' with floating Cursor $1,090 bar chip and 2.46B output tokens stat chip. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Finance and spend management software",
+        "audience": "Finance teams at growing companies",
+        "problem": "Manual expense approvals and scattered spend data",
+        "offer": "Corporate cards with spend controls and automation",
+        "buyingMotivation": "Control spend without slowing the team",
+        "hook": "A spend dashboard with breakout chips makes a new cost category feel measurable.",
+        "proofShown": "Dashboard figures are illustrative interface values; no savings claim is verified.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1654553759801353",
+      "slug": "ramp-1654553759801353",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Acid-yellow poster with framed product panel",
+      "brand": "Ramp",
+      "page": "Ramp",
+      "angle": "Acid-yellow poster with framed product panel",
+      "format": "Image",
+      "start": "2026-11-11",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1654553759801353",
+      "media": {
+        "src": "images/batch3-1654553759801353.jpg",
+        "poster": "images/batch3-1654553759801353.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Ramp",
+        "buyer": "Finance teams at growing companies",
+        "problem": "Manual expense approvals and scattered spend data",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: acid-yellow poster, bold black headline 'Ramp for Franchise', black rounded panel with studio product shot of earbuds, outlined CTA chip 'Book a demo. Get AirPods.', wordmark bottom right. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Finance and spend management software",
+        "audience": "Finance teams at growing companies",
+        "problem": "Manual expense approvals and scattered spend data",
+        "offer": "Corporate cards with spend controls and automation",
+        "buyingMotivation": "Control spend without slowing the team",
+        "hook": "A segment-named headline plus a tangible demo gift turns a software offer into a poster.",
+        "proofShown": "Shows a gift product; demo incentive terms are not shown in the art.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "3734886753330572",
+      "slug": "ramp-3734886753330572",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Oversized report mockup with patterned cover",
+      "brand": "Ramp",
+      "page": "Ramp",
+      "angle": "Oversized report mockup with patterned cover",
+      "format": "Image",
+      "start": "2026-10-20",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=3734886753330572",
+      "media": {
+        "src": "images/batch3-3734886753330572.jpg",
+        "poster": "images/batch3-3734886753330572.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Ramp",
+        "buyer": "Finance teams at growing companies",
+        "problem": "Manual expense approvals and scattered spend data",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Download"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, oversized 3D report book mockup at an angle bleeding off frame, teal and mustard tile pattern, NEW GUIDE tag, bold black headline lower left, yellow 'Get the guide' pill, co-brand logos. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Finance and spend management software",
+        "audience": "Finance teams at growing companies",
+        "problem": "Manual expense approvals and scattered spend data",
+        "offer": "Corporate cards with spend controls and automation",
+        "buyingMotivation": "Control spend without slowing the team",
+        "hook": "An oversized guide cover makes a free download feel substantial.",
+        "proofShown": "Shows a report cover; no findings are shown.",
+        "CTA": "Download",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1425470369083562",
+      "slug": "ramp-1425470369083562",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Logo-wall gradient with tilted metal card",
+      "brand": "Ramp",
+      "page": "Ramp",
+      "angle": "Logo-wall gradient with tilted metal card",
+      "format": "Image",
+      "start": "2026-10-21",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1425470369083562",
+      "media": {
+        "src": "images/batch3-1425470369083562.jpg",
+        "poster": "images/batch3-1425470369083562.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Ramp",
+        "buyer": "Finance teams at growing companies",
+        "problem": "Manual expense approvals and scattered spend data",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: navy-to-sky gradient, white headline 'Trusted by 2,500+ clinics and care providers', two rows of white customer logos, large black metal card tilted in 3D bleeding off right edge. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Finance and spend management software",
+        "audience": "Finance teams at growing companies",
+        "problem": "Manual expense approvals and scattered spend data",
+        "offer": "Corporate cards with spend controls and automation",
+        "buyingMotivation": "Control spend without slowing the team",
+        "hook": "Sector-specific logo proof plus a premium card render signals trust to one industry.",
+        "proofShown": "Customer logos and a count appear as advertiser claims; not verified here.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2760347554350949",
+      "slug": "mercury-2760347554350949",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Dark glow with one glass UI dropdown",
+      "brand": "Mercury",
+      "page": "Mercury",
+      "angle": "Dark glow with one glass UI dropdown",
+      "format": "Image",
+      "start": "2026-07-09",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2760347554350949",
+      "media": {
+        "src": "images/batch3-2760347554350949.jpg",
+        "poster": "images/batch3-2760347554350949.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Mercury",
+        "buyer": "Startup founders and small business operators",
+        "problem": "Clunky business banking and money management",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16, near-black textured field, serif headline 'USD wires, ACH & checks. All included.', single glassy dropdown UI card 'Wire in USD' lit by a violet glow, thin orbit lines and a node dot, small legal line. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Business banking",
+        "audience": "Startup founders and small business operators",
+        "problem": "Clunky business banking and money management",
+        "offer": "Business banking accounts, cards and treasury tools",
+        "buyingMotivation": "Run company finances from one modern dashboard",
+        "hook": "A single glowing UI element makes a list of features feel premium.",
+        "proofShown": "Shows a dropdown interface element; no outcomes are shown.",
+        "CTA": "Sign Up",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2159425854967607",
+      "slug": "mercury-2159425854967607",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Plum gradient flat-on card",
+      "brand": "Mercury",
+      "page": "Mercury",
+      "angle": "Plum gradient flat-on card",
+      "format": "Image",
+      "start": "2026-10-02",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2159425854967607",
+      "media": {
+        "src": "images/batch3-2159425854967607.jpg",
+        "poster": "images/batch3-2159425854967607.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Mercury",
+        "buyer": "Startup founders and small business operators",
+        "problem": "Clunky business banking and money management",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Apply Now"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, plum-to-white vertical gradient, centered wordmark, light sans headline 'Deposit, spend, scale, repeat', flat-on purple metal card with wave line pattern, legal footer. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Business banking",
+        "audience": "Startup founders and small business operators",
+        "problem": "Clunky business banking and money management",
+        "offer": "Business banking accounts, cards and treasury tools",
+        "buyingMotivation": "Run company finances from one modern dashboard",
+        "hook": "A four-beat verb headline turns a card into a growth loop.",
+        "proofShown": "Shows the card only; rewards terms are in legal copy.",
+        "CTA": "Apply Now",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1472819118081506",
+      "slug": "mercury-1472819118081506",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Grainy diamond-eye editorial illustration",
+      "brand": "Mercury",
+      "page": "Mercury",
+      "angle": "Grainy diamond-eye editorial illustration",
+      "format": "Image",
+      "start": "2026-11-04",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1472819118081506",
+      "media": {
+        "src": "images/batch3-1472819118081506.jpg",
+        "poster": "images/batch3-1472819118081506.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Mercury",
+        "buyer": "Startup founders and small business operators",
+        "problem": "Clunky business banking and money management",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16 editorial illustration, grainy gradient from charcoal to hot magenta and violet, stacked diamond shapes that open into stylised illustrated eyes, serif question headline 'Is using AI solely for productivity missing the point?'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Business banking",
+        "audience": "Startup founders and small business operators",
+        "problem": "Clunky business banking and money management",
+        "offer": "Business banking accounts, cards and treasury tools",
+        "buyingMotivation": "Run company finances from one modern dashboard",
+        "hook": "A question headline plus an abstract illustration sells editorial content, not a product.",
+        "proofShown": "Promotes a story; no product claim is shown.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1832299434651618",
+      "slug": "mercury-1832299434651618",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Dusk gradient with ghosted balance chart",
+      "brand": "Mercury",
+      "page": "Mercury",
+      "angle": "Dusk gradient with ghosted balance chart",
+      "format": "Image",
+      "start": "2026-11-18",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1832299434651618",
+      "media": {
+        "src": "images/batch3-1832299434651618.jpg",
+        "poster": "images/batch3-1832299434651618.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Mercury",
+        "buyer": "Startup founders and small business operators",
+        "problem": "Clunky business banking and money management",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16, dusk indigo gradient, light headline 'Regrets include not trying it sooner', ghosted phone shape with account balance $201,983.64 and a rising area chart sweeping across the frame. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Business banking",
+        "audience": "Startup founders and small business operators",
+        "problem": "Clunky business banking and money management",
+        "offer": "Business banking accounts, cards and treasury tools",
+        "buyingMotivation": "Run company finances from one modern dashboard",
+        "hook": "A wry regret headline paired with a growing balance invites a no-risk demo.",
+        "proofShown": "Balance and chart are illustrative UI; no customer result is verified.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "39481732194804223",
+      "slug": "mercury-39481732194804223",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Isometric card over pale grid",
+      "brand": "Mercury",
+      "page": "Mercury",
+      "angle": "Isometric card over pale grid",
+      "format": "Image",
+      "start": "2026-11-02",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=39481732194804223",
+      "media": {
+        "src": "images/batch3-39481732194804223.jpg",
+        "poster": "images/batch3-39481732194804223.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Mercury",
+        "buyer": "Startup founders and small business operators",
+        "problem": "Clunky business banking and money management",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16, pale periwinkle, dark headline 'Join 450,000+ startups.', white card floating in isometric view over faint grid tiles, soft shadow, tiny legal line. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Business banking",
+        "audience": "Startup founders and small business operators",
+        "problem": "Clunky business banking and money management",
+        "offer": "Business banking accounts, cards and treasury tools",
+        "buyingMotivation": "Run company finances from one modern dashboard",
+        "hook": "A big community number lowers the risk of switching.",
+        "proofShown": "User count is an advertiser claim; not verified here.",
+        "CTA": "Sign Up",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1567121365110114",
+      "slug": "rippling-1567121365110114",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Personal letter note with halftone glow",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Personal letter note with halftone glow",
+      "format": "Image",
+      "start": "2026-07-31",
+      "copies": 16,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1567121365110114",
+      "media": {
+        "src": "images/batch3-1567121365110114.jpg",
+        "poster": "images/batch3-1567121365110114.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white note-style letter, plum 'Hey there!' greeting with wave emoji, short black body copy signed 'The team @Rippling', orange-to-magenta halftone glow in lower right behind floating earbuds, wordmark bottom left. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "A personal note tone makes a demo-for-gift offer feel friendly rather than salesy.",
+        "proofShown": "Gift offer is an advertiser claim with terms not shown.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1665972681110585",
+      "slug": "rippling-1665972681110585",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Phone notes checklist with sticker badges",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Phone notes checklist with sticker badges",
+      "format": "Image",
+      "start": "2026-06-08",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1665972681110585",
+      "media": {
+        "src": "images/batch3-1665972681110585.jpg",
+        "poster": "images/batch3-1665972681110585.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16 phone Notes-app mockup with status bar and keyboard, plum 'Hey there!' header, one ticked and one empty checkbox line, two scalloped orange badges holding gift cards, purple starburst sticker 'DEMO RIPPLING NOW!'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "A to-do list with an unticked demo item makes the action feel like a personal task.",
+        "proofShown": "Gift card badges are an advertiser offer; terms not shown.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2985275655153105",
+      "slug": "rippling-2985275655153105",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Lilac poster with appliance cut-out and starburst",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Lilac poster with appliance cut-out and starburst",
+      "format": "Image",
+      "start": "2026-09-30",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2985275655153105",
+      "media": {
+        "src": "images/batch3-2985275655153105.jpg",
+        "poster": "images/batch3-2985275655153105.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16 flat lilac field, huge plum headline 'CFOs, it's your turn for a treat', cut-out kitchen appliance bleeding off right edge, yellow starburst sticker 'DEMO RIPPLING SPEND!', offer line below. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "Calling out a role with a treat framing makes a demo feel like a perk.",
+        "proofShown": "Reward terms are advertiser claims not shown in full.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1696128534975410",
+      "slug": "rippling-1696128534975410",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Gradient lead magnet with slide stack",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Gradient lead magnet with slide stack",
+      "format": "Image",
+      "start": "2026-08-04",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1696128534975410",
+      "media": {
+        "src": "images/batch3-1696128534975410.jpg",
+        "poster": "images/batch3-1696128534975410.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Download"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, blush-to-plum-to-black gradient, wordmark top left, white headline 'The board deck used by a $20B company', orange 'Download it today' button, stacked slide mockup with blue bar chart in lower half. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "Offering an insider artefact trades a download for a lead.",
+        "proofShown": "Shows slide mockups; company valuation is an advertiser claim.",
+        "CTA": "Download",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "956112380504788",
+      "slug": "rippling-956112380504788",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Before-after to-do checklist panel",
+      "brand": "Rippling",
+      "page": "Rippling",
+      "angle": "Before-after to-do checklist panel",
+      "format": "Image",
+      "start": "2026-05-12",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=956112380504788",
+      "media": {
+        "src": "images/batch3-956112380504788.jpg",
+        "poster": "images/batch3-956112380504788.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Rippling",
+        "buyer": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, deep plum panel with wavy stamp edge on cream, white headline 'Your To-Do List, Simplified:', two-column BEFORE checklist of four chores versus AFTER single ticked 'Run Rippling' with pointing emoji. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "HR and payroll software",
+        "audience": "HR, IT and finance leaders",
+        "problem": "Running people operations across too many disconnected tools",
+        "offer": "Unified HR, payroll, IT and spend platform",
+        "buyingMotivation": "Consolidate admin work into one system",
+        "hook": "Four chores collapsing into one tick dramatises consolidation.",
+        "proofShown": "A checklist graphic; no time saving is measured.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1023963033591528",
+      "slug": "lemonade-1023963033591528",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Neon line-art cake on charcoal",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Neon line-art cake on charcoal",
+      "format": "Image",
+      "start": "2026-07-02",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1023963033591528",
+      "media": {
+        "src": "images/batch3-1023963033591528.jpg",
+        "poster": "images/batch3-1023963033591528.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: charcoal field with a soft magenta glow, hand-drawn two-tier dark cake with glowing hot-pink '25' candles and spark marks, rounded white line 'We're not mad you're under 25.', script wordmark. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "Reframing a group usually penalised for age with humour builds goodwill.",
+        "proofShown": "Illustration only; pricing claims are in the ad text.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1517266290216639",
+      "slug": "lemonade-1517266290216639",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Line-art pet with pink accessory",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Line-art pet with pink accessory",
+      "format": "Image",
+      "start": "2026-12-02",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1517266290216639",
+      "media": {
+        "src": "images/batch3-1517266290216639.jpg",
+        "poster": "images/batch3-1517266290216639.jpg",
+        "width": 617,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16 white field, grey line-art puppy sitting in a translucent hot-pink cone with pink sparkles, two-line grey copy 'Pet Insurance doesn't protect your puppy from accidents. It protects you from the vet bill.', script wordmark. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "A set-up and twist reframes insurance as protection from bills, not accidents.",
+        "proofShown": "Savings claim is an advertiser claim in the caption.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "999109036065035",
+      "slug": "lemonade-999109036065035",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Greyscale four-panel bedtime comic",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Greyscale four-panel bedtime comic",
+      "format": "Image",
+      "start": "2026-06-14",
+      "copies": 4,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=999109036065035",
+      "media": {
+        "src": "images/batch3-999109036065035.jpg",
+        "poster": "images/batch3-999109036065035.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16 greyscale four-panel comic, a cartoon brain with googly eyes nags a cartoon sleeper in bed through speech bubbles, punchline bubble about car insurance charging while you sleep, script wordmark. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "An inner-monologue comic makes paying for unused car time feel absurd.",
+        "proofShown": "Comic only; usage-based pricing is an advertiser claim.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1716878253341736",
+      "slug": "lemonade-1716878253341736",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Dog-as-bar-chart line art",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Dog-as-bar-chart line art",
+      "format": "Image",
+      "start": "2026-12-02",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1716878253341736",
+      "media": {
+        "src": "images/batch3-1716878253341736.jpg",
+        "poster": "images/batch3-1716878253341736.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16 white field, line-art dachshund in a very long pink sweater used as a bar chart, pink bracket 'How much you can save' versus short grey bracket 'How much you spend', script wordmark. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "Turning a long dog into a bar chart makes a savings ratio memorable.",
+        "proofShown": "Savings ratio is an advertiser claim.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2374763366629146",
+      "slug": "lemonade-2374763366629146",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Hand-drawn object with surprised face, plum glow",
+      "brand": "Lemonade",
+      "page": "Lemonade",
+      "angle": "Hand-drawn object with surprised face, plum glow",
+      "format": "Image",
+      "start": "2026-10-19",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2374763366629146",
+      "media": {
+        "src": "images/batch3-2374763366629146.jpg",
+        "poster": "images/batch3-2374763366629146.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Lemonade",
+        "buyer": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Get Quote"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: deep plum vignette, hand-drawn coiled charging cable with a plug face that looks surprised, hot-pink rim light, white two-line pun 'Charge more. Be charged less.' bottom left, script wordmark bottom right. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Insurance and insurance agency services",
+        "audience": "Pet owners, drivers and renters shopping for insurance",
+        "problem": "Insurance that feels expensive, slow or unfair",
+        "offer": "App-based pet, car, home and renters insurance",
+        "buyingMotivation": "Get coverage that feels fair and easy",
+        "hook": "A double-meaning pun links an EV habit to a lower bill.",
+        "proofShown": "Discount is an advertiser claim.",
+        "CTA": "Get Quote",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1556986939362877",
+      "slug": "magic-spoon-1556986939362877",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Macro pill banner over cropped bowl",
+      "brand": "Magic Spoon",
+      "page": "Magic Spoon Cereal",
+      "angle": "Macro pill banner over cropped bowl",
+      "format": "Image",
+      "start": "2026-07-01",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1556986939362877",
+      "media": {
+        "src": "images/batch3-1556986939362877.jpg",
+        "poster": "images/batch3-1556986939362877.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Magic Spoon",
+        "buyer": "Health-conscious adults who miss sweet breakfast foods",
+        "problem": "Favourite breakfast foods are high in sugar and low in protein",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, sky-to-lilac gradient over an orange base, big white pill banner with purple circle '15g PROTEIN' plus '6g FIBER | 1g SUGAR', close-cropped yellow bowl of oatmeal with banana slices, purple ribbon 'Enjoy hot or as overnight oats!'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Food and snacks",
+        "audience": "Health-conscious adults who miss sweet breakfast foods",
+        "problem": "Favourite breakfast foods are high in sugar and low in protein",
+        "offer": "High-protein, low-sugar cereal, oatmeal and snacks",
+        "buyingMotivation": "Enjoy comfort food that fits their goals",
+        "hook": "A macro stat banner turns a comfort food into a performance choice.",
+        "proofShown": "Nutrition figures are advertiser claims; not verified here.",
+        "CTA": "Shop Now",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1729957218958042",
+      "slug": "magic-spoon-1729957218958042",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Cascading product pile under gradient",
+      "brand": "Magic Spoon",
+      "page": "Magic Spoon Cereal",
+      "angle": "Cascading product pile under gradient",
+      "format": "Image",
+      "start": "2026-12-15",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1729957218958042",
+      "media": {
+        "src": "images/batch3-1729957218958042.jpg",
+        "poster": "images/batch3-1729957218958042.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Magic Spoon",
+        "buyer": "Health-conscious adults who miss sweet breakfast foods",
+        "problem": "Favourite breakfast foods are high in sugar and low in protein",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, cereal squares cascading from the top edge as a cut-out product pile, lilac-to-sky gradient, condensed violet headline 'Introducing Cinnamon Crunch Squares!' with one-line subhead. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Food and snacks",
+        "audience": "Health-conscious adults who miss sweet breakfast foods",
+        "problem": "Favourite breakfast foods are high in sugar and low in protein",
+        "offer": "High-protein, low-sugar cereal, oatmeal and snacks",
+        "buyingMotivation": "Enjoy comfort food that fits their goals",
+        "hook": "An abundance pile and the word Introducing make a flavour launch feel like news.",
+        "proofShown": "Nutrition figures are advertiser claims.",
+        "CTA": "Shop Now",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2391802854938831",
+      "slug": "magic-spoon-2391802854938831",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Frosted panel and splash bowl on violet",
+      "brand": "Magic Spoon",
+      "page": "Magic Spoon Cereal",
+      "angle": "Frosted panel and splash bowl on violet",
+      "format": "Image",
+      "start": "2026-12-02",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2391802854938831",
+      "media": {
+        "src": "images/batch3-2391802854938831.jpg",
+        "poster": "images/batch3-2391802854938831.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Magic Spoon",
+        "buyer": "Health-conscious adults who miss sweet breakfast foods",
+        "problem": "Favourite breakfast foods are high in sugar and low in protein",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, violet-to-magenta gradient, white and ice-blue headline 'Your Childhood Favorites, All Grown Up', frosted glass text panel, pink bowl of rainbow loop cereal with milk splash and iridescent spoon. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Food and snacks",
+        "audience": "Health-conscious adults who miss sweet breakfast foods",
+        "problem": "Favourite breakfast foods are high in sugar and low in protein",
+        "offer": "High-protein, low-sugar cereal, oatmeal and snacks",
+        "buyingMotivation": "Enjoy comfort food that fits their goals",
+        "hook": "Nostalgia plus an adult upgrade gives permission to indulge.",
+        "proofShown": "Nutrition claims are advertiser claims.",
+        "CTA": "Shop Now",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "30000387256216427",
+      "slug": "magic-spoon-30000387256216427",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Fanned box lineup with tiered discount pills",
+      "brand": "Magic Spoon",
+      "page": "Magic Spoon Cereal",
+      "angle": "Fanned box lineup with tiered discount pills",
+      "format": "Image",
+      "start": "2026-10-28",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=30000387256216427",
+      "media": {
+        "src": "images/batch3-30000387256216427.jpg",
+        "poster": "images/batch3-30000387256216427.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Magic Spoon",
+        "buyer": "Health-conscious adults who miss sweet breakfast foods",
+        "problem": "Favourite breakfast foods are high in sugar and low in protein",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Shop Now"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, lilac-to-violet gradient, bold white headline 'Bigger Bundle. Bigger Savings.', fanned row of four illustrated cereal boxes in 3D, three glassy pills listing the tiered discounts. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Food and snacks",
+        "audience": "Health-conscious adults who miss sweet breakfast foods",
+        "problem": "Favourite breakfast foods are high in sugar and low in protein",
+        "offer": "High-protein, low-sugar cereal, oatmeal and snacks",
+        "buyingMotivation": "Enjoy comfort food that fits their goals",
+        "hook": "Tiered pills make the bigger bundle look like the smart choice.",
+        "proofShown": "Discount tiers are advertiser claims.",
+        "CTA": "Shop Now",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2887990421571822",
+      "slug": "chime-2887990421571822",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Dreamy 3D sky with inflated bonus numerals",
+      "brand": "Chime",
+      "page": "Chime",
+      "angle": "Dreamy 3D sky with inflated bonus numerals",
+      "format": "Image",
+      "start": "2026-10-30",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2887990421571822",
+      "media": {
+        "src": "images/batch3-2887990421571822.jpg",
+        "poster": "images/batch3-2887990421571822.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Chime",
+        "buyer": "Everyday consumers looking for a fee-free bank account",
+        "problem": "Bank fees and slow access to money",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: top two-thirds a dreamy 3D sky scene: glossy inflated pink '$350' numerals inside a mint glass ring, crystal hearts, stars and soft flowers; bottom third a mint-to-green band with stacked caps 'GET A NEW MEMBER SIGN UP BONUS UP TO $350'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Consumer banking app",
+        "audience": "Everyday consumers looking for a fee-free bank account",
+        "problem": "Bank fees and slow access to money",
+        "offer": "Fee-free checking account and debit card with sign-up bonus",
+        "buyingMotivation": "Keep more of their money",
+        "hook": "An inflated reward number makes a sign-up bonus feel like a celebration.",
+        "proofShown": "Bonus amount and terms are advertiser claims.",
+        "CTA": "Sign Up",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1621174856340493",
+      "slug": "chime-1621174856340493",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Fuzzy cartoon creature paw with offer badge",
+      "brand": "Chime",
+      "page": "Chime",
+      "angle": "Fuzzy cartoon creature paw with offer badge",
+      "format": "Image",
+      "start": "2026-09-22",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1621174856340493",
+      "media": {
+        "src": "images/batch3-1621174856340493.jpg",
+        "poster": "images/batch3-1621174856340493.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Chime",
+        "buyer": "Everyday consumers looking for a fee-free bank account",
+        "problem": "Bank fees and slow access to money",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16, deep forest green, a fuzzy 3D green monster paw (a cartoon creature, not human) gripping a black debit card, yellow scalloped 'LIMITED Time Offer' badge, white headline 'Something extra special is lurking', big mint '$350*'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Consumer banking app",
+        "audience": "Everyday consumers looking for a fee-free bank account",
+        "problem": "Bank fees and slow access to money",
+        "offer": "Fee-free checking account and debit card with sign-up bonus",
+        "buyingMotivation": "Keep more of their money",
+        "hook": "A lurking-creature teaser adds mystery to a cash bonus.",
+        "proofShown": "Bonus and terms are advertiser claims.",
+        "CTA": "Sign Up",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "929742639792956",
+      "slug": "chime-929742639792956",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Inflated green numerals on hot pink",
+      "brand": "Chime",
+      "page": "Chime",
+      "angle": "Inflated green numerals on hot pink",
+      "format": "Image",
+      "start": "2026-09-22",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=929742639792956",
+      "media": {
+        "src": "images/batch3-929742639792956.jpg",
+        "poster": "images/batch3-929742639792956.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Chime",
+        "buyer": "Everyday consumers looking for a fee-free bank account",
+        "problem": "Bank fees and slow access to money",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16 flat hot-pink field, white 'Get up to', huge glossy inflated green 3D '$350' numerals with soft shadow, two short white lines underneath, tiny legal text. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Consumer banking app",
+        "audience": "Everyday consumers looking for a fee-free bank account",
+        "problem": "Bank fees and slow access to money",
+        "offer": "Fee-free checking account and debit card with sign-up bonus",
+        "buyingMotivation": "Keep more of their money",
+        "hook": "One giant complementary-coloured number stops the scroll.",
+        "proofShown": "Bonus amount is an advertiser claim.",
+        "CTA": "Sign Up",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1191731010044918",
+      "slug": "chime-1191731010044918",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Garden hill with 3D numerals and cartoon bee",
+      "brand": "Chime",
+      "page": "Chime",
+      "angle": "Garden hill with 3D numerals and cartoon bee",
+      "format": "Image",
+      "start": "2026-12-09",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1191731010044918",
+      "media": {
+        "src": "images/batch3-1191731010044918.jpg",
+        "poster": "images/batch3-1191731010044918.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Chime",
+        "buyer": "Everyday consumers looking for a fee-free bank account",
+        "problem": "Bank fees and slow access to money",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "cartoon",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, pink sky over a curved green hill, chunky white-and-pink 3D '$250*' numerals planted among pink cosmos flowers and a cartoon bee, white headline 'Get up to $250 in minutes', outlined pill with two check items. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Consumer banking app",
+        "audience": "Everyday consumers looking for a fee-free bank account",
+        "problem": "Bank fees and slow access to money",
+        "offer": "Fee-free checking account and debit card with sign-up bonus",
+        "buyingMotivation": "Keep more of their money",
+        "hook": "A garden of growth around the number makes a bonus feel natural and easy.",
+        "proofShown": "Bonus amount is an advertiser claim.",
+        "CTA": "Sign Up",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1170506222241624",
+      "slug": "chime-1170506222241624",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Floating metal cards in blue sky",
+      "brand": "Chime",
+      "page": "Chime",
+      "angle": "Floating metal cards in blue sky",
+      "format": "Image",
+      "start": "2026-12-09",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1170506222241624",
+      "media": {
+        "src": "images/batch3-1170506222241624.jpg",
+        "poster": "images/batch3-1170506222241624.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Chime",
+        "buyer": "Everyday consumers looking for a fee-free bank account",
+        "problem": "Bank fees and slow access to money",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Sign Up"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, soft blue sky with clouds, three brushed-metal debit cards (black, silver, green) floating and glinting in mid-air, dark green headline about fee-free banking and airport lounge perks, bonus line below. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Consumer banking app",
+        "audience": "Everyday consumers looking for a fee-free bank account",
+        "problem": "Bank fees and slow access to money",
+        "offer": "Fee-free checking account and debit card with sign-up bonus",
+        "buyingMotivation": "Keep more of their money",
+        "hook": "Cards in the sky tie everyday banking to travel perks.",
+        "proofShown": "Perks are advertiser claims.",
+        "CTA": "Sign Up",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2206629486943140",
+      "slug": "squarespace-2206629486943140",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Rust gradient with website mockup and search chip",
+      "brand": "Squarespace",
+      "page": "Squarespace",
+      "angle": "Rust gradient with website mockup and search chip",
+      "format": "Image",
+      "start": "2026-10-28",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2206629486943140",
+      "media": {
+        "src": "images/batch3-2206629486943140.jpg",
+        "poster": "images/batch3-2206629486943140.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Squarespace",
+        "buyer": "Small business owners and creators building a web presence",
+        "problem": "Getting a professional website and online store live",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Search Domain"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square, rust-red gradient, centered logo, serif headline 'Get your dream domain, from $10.', cream 'SEARCH DOMAIN' button, cropped portfolio website mockup with product photo of a red power strip and a floating domain search chip 'Exact Match'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Website builder",
+        "audience": "Small business owners and creators building a web presence",
+        "problem": "Getting a professional website and online store live",
+        "offer": "Website builder, domains and online store tools",
+        "buyingMotivation": "Launch a polished site without a developer",
+        "hook": "A dream-plus-price headline makes a domain feel affordable and personal.",
+        "proofShown": "Price is an advertiser claim.",
+        "CTA": "Search Domain",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2698776623905780",
+      "slug": "squarespace-2698776623905780",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Navy blur with score ring dashboard card",
+      "brand": "Squarespace",
+      "page": "Squarespace",
+      "angle": "Navy blur with score ring dashboard card",
+      "format": "Image",
+      "start": "2026-12-14",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2698776623905780",
+      "media": {
+        "src": "images/batch3-2698776623905780.jpg",
+        "poster": "images/batch3-2698776623905780.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Squarespace",
+        "buyer": "Small business owners and creators building a web presence",
+        "problem": "Getting a professional website and online store live",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Start Building"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: navy-to-slate blurred gradient, centered white headline, white 'START BUILDING NOW' button, single dashboard card 'SEO / AI Visibility' with a teal 100% ring and two floating check chips. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Website builder",
+        "audience": "Small business owners and creators building a web presence",
+        "problem": "Getting a professional website and online store live",
+        "offer": "Website builder, domains and online store tools",
+        "buyingMotivation": "Launch a polished site without a developer",
+        "hook": "A full ring score promises visibility in a new channel.",
+        "proofShown": "Score is illustrative UI.",
+        "CTA": "Start Building",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1845223053154631",
+      "slug": "squarespace-1845223053154631",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Teal stack of store UI with stat headline",
+      "brand": "Squarespace",
+      "page": "Squarespace",
+      "angle": "Teal stack of store UI with stat headline",
+      "format": "Image",
+      "start": "2026-11-19",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1845223053154631",
+      "media": {
+        "src": "images/batch3-1845223053154631.jpg",
+        "poster": "images/batch3-1845223053154631.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Squarespace",
+        "buyer": "Small business owners and creators building a web presence",
+        "problem": "Getting a professional website and online store live",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Start Free Trial"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: deep teal gradient, plant shop website hero and product card cropped at top, big white stat headline 'Join the 220,000 Online Stores', logo, 'Added to cart!' popup over a product grid at bottom. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Website builder",
+        "audience": "Small business owners and creators building a web presence",
+        "problem": "Getting a professional website and online store live",
+        "offer": "Website builder, domains and online store tools",
+        "buyingMotivation": "Launch a polished site without a developer",
+        "hook": "A big store count plus a cart popup signals momentum.",
+        "proofShown": "Store count is an advertiser claim.",
+        "CTA": "Start Free Trial",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1815535652820223",
+      "slug": "squarespace-1815535652820223",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Oversized checkout cards over blur",
+      "brand": "Squarespace",
+      "page": "Squarespace",
+      "angle": "Oversized checkout cards over blur",
+      "format": "Image",
+      "start": "2026-11-17",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1815535652820223",
+      "media": {
+        "src": "images/batch3-1815535652820223.jpg",
+        "poster": "images/batch3-1815535652820223.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Squarespace",
+        "buyer": "Small business owners and creators building a web presence",
+        "problem": "Getting a professional website and online store live",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Start Free Trial"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: heavily blurred colorful photo backdrop, white headline 'free 14-day trial', two oversized store UI cards bleeding off the edges: 'ADDED TO CART!' with checkout button and countdown, and a shoulder bag product tile. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Website builder",
+        "audience": "Small business owners and creators building a web presence",
+        "problem": "Getting a professional website and online store live",
+        "offer": "Website builder, domains and online store tools",
+        "buyingMotivation": "Launch a polished site without a developer",
+        "hook": "Giant cart UI makes selling feel immediate.",
+        "proofShown": "Trial terms are advertiser claims.",
+        "CTA": "Start Free Trial",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1440525661510115",
+      "slug": "clickup-1440525661510115",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Off-white manifesto with app tile row",
+      "brand": "ClickUp",
+      "page": "ClickUp",
+      "angle": "Off-white manifesto with app tile row",
+      "format": "Image",
+      "start": "2026-09-17",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1440525661510115",
+      "media": {
+        "src": "images/batch3-1440525661510115.jpg",
+        "poster": "images/batch3-1440525661510115.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "ClickUp",
+        "buyer": "Teams and managers juggling work across many tools",
+        "problem": "Too many apps and AI tools for one job",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: warm off-white field, huge heavy black sans headline 'Top AI Models. One Workspace.', row of three rounded app tiles with partner model logos, short three-line subhead, hairline rule, logo plus CTA line in footer. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Work management software",
+        "audience": "Teams and managers juggling work across many tools",
+        "problem": "Too many apps and AI tools for one job",
+        "offer": "All-in-one workspace with AI agents and calendar",
+        "buyingMotivation": "Consolidate work and let AI do the busywork",
+        "hook": "Consolidation framed as a bold statement sells one workspace.",
+        "proofShown": "Typographic claim; no metrics shown.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2686327248451608",
+      "slug": "clickup-2686327248451608",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Phone notes confession screenshot",
+      "brand": "ClickUp",
+      "page": "ClickUp",
+      "angle": "Phone notes confession screenshot",
+      "format": "Image",
+      "start": "2026-09-17",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2686327248451608",
+      "media": {
+        "src": "images/batch3-2686327248451608.jpg",
+        "poster": "images/batch3-2686327248451608.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "ClickUp",
+        "buyer": "Teams and managers juggling work across many tools",
+        "problem": "Too many apps and AI tools for one job",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: faithful phone Notes-app screenshot: status bar, yellow 'Productivity Hacks' back link and icons, bold confession headline 'My CEO thinks I'm an Expert Project Manager but I literally just type one sentence into ClickUp:', three short plain lines. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Work management software",
+        "audience": "Teams and managers juggling work across many tools",
+        "problem": "Too many apps and AI tools for one job",
+        "offer": "All-in-one workspace with AI agents and calendar",
+        "buyingMotivation": "Consolidate work and let AI do the busywork",
+        "hook": "A confession screenshot reads as a peer tip, not an ad.",
+        "proofShown": "No product proof shown.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "4593270260907674",
+      "slug": "clickup-4593270260907674",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Rainbow-blur strip with oversized calendar UI",
+      "brand": "ClickUp",
+      "page": "ClickUp",
+      "angle": "Rainbow-blur strip with oversized calendar UI",
+      "format": "Image",
+      "start": "2026-09-17",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=4593270260907674",
+      "media": {
+        "src": "images/batch3-4593270260907674.jpg",
+        "poster": "images/batch3-4593270260907674.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "ClickUp",
+        "buyer": "Teams and managers juggling work across many tools",
+        "problem": "Too many apps and AI tools for one job",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: white field with a rainbow blur strip at the top, app icon, two-line headline with the second line in a violet-to-blue gradient 'Your to-do list, scheduled automatically', large calendar product UI bleeding off the right and bottom edges with AI Notetaker card. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Work management software",
+        "audience": "Teams and managers juggling work across many tools",
+        "problem": "Too many apps and AI tools for one job",
+        "offer": "All-in-one workspace with AI agents and calendar",
+        "buyingMotivation": "Consolidate work and let AI do the busywork",
+        "hook": "An automatic-scheduling headline paired with real UI makes AI feel concrete.",
+        "proofShown": "UI is illustrative.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1076960725087231",
+      "slug": "clickup-1076960725087231",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Marker-underlined hot-take headline",
+      "brand": "ClickUp",
+      "page": "ClickUp",
+      "angle": "Marker-underlined hot-take headline",
+      "format": "Image",
+      "start": "2026-09-17",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1076960725087231",
+      "media": {
+        "src": "images/batch3-1076960725087231.jpg",
+        "poster": "images/batch3-1076960725087231.jpg",
+        "width": 879,
+        "height": 1100
+      },
+      "reference": {
+        "product": "ClickUp",
+        "buyer": "Teams and managers juggling work across many tools",
+        "problem": "Too many apps and AI tools for one job",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: warm off-white field, ultra-heavy tight black headline filling the top two thirds 'Using 3 AI tools for 1 task is a lot', hand-drawn marker underline, four-line subhead, second marker line, logo plus CTA footer. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Work management software",
+        "audience": "Teams and managers juggling work across many tools",
+        "problem": "Too many apps and AI tools for one job",
+        "offer": "All-in-one workspace with AI agents and calendar",
+        "buyingMotivation": "Consolidate work and let AI do the busywork",
+        "hook": "Naming the tool-juggling pain in a hot take earns the click.",
+        "proofShown": "Typographic claim only.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2007420656349244",
+      "slug": "shopify-2007420656349244",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Bubblegum split blocks with text seal",
+      "brand": "Shopify",
+      "page": "Shopify",
+      "angle": "Bubblegum split blocks with text seal",
+      "format": "Image",
+      "start": "2024-06-24",
+      "copies": 3,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2007420656349244",
+      "media": {
+        "src": "images/batch3-2007420656349244.jpg",
+        "poster": "images/batch3-2007420656349244.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Shopify",
+        "buyer": "Online and retail merchants",
+        "problem": "Growing sales across channels with limited time",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16 split into two rounded color blocks: big bubblegum-pink panel with circular 'SHOPIFY EDITIONS' text seal and bag icon, light sans copy with one giant word 'UNIFIED', arrow link line; smaller coral footer block 'SHOPIFY EDITIONS SUMMER '24'. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Ecommerce platform",
+        "audience": "Online and retail merchants",
+        "problem": "Growing sales across channels with limited time",
+        "offer": "Commerce platform, product updates and AI tools",
+        "buyingMotivation": "Sell more with less effort",
+        "hook": "A single giant theme word sums up a release of many updates.",
+        "proofShown": "Update count is an advertiser claim.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1142442500423985",
+      "slug": "shopify-1142442500423985",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Black field ringed by textured 3D spheres",
+      "brand": "Shopify",
+      "page": "Shopify",
+      "angle": "Black field ringed by textured 3D spheres",
+      "format": "Image",
+      "start": "2024-06-24",
+      "copies": 3,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1142442500423985",
+      "media": {
+        "src": "images/batch3-1142442500423985.jpg",
+        "poster": "images/batch3-1142442500423985.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Shopify",
+        "buyer": "Online and retail merchants",
+        "problem": "Growing sales across channels with limited time",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16 black field ringed by monochrome 3D abstract spheres (wireframe, particle, fur, code-textured, glossy purple), centered circular 'SHOPIFY EDITIONS' text seal with teal bag icon, three-line white copy. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Ecommerce platform",
+        "audience": "Online and retail merchants",
+        "problem": "Growing sales across channels with limited time",
+        "offer": "Commerce platform, product updates and AI tools",
+        "buyingMotivation": "Sell more with less effort",
+        "hook": "Varied textures signal many different updates in one release.",
+        "proofShown": "Update count is an advertiser claim.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1531021335877636",
+      "slug": "shopify-1531021335877636",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Split guide card with glossy button",
+      "brand": "Shopify",
+      "page": "Shopify",
+      "angle": "Split guide card with glossy button",
+      "format": "Image",
+      "start": "2026-12-03",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1531021335877636",
+      "media": {
+        "src": "images/batch3-1531021335877636.jpg",
+        "poster": "images/batch3-1531021335877636.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Shopify",
+        "buyer": "Online and retail merchants",
+        "problem": "Growing sales across channels with limited time",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square split: top half off-white with a two-line black title 'Shopify Buy Button setup guide' and wordmark, bottom half a blurred red-pink-amber gradient holding one glossy blue 'Buy' button. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Ecommerce platform",
+        "audience": "Online and retail merchants",
+        "problem": "Growing sales across channels with limited time",
+        "offer": "Commerce platform, product updates and AI tools",
+        "buyingMotivation": "Sell more with less effort",
+        "hook": "A single glossy object turns a how-to article into a visual.",
+        "proofShown": "Content offer; no claims.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1460755685896067",
+      "slug": "shopify-1460755685896067",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Black field with interlocking chat card",
+      "brand": "Shopify",
+      "page": "Shopify",
+      "angle": "Black field with interlocking chat card",
+      "format": "Image",
+      "start": "2026-09-30",
+      "copies": 6,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1460755685896067",
+      "media": {
+        "src": "images/batch3-1460755685896067.jpg",
+        "poster": "images/batch3-1460755685896067.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Shopify",
+        "buyer": "Online and retail merchants",
+        "problem": "Growing sales across channels with limited time",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "product-demo",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "product-demo",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16 black field, one white chat card where a giant headline 'The AI that helps you sell more' interlocks with chat bubbles (question, answer, linked report chip) and an 'Ask anything' input bar. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Ecommerce platform",
+        "audience": "Online and retail merchants",
+        "problem": "Growing sales across channels with limited time",
+        "offer": "Commerce platform, product updates and AI tools",
+        "buyingMotivation": "Sell more with less effort",
+        "hook": "Headline as part of the chat shows the AI answering for you.",
+        "proofShown": "Illustrative chat; no outcome verified.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1863173148265191",
+      "slug": "shopify-1863173148265191",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Split guide card with neon zigzag arrow",
+      "brand": "Shopify",
+      "page": "Shopify",
+      "angle": "Split guide card with neon zigzag arrow",
+      "format": "Image",
+      "start": "2026-12-03",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1863173148265191",
+      "media": {
+        "src": "images/batch3-1863173148265191.jpg",
+        "poster": "images/batch3-1863173148265191.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Shopify",
+        "buyer": "Online and retail merchants",
+        "problem": "Growing sales across channels with limited time",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square split: top half black with white title '23 strategies to increase sales' and wordmark, bottom half an electric violet-to-magenta gradient with a glowing cyan zigzag arrow rising to the top right. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Ecommerce platform",
+        "audience": "Online and retail merchants",
+        "problem": "Growing sales across channels with limited time",
+        "offer": "Commerce platform, product updates and AI tools",
+        "buyingMotivation": "Sell more with less effort",
+        "hook": "A rising neon arrow visualises the growth the guide promises.",
+        "proofShown": "Content offer; no claims.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1047233474475725",
+      "slug": "klarna-1047233474475725",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Tilted metal card on off-white",
+      "brand": "Klarna",
+      "page": "Klarna",
+      "angle": "Tilted metal card on off-white",
+      "format": "Image",
+      "start": "2026-07-20",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1047233474475725",
+      "media": {
+        "src": "images/batch3-1047233474475725.jpg",
+        "poster": "images/batch3-1047233474475725.jpg",
+        "width": 900,
+        "height": 901
+      },
+      "reference": {
+        "product": "Klarna",
+        "buyer": "Online shoppers",
+        "problem": "Ordinary cards and checkout feel dull and unrewarding",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: square off-white field, tight ultra-bold navy headline top left 'This isn't a boring bank card.', one tall rose-gold metal card tilted toward the viewer down the right side, one-line body, pink rounded wordmark tile, small legal block. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Shopping and payments app",
+        "audience": "Online shoppers",
+        "problem": "Ordinary cards and checkout feel dull and unrewarding",
+        "offer": "Shopping app with card, cashback and flexible payment options",
+        "buyingMotivation": "Get rewarded for shopping they already do",
+        "hook": "A contrary headline repositions a utility as a fashion item.",
+        "proofShown": "No terms shown; advertiser claim.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "1384504647014826",
+      "slug": "klarna-1384504647014826",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Navy split with velvet product steps and 3D multiplier",
+      "brand": "Klarna",
+      "page": "Klarna",
+      "angle": "Navy split with velvet product steps and 3D multiplier",
+      "format": "Image",
+      "start": "2026-12-14",
+      "copies": 2,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=1384504647014826",
+      "media": {
+        "src": "images/batch3-1384504647014826.jpg",
+        "poster": "images/batch3-1384504647014826.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Klarna",
+        "buyer": "Online shoppers",
+        "problem": "Ordinary cards and checkout feel dull and unrewarding",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: tall 9:16 split: top half deep navy with bold white headline 'Get 4x cashback for a day', pink wordmark tile and date line; bottom half a staged product set on plum velvet steps with a giant matte pink 3D '4x' in the center. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Shopping and payments app",
+        "audience": "Online shoppers",
+        "problem": "Ordinary cards and checkout feel dull and unrewarding",
+        "offer": "Shopping app with card, cashback and flexible payment options",
+        "buyingMotivation": "Get rewarded for shopping they already do",
+        "hook": "A sculptural multiplier on a premium set makes a one-day promo feel like an event.",
+        "proofShown": "Offer and date are advertiser claims.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
+    },
+    {
+      "id": "2329364951130353",
+      "slug": "klarna-2329364951130353",
+      "styleId": "benefit-graphic",
+      "observedStyle": "Urgency-first variant of velvet steps set",
+      "brand": "Klarna",
+      "page": "Klarna",
+      "angle": "Urgency-first variant of velvet steps set",
+      "format": "Image",
+      "start": "2026-12-14",
+      "copies": null,
+      "readDate": "2026-12-16",
+      "source": "https://www.facebook.com/ads/library/?id=2329364951130353",
+      "media": {
+        "src": "images/batch3-2329364951130353.jpg",
+        "poster": "images/batch3-2329364951130353.jpg",
+        "width": 618,
+        "height": 1100
+      },
+      "reference": {
+        "product": "Klarna",
+        "buyer": "Online shoppers",
+        "problem": "Ordinary cards and checkout feel dull and unrewarding",
+        "tried": "Their existing way of completing this task",
+        "promise": "Supply your own verified benefit",
+        "cta": "Learn More"
+      },
+      "contentType": "brand-graphic",
+      "publication": {
+        "status": "published",
+        "reason": "Full still visually reviewed for the selected style; no realistic-looking people."
+      },
+      "visualReview": {
+        "status": "approved",
+        "category": "graphic",
+        "realisticPeople": false,
+        "reviewedAt": "2026-12-16",
+        "scope": "Full still image",
+        "notes": "Full creative reviewed on Meta Ad Library: same staged set as its sibling: navy top half with bold white 'Limited time offer' and a two-line date subhead, plum velvet product steps with giant pink 3D '4x' below; urgency-first headline variant. Designed graphic, product/interface demo or cartoon; no realistic human imagery visible."
+      },
+      "aiProvenance": {
+        "status": "unverified",
+        "sources": []
+      },
+      "evidence": {
+        "observedActive": true,
+        "winningVerified": false,
+        "performanceVerified": false
+      },
+      "collectionBatch": "style-expansion-3",
+      "strategy": {
+        "category": "Shopping and payments app",
+        "audience": "Online shoppers",
+        "problem": "Ordinary cards and checkout feel dull and unrewarding",
+        "offer": "Shopping app with card, cashback and flexible payment options",
+        "buyingMotivation": "Get rewarded for shopping they already do",
+        "hook": "Testing urgency-first against offer-first copy on the same art.",
+        "proofShown": "Offer and date are advertiser claims.",
+        "CTA": "Learn More",
+        "inspection": "Complete still creative and public Meta card inspected on Dec 16, 2026. Audience, motivation and hook are editorial interpretations; targeting and performance are unknown.",
+        "adaptation": "Keep the visual mechanism, then use your own product, interface, numbers and offer. Create original copy and visuals and replace every claim with your own evidence."
+      }
     }
   ],
-  "latestReadDate": "2026-12-14",
+  "latestReadDate": "2026-12-16",
   "eligibilityPolicy": {
     "version": 2,
     "selectionMode": "visual-style",

@@ -1951,5 +1951,1234 @@
       "The miniature environment supports the product mood without turning into a travel scene or adding people.",
       "Two short text beats are readable on a phone and use entirely original wording."
     ]
+  },
+  "1105577812248846": {
+    "title": "Blurred-gradient workflow cards",
+    "mood": "Calm, controlled, quietly premium",
+    "composition": "Short two-line white headline in the top third; below it two floating interface cards stacked diagonally and joined by a single action button with a pointer cursor, leaving soft empty gradient around them.",
+    "palette": [
+      "#7d5c52",
+      "#b29f8f",
+      "#867872",
+      "#ffffff"
+    ],
+    "rendering": "Simplified product UI cards with rounded corners and clean form fields, floating over a heavily blurred colour field.",
+    "lighting": "Soft diffuse glow from the upper left; cards carry gentle drop shadows only.",
+    "typography": "Large white grotesk headline in sentence case, tight leading; tiny UI labels inside the cards.",
+    "texture": "Smooth out-of-focus gradient with faint grain; crisp vector UI on top.",
+    "prompt": "Create an original 4:5 ad for {{product}}. Use a blurred warm-to-slate gradient, a two-line white headline stating {{promise}}, and two floating rounded interface cards from your own product showing one request and one approval, joined by a small button and cursor. Close with {{cta}} in the caption, not on the art. Use your own interface and numbers only. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build a soft blurred gradient from a warm earth tone to a cool grey.",
+      "Write a two-line headline about your own workflow outcome and set it in white near the top.",
+      "Recreate two simplified cards from your own product showing a before state and an action, offset diagonally with soft shadows.",
+      "Add one button and a cursor between the cards, then export with wide margins."
+    ],
+    "checks": [
+      "Only two cards and one action are visible.",
+      "The gradient stays blurred so the UI reads first.",
+      "All interface text and numbers come from your own product."
+    ]
+  },
+  "29895819873336825": {
+    "title": "Olive dashboard with floating stat chips",
+    "mood": "Measured, analytical, reassuring",
+    "composition": "Headline across the top third; a single dashboard card fills the lower half with two small stat chips breaking out of its edges.",
+    "palette": [
+      "#4a5449",
+      "#727e68",
+      "#ffffff",
+      "#d8dccf"
+    ],
+    "rendering": "Clean product dashboard rendered flat, with chart bars and two pulled-out callout chips that overlap the card edge.",
+    "lighting": "Even soft light over a blurred olive field; chips lifted with small shadows.",
+    "typography": "Two-line white headline, short and declarative; small grey UI labels and one large numeric value per chip.",
+    "texture": "Matte blurred backdrop; razor-sharp UI.",
+    "prompt": "Design an original 4:5 graphic for {{product}}. On a muted blurred olive field, set a short white headline about {{problem}} and {{promise}}. Show one dashboard card from your own product with a simple chart, then pull two stat chips out over its edges. Use only figures you can support. End the caption with {{cta}}. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Blur a muted green field with slight tonal variation.",
+      "Set a punchy two-line headline in white at the top.",
+      "Place one clean dashboard card with a bar chart in the lower half.",
+      "Duplicate two key numbers into floating chips that overlap the card edges, then check every figure is your own."
+    ],
+    "checks": [
+      "One dashboard, two chips, nothing more.",
+      "Chips overlap the card to create depth.",
+      "No borrowed logos or vendor names appear."
+    ]
+  },
+  "1654553759801353": {
+    "title": "Acid-yellow poster with framed product panel",
+    "mood": "Loud, confident, offer-led",
+    "composition": "Bold black headline across the top; a black rounded panel in the middle holds one studio product shot; an outlined pill line beneath carries the offer; wordmark bottom right.",
+    "palette": [
+      "#e4f220",
+      "#000000",
+      "#5e622d",
+      "#ffffff"
+    ],
+    "rendering": "Flat poster layout with one isolated studio product image inside a dark rounded frame.",
+    "lighting": "Flat colour background; product lit softly inside the black panel.",
+    "typography": "Heavy black sans headline set large; offer in a thin outlined pill.",
+    "texture": "Flat saturated ink colour; no gradient.",
+    "prompt": "Create an original 4:5 poster for {{product}} aimed at {{buyer}}. Fill the frame with a flat acid yellow, set a heavy black headline naming the segment you serve, place one studio shot of your own incentive or product inside a black rounded panel, and put {{cta}} in an outlined pill below. No borrowed products or logos. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Fill the canvas with one flat high-visibility yellow.",
+      "Set a short heavy black headline naming who it is for.",
+      "Place one isolated product image of your own on a black rounded panel in the centre.",
+      "Add the offer line in a thin outlined pill and a small wordmark at bottom right."
+    ],
+    "checks": [
+      "Only two colours dominate: yellow and black.",
+      "The panel and pill share the same corner radius.",
+      "The incentive shown is one you actually offer."
+    ]
+  },
+  "3734886753330572": {
+    "title": "Oversized report mockup with patterned cover",
+    "mood": "Editorial, authoritative, lead-magnet",
+    "composition": "A 3D book or report mockup sits large and angled, bleeding off the top and right; a small tag reads as a label; bold headline and a yellow pill button sit in the clear lower left.",
+    "palette": [
+      "#e3e5e5",
+      "#2f6f6a",
+      "#d4a531",
+      "#111111"
+    ],
+    "rendering": "Photoreal 3D report mockup with a bold geometric tile pattern on the cover, against a pale studio backdrop.",
+    "lighting": "Soft studio top light with a long gentle shadow under the report.",
+    "typography": "Heavy black sans headline in two or three lines; small uppercase tag; pill button label in bold.",
+    "texture": "Clean paper texture on the cover; plain pale backdrop.",
+    "prompt": "Create an original square ad for a guide or report from {{product}}. Show a large angled 3D report mockup with your own geometric cover pattern bleeding off the frame, a small NEW tag, a bold black headline that names what {{buyer}} will learn, and a yellow pill reading {{cta}}. Use only your own cover art. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Design an original geometric tile pattern for the cover in two contrasting colours.",
+      "Render or mock up the report at a steep angle so it crops off two edges.",
+      "Set a bold three-line headline in the clear corner.",
+      "Add a small tag and a yellow pill button, then keep partner logos only if you have rights to them."
+    ],
+    "checks": [
+      "The report is cropped, not fully shown.",
+      "Cover pattern is original and high contrast.",
+      "The headline promises only what the guide contains."
+    ]
+  },
+  "1425470369083562": {
+    "title": "Logo-wall gradient with tilted metal card",
+    "mood": "Trustworthy, established, sector-specific",
+    "composition": "White headline across the top; two rows of white customer logos in the middle; a large black metal card tilted in 3D crops off the right edge at the bottom.",
+    "palette": [
+      "#16315e",
+      "#3c598e",
+      "#e2e8f5",
+      "#131c2d"
+    ],
+    "rendering": "Flat logo marks over a vertical gradient, with one photoreal 3D card render for depth.",
+    "lighting": "Cool gradient from deep navy to light sky; specular highlight along the card edge.",
+    "typography": "Large white sans headline with a numeric proof point; logos all reduced to one colour.",
+    "texture": "Smooth gradient; glossy metal surface on the card.",
+    "prompt": "Design an original 4:5 ad for {{product}}. Use a navy-to-sky vertical gradient, a white headline with a proof number you can substantiate for {{buyer}}, a grid of one-colour customer logos you have permission to show, and a large tilted 3D render of your own product cropping off the lower right. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build a vertical gradient from deep navy to pale blue.",
+      "Write a headline that pairs a supported customer count with the segment.",
+      "Lay out six to eight permitted customer logos in white on two rows.",
+      "Add one large angled render of your own product bleeding off the bottom right."
+    ],
+    "checks": [
+      "All logos are single-colour white.",
+      "The product render is the only 3D element.",
+      "The proof number is sourced and current."
+    ]
+  },
+  "2760347554350949": {
+    "title": "Dark glow with one glass UI dropdown",
+    "mood": "Sleek, nocturnal, modern banking",
+    "composition": "Tall frame with a serif headline in the upper third; one glassy UI dropdown card floats centre, lit from behind by a violet glow; thin orbit lines cross the dark field.",
+    "palette": [
+      "#262522",
+      "#5a565e",
+      "#8b6cf0",
+      "#f2f0eb"
+    ],
+    "rendering": "Minimal dark composition with a single frosted-glass interface component and fine vector line work.",
+    "lighting": "Low-key: near-black field with one soft violet backlight behind the card.",
+    "typography": "Elegant serif headline in off-white; small sans UI text in the card.",
+    "texture": "Subtle film grain over the dark field; frosted translucency on the card.",
+    "prompt": "Create an original 9:16 ad for {{product}}. On a near-black grainy field, set an off-white serif headline listing what {{promise}} includes. Float one frosted-glass UI component from your own product in the centre, backlit by a soft coloured glow, with two thin orbit lines and a node dot. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Fill the tall frame with near-black and add fine grain.",
+      "Set a serif headline of features in the upper third.",
+      "Place one frosted interface element from your product in the centre with a soft coloured glow behind it.",
+      "Draw two thin orbit lines with a small node and add a single legal line if needed."
+    ],
+    "checks": [
+      "There is one UI element, not a full screen.",
+      "The glow is the only colour accent.",
+      "The serif headline contrasts with the sans UI."
+    ]
+  },
+  "2159425854967607": {
+    "title": "Plum gradient flat-on card",
+    "mood": "Soft-spoken, aspirational, rhythmic",
+    "composition": "Square frame: small wordmark at top, light headline beneath, one flat-on metal card centred, legal footer at the bottom.",
+    "palette": [
+      "#444257",
+      "#6e6379",
+      "#c4c2c8",
+      "#f0f1f2"
+    ],
+    "rendering": "Clean product render of a metal card shown straight on, with a fine engraved wave pattern.",
+    "lighting": "Vertical gradient from plum to near-white suggests light from below.",
+    "typography": "Light-weight sans headline built on a four-verb rhythm; tiny legal text.",
+    "texture": "Smooth gradient; brushed metal sheen on the card.",
+    "prompt": "Design an original square ad for {{product}}. Run a vertical gradient from a deep muted plum to white, set a light four-beat headline that captures {{promise}}, centre one flat-on render of your own product, and add the logo above. Close with {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Create a plum-to-white vertical gradient.",
+      "Write a four-word rhythm headline using verbs your buyer cares about.",
+      "Centre a straight-on render of your product with a subtle engraved pattern.",
+      "Add a small logo above and any required legal line below."
+    ],
+    "checks": [
+      "The product sits dead centre and flat-on.",
+      "The headline uses a repeated rhythm.",
+      "Only one product appears."
+    ]
+  },
+  "1472819118081506": {
+    "title": "Grainy diamond-eye editorial illustration",
+    "mood": "Curious, provocative, thoughtful",
+    "composition": "Tall frame with a question headline in serif at the top and a vertical stack of diamond shapes that open into stylised eyes descending through the centre.",
+    "palette": [
+      "#2a1c3b",
+      "#b12190",
+      "#e9dec8",
+      "#635e63"
+    ],
+    "rendering": "Flat editorial illustration of geometric shapes that turn into abstract eye motifs; not a face.",
+    "lighting": "Glowing gradient from charcoal into hot magenta and violet, as if lit from inside the shapes.",
+    "typography": "Serif question headline with generous leading.",
+    "texture": "Heavy risograph-style grain across the whole image.",
+    "prompt": "Create an original 9:16 editorial illustration for a story from {{product}}. Ask a provocative question about {{problem}} in a serif headline, and below it draw a vertical sequence of simple geometric shapes that gradually open into an abstract motif, in a charcoal-to-magenta grainy gradient. End the caption with {{cta}}. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Write a single provocative question as the headline.",
+      "Pick one geometric shape and design a five-step sequence where it transforms into an abstract symbol.",
+      "Colour the sequence with a glowing charcoal-to-magenta gradient.",
+      "Add heavy grain over the full frame and keep the logo out of the art."
+    ],
+    "checks": [
+      "The transformation reads top to bottom.",
+      "The motif stays abstract, never a realistic face.",
+      "Grain is visible at full size."
+    ]
+  },
+  "1832299434651618": {
+    "title": "Dusk gradient with ghosted balance chart",
+    "mood": "Quietly confident, aspirational",
+    "composition": "Headline in the upper third; a faint phone outline with an account balance and a rising area chart sweeps across the lower two thirds, extending beyond the phone edge.",
+    "palette": [
+      "#232031",
+      "#443f62",
+      "#8f86c9",
+      "#e6e3f2"
+    ],
+    "rendering": "Translucent ghosted phone and chart rendered as light lines and soft fills over the gradient.",
+    "lighting": "Dusk indigo gradient with a faint glow behind the chart line.",
+    "typography": "Light sans headline in a wry tone; large balance number in the UI.",
+    "texture": "Smooth, low-contrast, slightly hazy.",
+    "prompt": "Create an original 9:16 ad for {{product}}. On a dusk indigo gradient, set a light wry headline about {{promise}}, then draw a ghosted phone outline showing one key number and a rising area chart that sweeps beyond the phone edge. Use illustrative figures you label as such. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build a deep indigo-to-violet gradient.",
+      "Write a short, wry headline about not trying it sooner.",
+      "Draw a faint phone outline with one large figure from your product.",
+      "Sweep a soft area chart across the frame, extending past the phone."
+    ],
+    "checks": [
+      "The phone is ghosted, not a full mockup.",
+      "The chart breaks the phone boundary.",
+      "Figures are clearly illustrative or your own."
+    ]
+  },
+  "39481732194804223": {
+    "title": "Isometric card over pale grid",
+    "mood": "Clean, light, startup-friendly",
+    "composition": "Dark headline at the top; one white UI card floats in isometric view over faint grid tiles in the centre.",
+    "palette": [
+      "#d3d6eb",
+      "#b3b7d1",
+      "#ffffff",
+      "#1f2033"
+    ],
+    "rendering": "Isometric flat UI card with soft drop shadow over a light tile grid.",
+    "lighting": "Even, high-key light with a gentle shadow below the card.",
+    "typography": "Bold dark sans headline with a big community number.",
+    "texture": "Matte pastel field with faint grid lines.",
+    "prompt": "Design an original 9:16 ad for {{product}}. Use a pale periwinkle field with a faint isometric grid, a bold dark headline inviting {{buyer}} to join a supported user count, and one white interface card from your own product floating in isometric view. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Fill the frame with pale periwinkle and draw a faint isometric grid.",
+      "Write a bold join-the-crowd headline with your own verified number.",
+      "Place one simplified UI card in isometric projection at centre.",
+      "Add a soft shadow and any legal line at the bottom."
+    ],
+    "checks": [
+      "The card is in isometric projection.",
+      "The palette stays pale and airy.",
+      "The user count is accurate."
+    ]
+  },
+  "1567121365110114": {
+    "title": "Personal letter note with halftone glow",
+    "mood": "Friendly, direct, low-pressure",
+    "composition": "White note layout: coloured greeting at the top left, a short letter-style paragraph, a team sign-off, and a cut-out product floating over an orange-to-magenta halftone glow in the lower right.",
+    "palette": [
+      "#ffffff",
+      "#6a2b5e",
+      "#f7853b",
+      "#d6357c"
+    ],
+    "rendering": "Text-led layout styled as a short personal note with one isolated product image.",
+    "lighting": "Flat white with a warm halftone radial glow behind the product.",
+    "typography": "Plum greeting in bold sans with a wave emoji; plain black body text; logo bottom left.",
+    "texture": "Clean paper white with a dotted halftone gradient.",
+    "prompt": "Create an original 4:5 note-style ad for {{product}}. Open with a coloured friendly greeting, write three short sentences to {{buyer}} about {{problem}} and {{promise}}, sign off from your team, and float one product image of your own over a warm halftone glow in the lower right. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Start with a white page and a coloured greeting line.",
+      "Write a short, warm letter in plain sentences with a team sign-off.",
+      "Place one cut-out product or gift image in the lower right.",
+      "Add a warm halftone glow behind the product and your logo bottom left."
+    ],
+    "checks": [
+      "It reads like a note, not a banner.",
+      "Only one image appears.",
+      "The offer in the note is real and current."
+    ]
+  },
+  "1665972681110585": {
+    "title": "Phone notes checklist with sticker badges",
+    "mood": "Casual, playful, native-feeling",
+    "composition": "Full-frame phone notes screen: greeting header, one ticked and one empty checkbox line, two scalloped badges holding gift visuals, and a starburst sticker shouting the action.",
+    "palette": [
+      "#ffffff",
+      "#6a2b5e",
+      "#f7853b",
+      "#8b5cf6"
+    ],
+    "rendering": "Native phone UI mockup with sticker-style graphic badges layered on top.",
+    "lighting": "Flat screen light, no shadows except small sticker drop shadows.",
+    "typography": "System UI font for the note; chunky condensed caps in the starburst.",
+    "texture": "Clean digital screen; bold flat sticker fills.",
+    "prompt": "Create an original 9:16 ad for {{product}} that looks like a phone notes screen. Write a greeting, one ticked item and one empty checkbox that names {{cta}}, add two scalloped badges showing your own reward or product, and a starburst sticker with a short command. Use only your own offer. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Mock up a phone notes screen with status bar and keyboard.",
+      "Write a greeting and a two-item checklist, one ticked and one open.",
+      "Add two scalloped badges with your own product or reward images.",
+      "Stick a bright starburst with a three-word action on top."
+    ],
+    "checks": [
+      "It reads as a native phone screenshot first.",
+      "Stickers break the grid playfully.",
+      "Rewards shown are ones you actually offer."
+    ]
+  },
+  "2985275655153105": {
+    "title": "Lilac poster with appliance cut-out and starburst",
+    "mood": "Cheeky, bold, reward-forward",
+    "composition": "Huge plum headline fills the top half; a cut-out appliance bleeds off the right edge; a yellow starburst sticker sits on the lower left with an offer line below.",
+    "palette": [
+      "#eab8f3",
+      "#4b003a",
+      "#f5d300",
+      "#ffffff"
+    ],
+    "rendering": "Flat poster with one photoreal cut-out product and a flat sticker graphic.",
+    "lighting": "Flat colour; soft shadow under the product cut-out.",
+    "typography": "Very large condensed plum headline addressing a job title; chunky caps in the sticker.",
+    "texture": "Flat matte lilac.",
+    "prompt": "Design an original 9:16 poster for {{product}}. On flat lilac, address {{buyer}} by role in a huge plum headline, crop a cut-out of your own reward or product off the right edge, and add a yellow starburst sticker naming {{cta}}. Keep the offer line short and true. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Fill the frame with flat lilac.",
+      "Write a role-addressed headline in a very large condensed plum type.",
+      "Place one cut-out product or reward bleeding off the right edge.",
+      "Add a yellow starburst sticker and a one-line offer beneath."
+    ],
+    "checks": [
+      "The headline takes at least half the frame.",
+      "The cut-out is cropped by the edge.",
+      "The starburst is the only yellow."
+    ]
+  },
+  "1696128534975410": {
+    "title": "Gradient lead magnet with slide stack",
+    "mood": "Insider, ambitious, credible",
+    "composition": "Logo top left; bold white headline and orange button in the upper half; a stack of presentation slides with a bar chart fills the lower half.",
+    "palette": [
+      "#330827",
+      "#781b5b",
+      "#c27992",
+      "#f7853b"
+    ],
+    "rendering": "Flat slide mockups stacked with slight offsets, showing a simple bar chart.",
+    "lighting": "Gradient from blush at top to plum and near-black at the bottom.",
+    "typography": "Bold white sans headline with an impressive specific; orange rounded button.",
+    "texture": "Smooth gradient; clean flat slides.",
+    "prompt": "Create an original square ad offering a free resource from {{product}}. Use a blush-to-plum-to-black gradient, a bold white headline that names the resource and why {{buyer}} should want it, an orange button reading {{cta}}, and a stack of your own slides with a simple chart in the lower half. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build a three-stop gradient from blush to plum to near-black.",
+      "Write a headline naming the exact resource.",
+      "Add an orange rounded button with the action.",
+      "Stack three of your own slides with offsets, showing one clean chart."
+    ],
+    "checks": [
+      "The slides look like a real deck, not decoration.",
+      "The button is the only warm accent.",
+      "The resource promised is actually available."
+    ]
+  },
+  "956112380504788": {
+    "title": "Before-after to-do checklist panel",
+    "mood": "Relieving, simple, satisfying",
+    "composition": "Deep plum panel with a wavy stamp edge on cream; white headline at top; two columns below: BEFORE with four chores, AFTER with one ticked item.",
+    "palette": [
+      "#4b003a",
+      "#a5829b",
+      "#f5efe6",
+      "#ffffff"
+    ],
+    "rendering": "Flat typographic checklist layout with a postage-stamp edge.",
+    "lighting": "Flat colour, no lighting effects.",
+    "typography": "White sans headline with a colon; small caps column labels; checklist items in plain sans with one emoji.",
+    "texture": "Matte flat fills; scalloped edge detail.",
+    "prompt": "Design an original square ad for {{product}}. On a deep coloured panel with a wavy stamp edge, write a headline about simplifying a list, then show two columns: BEFORE with four chores that describe {{problem}} and AFTER with a single ticked item naming your product. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Draw a deep panel with a scalloped stamp edge on a cream background.",
+      "Set a headline ending with a colon.",
+      "List four real chores under BEFORE.",
+      "Show one ticked item under AFTER that names your product."
+    ],
+    "checks": [
+      "BEFORE is visibly longer than AFTER.",
+      "Only one item is ticked.",
+      "The chores are real tasks your buyer does."
+    ]
+  },
+  "1023963033591528": {
+    "title": "Neon line-art cake on charcoal",
+    "mood": "Wry, reassuring, anti-stereotype",
+    "composition": "Centred hand-drawn object with glowing numerals and spark marks; one short rounded line of copy below; script wordmark at the bottom.",
+    "palette": [
+      "#282828",
+      "#5a1c3c",
+      "#ff2d8a",
+      "#ffffff"
+    ],
+    "rendering": "Loose hand-drawn line illustration of an object, filled dark, with glowing hot-pink accents.",
+    "lighting": "Low-key charcoal with a soft magenta glow from the accents.",
+    "typography": "Rounded white sans line in sentence case; script wordmark.",
+    "texture": "Soft vignette on charcoal; slightly sketchy line edges.",
+    "prompt": "Create an original 4:5 illustrated ad for {{product}}. Draw one everyday object in loose line art on a charcoal field, give it glowing hot-pink accents that hint at {{buyer}}, and set one rounded white line that reframes {{problem}} kindly. Put {{promise}} and {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Choose one everyday object that symbolises your buyer.",
+      "Draw it in loose line art with a dark fill on charcoal.",
+      "Add glowing hot-pink accent details and small spark marks.",
+      "Set a single rounded white line beneath and the wordmark at the bottom."
+    ],
+    "checks": [
+      "One object, one line of copy.",
+      "Pink is the only accent colour.",
+      "The line is reassuring, not mocking."
+    ]
+  },
+  "1517266290216639": {
+    "title": "Line-art pet with pink accessory",
+    "mood": "Gentle, witty, reassuring",
+    "composition": "White tall frame; a grey line-art animal sits centre-left wearing one translucent hot-pink accessory with sparkles; two-line grey copy above; script wordmark below.",
+    "palette": [
+      "#ffffff",
+      "#8a8a8a",
+      "#ff2d8a",
+      "#f8d6e8"
+    ],
+    "rendering": "Minimal grey line drawing of an animal with a single translucent pink element.",
+    "lighting": "Flat white, no shadows.",
+    "typography": "Grey rounded sans, two sentences with a twist; script wordmark.",
+    "texture": "Clean white page; smooth translucent pink.",
+    "prompt": "Create an original 9:16 ad for {{product}}. On white, draw a simple grey line-art character tied to {{buyer}} and give it one translucent hot-pink item that hints at {{problem}}. Write two plain grey sentences where the second flips the first into {{promise}}. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Draw a simple grey line-art animal or object on white.",
+      "Add one translucent hot-pink item with a few sparkles.",
+      "Write a two-sentence set-up and twist in grey.",
+      "Place the wordmark small at the bottom."
+    ],
+    "checks": [
+      "Pink appears only on the accessory.",
+      "The drawing stays minimal.",
+      "The twist line is clear in one read."
+    ]
+  },
+  "999109036065035": {
+    "title": "Greyscale four-panel bedtime comic",
+    "mood": "Funny, relatable, conversational",
+    "composition": "Four stacked comic panels of a cartoon sleeper in bed and a cartoon brain with googly eyes talking in speech bubbles; final panel delivers the punchline; wordmark at the end.",
+    "palette": [
+      "#ffffff",
+      "#515151",
+      "#a4a3a4",
+      "#d6d6d6"
+    ],
+    "rendering": "Simple greyscale cartoon strip with rounded speech bubbles; cartoon characters only.",
+    "lighting": "Flat greys with a darker night tone.",
+    "typography": "Hand-lettered-style sans in speech bubbles.",
+    "texture": "Flat comic fills; clean panel gutters.",
+    "prompt": "Create an original 9:16 four-panel greyscale comic for {{product}}. Show a cartoon character and a cartoon inner voice arguing late at night; build up through three panels and land the last panel on a joke about {{problem}} that leads to {{promise}}. Put {{cta}} in the caption. Invent all characters. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Write a four-beat joke: setup, escalation, pause, punchline about the problem.",
+      "Draw a simple cartoon character in bed and a cartoon inner-voice character.",
+      "Letter speech bubbles in a casual sans.",
+      "Keep everything greyscale and add the wordmark under the last panel."
+    ],
+    "checks": [
+      "All characters are clearly cartoons.",
+      "The punchline lands in the last panel.",
+      "The joke ties to a real product benefit."
+    ]
+  },
+  "1716878253341736": {
+    "title": "Dog-as-bar-chart line art",
+    "mood": "Clever, light, data-joke",
+    "composition": "White tall frame; a line-art long dog in a very long pink sweater acts as a bar chart, with a pink bracket labelling the long part and a short grey bracket labelling the small part.",
+    "palette": [
+      "#ffffff",
+      "#8a8a8a",
+      "#f1a1cb",
+      "#ff2d8a"
+    ],
+    "rendering": "Minimal line drawing turned into an infographic with bracket labels.",
+    "lighting": "Flat white.",
+    "typography": "Small grey and pink sans labels beside the brackets; script wordmark.",
+    "texture": "Clean white; flat pink fill.",
+    "prompt": "Create an original 9:16 illustrated infographic for {{product}}. Draw a simple line-art character whose body doubles as a comparison bar, use a pink bracket for {{promise}} and a short grey bracket for the cost or effort, and label both in small type. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Pick a character whose shape can stretch into a long bar.",
+      "Draw it in minimal grey line art on white.",
+      "Fill the long section in pink and bracket it with the benefit label.",
+      "Bracket the short section in grey with the cost label, then add the wordmark."
+    ],
+    "checks": [
+      "The joke reads as a chart instantly.",
+      "Pink marks the benefit only.",
+      "The comparison is supportable."
+    ]
+  },
+  "2374763366629146": {
+    "title": "Hand-drawn object with surprised face, plum glow",
+    "mood": "Punny, playful, night-time",
+    "composition": "Deep plum vignette; a coiled hand-drawn object with a small surprised face in the centre; two-line pun bottom left; script wordmark bottom right.",
+    "palette": [
+      "#381e2a",
+      "#720f42",
+      "#ff2d8a",
+      "#ffffff"
+    ],
+    "rendering": "Sketchy hand-drawn illustration of an object given a tiny cartoon face, dark fill with pink rim light.",
+    "lighting": "Low-key plum vignette with hot-pink rim light on the object.",
+    "typography": "White two-line pun in rounded sans; script wordmark.",
+    "texture": "Soft vignette, slightly grainy.",
+    "prompt": "Create an original 4:5 illustrated ad for {{product}}. Draw one object linked to {{buyer}} in sketchy line art with a tiny surprised cartoon face, rim-lit in hot pink on a dark plum vignette, and set a two-line pun that captures {{promise}}. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Choose an object tied to your buyer and give it a small cartoon face.",
+      "Draw it sketchily with a dark fill.",
+      "Add a hot-pink rim light on a plum vignette.",
+      "Write a two-line pun and set it bottom left."
+    ],
+    "checks": [
+      "The object has a face but is not a person.",
+      "Pink is the only bright colour.",
+      "The pun is readable in one glance."
+    ]
+  },
+  "1556986939362877": {
+    "title": "Macro pill banner over cropped bowl",
+    "mood": "Bright, wholesome, nutrition-forward",
+    "composition": "A big white pill banner across the top holds a coloured circle with the hero number and a line of secondary stats; a close-cropped bowl fills the lower half; a ribbon tag sits over the bowl edge.",
+    "palette": [
+      "#7bb3de",
+      "#fee28d",
+      "#eab150",
+      "#6a3fbf",
+      "#fffef7"
+    ],
+    "rendering": "Clean studio food photography of a cropped bowl under flat graphic labels.",
+    "lighting": "Bright even daylight; soft gradient sky backdrop over a warm base.",
+    "typography": "Chunky rounded caps inside the pill; slightly slanted script-like ribbon text.",
+    "texture": "Creamy food texture; flat graphic pill and ribbon.",
+    "prompt": "Create an original square ad for {{product}}. Over a sky-to-lilac gradient, place a white pill banner with one coloured circle holding your hero stat and a short line of supporting stats you can verify. Close-crop a bowl or package of your own product in the lower half and add a ribbon tag with a serving idea. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build a soft sky-to-lilac gradient over a warm base.",
+      "Lay a wide white pill banner across the top with your verified hero stat in a coloured circle.",
+      "Close-crop your own product in the lower half so it bleeds off the bottom.",
+      "Add a ribbon tag with one usage idea."
+    ],
+    "checks": [
+      "Every stat is accurate for your product.",
+      "The bowl is cropped, not fully shown.",
+      "Only one ribbon tag is used."
+    ]
+  },
+  "1729957218958042": {
+    "title": "Cascading product pile under gradient",
+    "mood": "Fresh, playful, launch-day",
+    "composition": "A cut-out pile of small product pieces tumbles down from the top edge; a condensed violet headline and one-line subhead sit in the clear lower half on a pastel gradient.",
+    "palette": [
+      "#84cdfe",
+      "#8da7f5",
+      "#e3a359",
+      "#5a2a8a",
+      "#ffffff"
+    ],
+    "rendering": "Photoreal cut-out product pieces composited over a flat gradient.",
+    "lighting": "Soft overhead light with tiny shadows between the pieces.",
+    "typography": "Condensed bold violet headline starting with Introducing; light subhead with three stats.",
+    "texture": "Crisp crunchy product texture against a smooth gradient.",
+    "prompt": "Create an original square launch ad for {{product}}. Let a cut-out pile of your own product pieces cascade from the top edge over a sky-to-lilac gradient, then set a condensed violet headline introducing the new item and one line of verified stats. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Shoot or cut out many small pieces of your own product.",
+      "Pile them so they pour in from the top edge.",
+      "Set an Introducing headline in condensed violet below.",
+      "Add one subhead line of verified stats."
+    ],
+    "checks": [
+      "Product pieces fill at least the top third.",
+      "The headline names the new item.",
+      "No hands or people appear."
+    ]
+  },
+  "2391802854938831": {
+    "title": "Frosted panel and splash bowl on violet",
+    "mood": "Nostalgic, grown-up, indulgent",
+    "composition": "Headline across the top in white with an ice-blue second line; a frosted-glass text panel in the middle; a bright bowl with a milk splash and iridescent spoon in the lower half.",
+    "palette": [
+      "#8c0ed9",
+      "#be31c8",
+      "#6d06e3",
+      "#d6f1ff",
+      "#ffffff"
+    ],
+    "rendering": "Glossy product photography with a liquid splash, plus one frosted-glass UI panel.",
+    "lighting": "Saturated violet-to-magenta gradient with bright rim light on the splash.",
+    "typography": "Bold white headline with a coloured second line; small text inside the glass panel.",
+    "texture": "Wet glossy splash; frosted translucency.",
+    "prompt": "Create an original square ad for {{product}} aimed at {{buyer}}. On a violet-to-magenta gradient, write a two-line headline that reframes a childhood favourite for adults, place a frosted-glass panel with one short benefit line, and show your own product with a dynamic splash in the lower half. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build a saturated violet-to-magenta gradient.",
+      "Write a nostalgia-meets-adult headline with the second line in a lighter tint.",
+      "Add a frosted-glass panel with one benefit sentence.",
+      "Show your product mid-splash at the bottom."
+    ],
+    "checks": [
+      "The splash is the main motion cue.",
+      "The glass panel stays readable.",
+      "Claims in the panel are true."
+    ]
+  },
+  "30000387256216427": {
+    "title": "Fanned box lineup with tiered discount pills",
+    "mood": "Generous, abundant, value-led",
+    "composition": "Bold white headline at the top; four illustrated packages fanned in a row in the middle; three glassy pills underneath each listing a bundle tier and its discount.",
+    "palette": [
+      "#ba76e4",
+      "#6e1ee3",
+      "#a65de2",
+      "#ffffff"
+    ],
+    "rendering": "Illustrated 3D package renders arranged in a shallow fan, with glassy UI pills.",
+    "lighting": "Lilac-to-violet gradient with soft highlights on the boxes.",
+    "typography": "Heavy white headline built on a repeated word; small bold pill text.",
+    "texture": "Smooth gradient; glossy translucent pills.",
+    "prompt": "Create an original square offer ad for {{product}}. On a lilac-to-violet gradient, set a two-part repeated headline about bigger orders, fan four of your own product packages in a row, and list your real bundle tiers in three glassy pills. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build a lilac-to-violet gradient.",
+      "Write a repeated-word headline such as Bigger X. Bigger Y.",
+      "Fan four of your own packages in a shallow arc.",
+      "List your actual bundle tiers in three translucent pills."
+    ],
+    "checks": [
+      "Tiers in the pills match your real pricing.",
+      "Packages overlap slightly in the fan.",
+      "Headline uses repetition."
+    ]
+  },
+  "2887990421571822": {
+    "title": "Dreamy 3D sky with inflated bonus numerals",
+    "mood": "Joyful, dreamy, reward-forward",
+    "composition": "Top two thirds: a soft 3D sky scene with glossy inflated numerals inside a glass ring, surrounded by crystal hearts, stars and flowers. Bottom third: a solid mint-to-green band with stacked caps offer text.",
+    "palette": [
+      "#b3c3e8",
+      "#9ce3b8",
+      "#f6a5c8",
+      "#1f5c3a",
+      "#ffffff"
+    ],
+    "rendering": "Soft 3D render of inflated balloon-like numerals and glass ornaments.",
+    "lighting": "Hazy pastel daylight with bright specular highlights.",
+    "typography": "Stacked heavy caps in the band; numerals as the visual hero.",
+    "texture": "Glossy inflated plastic and clear glass over a soft sky.",
+    "prompt": "Create an original square offer ad for {{product}}. In the top two thirds, render your real reward amount as glossy inflated 3D numerals inside a glass ring, surrounded by small crystal shapes on a pastel sky. In the bottom third, add a solid band with stacked caps stating the offer. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Render your real offer amount as inflated glossy 3D numerals.",
+      "Frame them with a translucent glass ring and small crystal ornaments.",
+      "Set them in a hazy pastel sky.",
+      "Add a solid colour band with stacked caps offer text at the bottom."
+    ],
+    "checks": [
+      "The number is the hero.",
+      "The offer amount and terms are accurate.",
+      "The band separates art from copy cleanly."
+    ]
+  },
+  "1621174856340493": {
+    "title": "Fuzzy cartoon creature paw with offer badge",
+    "mood": "Mischievous, playful, limited-time",
+    "composition": "Tall frame: white headline at the top, a fuzzy 3D cartoon creature paw reaches in from the side gripping a card, a yellow scalloped badge, and a large mint offer number below.",
+    "palette": [
+      "#042d1c",
+      "#3b692e",
+      "#9ce3b8",
+      "#f5d300",
+      "#ffffff"
+    ],
+    "rendering": "Soft-fur 3D cartoon creature render with a product card and flat badge graphics.",
+    "lighting": "Dark forest-green field with a soft spotlight on the paw.",
+    "typography": "Bold white teaser headline; huge mint numerals; badge in chunky caps.",
+    "texture": "Plush fur against a dark matte backdrop.",
+    "prompt": "Create an original 9:16 ad for {{product}}. On a deep green field, show a fuzzy 3D cartoon creature paw of your own invention gripping your product, add a yellow scalloped limited-time badge, a teaser headline, and your real offer number in large mint type. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Design an original cartoon creature and render only its fuzzy paw.",
+      "Have the paw grip your product from one side.",
+      "Add a scalloped badge and a teaser headline.",
+      "Set your real offer number large in mint."
+    ],
+    "checks": [
+      "The creature is clearly a cartoon, not a human.",
+      "The badge is the only yellow.",
+      "Offer terms are accurate."
+    ]
+  },
+  "929742639792956": {
+    "title": "Inflated green numerals on hot pink",
+    "mood": "Punchy, simple, high-contrast",
+    "composition": "Tall flat hot-pink field; a short white lead-in line above huge glossy inflated green 3D numerals; two short white lines and tiny legal text beneath.",
+    "palette": [
+      "#f56d99",
+      "#f9a2be",
+      "#7ba88d",
+      "#2e7d4f",
+      "#ffffff"
+    ],
+    "rendering": "One glossy 3D inflated number on a flat colour field.",
+    "lighting": "Soft studio light with a gentle drop shadow under the numerals.",
+    "typography": "Light white lead-in; numerals as the hero; small white support lines.",
+    "texture": "Flat matte pink; glossy balloon surface.",
+    "prompt": "Create an original 9:16 ad for {{product}}. Fill the frame with flat hot pink, set a short lead-in line in white, then render your real offer amount as huge glossy inflated 3D numerals in a contrasting green. Add two short lines and legal text. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Fill the frame with one flat saturated pink.",
+      "Write a short lead-in line.",
+      "Render the real amount as inflated 3D numerals in green.",
+      "Add two support lines and any required legal text."
+    ],
+    "checks": [
+      "Two colours dominate.",
+      "The numerals cast a soft shadow.",
+      "Legal text covers the offer terms."
+    ]
+  },
+  "1191731010044918": {
+    "title": "Garden hill with 3D numerals and cartoon bee",
+    "mood": "Cheerful, springlike, friendly",
+    "composition": "Pink sky over a curved green hill; chunky white-and-pink 3D numerals stand in a patch of flowers with a small cartoon bee; white headline at the top; outlined pill with two check items.",
+    "palette": [
+      "#f7cdde",
+      "#46a165",
+      "#f8e2e6",
+      "#ffffff",
+      "#ff7fb0"
+    ],
+    "rendering": "Stylised 3D landscape with chunky numerals, flowers and a cartoon insect.",
+    "lighting": "Soft warm daylight, gentle shadows on the hill.",
+    "typography": "White bold headline; small check-list text in an outlined pill.",
+    "texture": "Smooth clay-like 3D surfaces.",
+    "prompt": "Create an original square ad for {{product}}. Build a stylised 3D scene: pink sky, curved green hill, your real offer number as chunky 3D numerals planted among flowers with a small cartoon insect. Add a white headline about {{promise}} and an outlined pill with two checked benefits. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Model a curved green hill under a pink sky.",
+      "Plant your real offer number as chunky 3D numerals among flowers.",
+      "Add one small cartoon creature for charm.",
+      "Set a headline and an outlined pill with two check items."
+    ],
+    "checks": [
+      "The scene feels toy-like, not photographic.",
+      "Only two benefits are listed.",
+      "The number is accurate."
+    ]
+  },
+  "1170506222241624": {
+    "title": "Floating metal cards in blue sky",
+    "mood": "Light, aspirational, travel-flavoured",
+    "composition": "Square soft blue sky with clouds; three brushed-metal cards in different finishes float at varied angles and catch glints; dark green headline at the top and a bonus line below.",
+    "palette": [
+      "#85a3b9",
+      "#a9c3d3",
+      "#4d6a74",
+      "#1f4d3a",
+      "#ffffff"
+    ],
+    "rendering": "Photoreal 3D card renders floating in a soft sky.",
+    "lighting": "Bright diffuse daylight with specular glints on metal.",
+    "typography": "Dark green bold sans headline; lighter supporting line.",
+    "texture": "Brushed metal against soft clouds.",
+    "prompt": "Create an original square ad for {{product}}. Float three renders of your own product in different finishes at varied angles in a soft blue cloudy sky, with a dark headline about {{promise}} and one line about the perk. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Create a soft blue sky with a few clouds.",
+      "Render three variants of your product in different finishes.",
+      "Float them at different angles with glints.",
+      "Add a dark headline and one perk line."
+    ],
+    "checks": [
+      "Three products, three finishes.",
+      "The sky stays calm so products lead.",
+      "Perks mentioned are real."
+    ]
+  },
+  "2206629486943140": {
+    "title": "Rust gradient with website mockup and search chip",
+    "mood": "Warm, crafted, ambitious",
+    "composition": "Centred logo and serif headline at the top; cream button below; a cropped website mockup fills the lower half with a floating search chip overlapping its edge.",
+    "palette": [
+      "#944128",
+      "#6f2118",
+      "#f8e9c1",
+      "#ffffff"
+    ],
+    "rendering": "Clean browser/site mockup cropped at the bottom with one floating UI chip.",
+    "lighting": "Rich rust gradient, darker at the edges.",
+    "typography": "Elegant serif headline with a price; uppercase button label.",
+    "texture": "Smooth gradient; crisp UI.",
+    "prompt": "Create an original square ad for {{product}}. On a rust-red gradient, centre a serif headline with your real starting price, a cream button reading {{cta}}, and a cropped mockup of a site built with your product, with one floating search or result chip overlapping its edge. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build a rust-red gradient.",
+      "Write a serif headline with an accurate starting price.",
+      "Add a cream uppercase button.",
+      "Crop a site mockup at the bottom and float one UI chip over it."
+    ],
+    "checks": [
+      "The mockup is cropped, not full.",
+      "One chip breaks the mockup edge.",
+      "The price is current."
+    ]
+  },
+  "2698776623905780": {
+    "title": "Navy blur with score ring dashboard card",
+    "mood": "Assured, technical, forward-looking",
+    "composition": "Centred white headline and white button at the top; one dashboard card with a large ring score sits centre; two check chips float off its edges.",
+    "palette": [
+      "#0a2040",
+      "#3a4f6d",
+      "#586c85",
+      "#2fc4b2",
+      "#ffffff"
+    ],
+    "rendering": "Single flat dashboard card with a ring chart and floating chips.",
+    "lighting": "Blurred navy-to-slate gradient; soft card shadows.",
+    "typography": "White sans headline; uppercase button; small UI labels.",
+    "texture": "Smooth blur; crisp UI.",
+    "prompt": "Create an original 4:5 ad for {{product}}. On a blurred navy-to-slate field, centre a headline about {{promise}}, a white button with {{cta}}, and one dashboard card from your own product showing a ring score, with two check chips floating off its edges. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Blur a navy-to-slate gradient.",
+      "Centre a headline and white button.",
+      "Place one dashboard card with a ring score.",
+      "Float two check chips off its edges."
+    ],
+    "checks": [
+      "One card only.",
+      "The ring is the only bright accent.",
+      "Scores are illustrative or your own."
+    ]
+  },
+  "1845223053154631": {
+    "title": "Teal stack of store UI with stat headline",
+    "mood": "Busy, successful, social-proof",
+    "composition": "A store hero and product card cropped at the top, a big white stat headline across the middle with the logo, and a product grid with an Added to cart popup at the bottom.",
+    "palette": [
+      "#0e4145",
+      "#305c5d",
+      "#73857e",
+      "#ffffff"
+    ],
+    "rendering": "Layered flat store-UI mockups sandwiched around a typographic stat.",
+    "lighting": "Deep teal gradient; soft shadows on cards.",
+    "typography": "Big white stat headline with a large number.",
+    "texture": "Smooth gradient; crisp UI.",
+    "prompt": "Create an original 4:5 ad for {{product}}. On a deep teal gradient, sandwich a big white stat headline with a verified customer count between two cropped interface mockups from your own product, with one success popup on the bottom mockup. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Build a deep teal gradient.",
+      "Crop one interface view at the top edge.",
+      "Set a verified stat headline in the middle.",
+      "Crop another view at the bottom with a small success popup."
+    ],
+    "checks": [
+      "UI frames bleed off top and bottom.",
+      "The stat is sourced.",
+      "One popup, not several."
+    ]
+  },
+  "1815535652820223": {
+    "title": "Oversized checkout cards over blur",
+    "mood": "Urgent, commercial, energetic",
+    "composition": "White headline at the top; two oversized store UI cards bleed off opposite edges, one showing an Added to cart confirmation with countdown and one a product tile; heavily blurred colourful backdrop.",
+    "palette": [
+      "#2d2c2e",
+      "#b0998a",
+      "#c6b4a3",
+      "#ffffff"
+    ],
+    "rendering": "Large flat UI cards over a heavily blurred background.",
+    "lighting": "Warm blurred backdrop; cards lifted with soft shadows.",
+    "typography": "Short white headline about a trial; bold UI labels.",
+    "texture": "Deep blur, crisp UI.",
+    "prompt": "Create an original 4:5 ad for {{product}}. Over a heavily blurred warm backdrop of your own, set a short white headline with your real trial terms and let two oversized interface cards from your product bleed off opposite edges, one showing a success state. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Blur a colourful background you own heavily.",
+      "Write a short headline with accurate trial terms.",
+      "Place two oversized UI cards bleeding off opposite edges.",
+      "Show a success state on one card."
+    ],
+    "checks": [
+      "Cards are larger than the frame.",
+      "The background never competes.",
+      "Trial terms are accurate."
+    ]
+  },
+  "1440525661510115": {
+    "title": "Off-white manifesto with app tile row",
+    "mood": "Plain-spoken, confident, editorial",
+    "composition": "Huge heavy black headline fills the top half on warm off-white; a row of three rounded app tiles sits below; short subhead, a hairline rule, logo and CTA in the footer.",
+    "palette": [
+      "#fef8f2",
+      "#111111",
+      "#7d7977",
+      "#e5e1da"
+    ],
+    "rendering": "Flat typographic layout with three rounded icon tiles.",
+    "lighting": "Flat, no lighting.",
+    "typography": "Ultra-heavy tight black sans headline; small grey subhead.",
+    "texture": "Warm paper off-white.",
+    "prompt": "Create an original 4:5 typographic ad for {{product}}. On warm off-white, set a huge heavy black headline about {{promise}}, a row of three rounded tiles showing your own integrations or features, a three-line subhead, a hairline rule, and a footer with your logo and {{cta}}. Use only logos you have rights to. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Fill the top half with one heavy black headline.",
+      "Add three rounded tiles in a row.",
+      "Write a three-line plain subhead.",
+      "Finish with a hairline rule and logo-plus-CTA footer."
+    ],
+    "checks": [
+      "Type does most of the work.",
+      "Only three tiles.",
+      "All logos are permitted."
+    ]
+  },
+  "2686327248451608": {
+    "title": "Phone notes confession screenshot",
+    "mood": "Candid, funny, native",
+    "composition": "Full-frame phone notes screen: status bar, yellow back link, a bold confession headline, and three short plain lines.",
+    "palette": [
+      "#ffffff",
+      "#f2c200",
+      "#111111",
+      "#9f9f9c"
+    ],
+    "rendering": "Faithful native notes-app mockup with no extra graphics.",
+    "lighting": "Flat screen light.",
+    "typography": "System UI font; bold title as the confession, regular body lines.",
+    "texture": "Clean digital white.",
+    "prompt": "Create an original 9:16 ad for {{product}} that looks like a phone notes screenshot. Write a bold first-person confession headline about how {{buyer}} gets results with your product, then three short plain lines. No logos in the art; put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Mock up a notes screen with status bar and a yellow back link.",
+      "Write a bold first-person confession title.",
+      "Add three short plain lines.",
+      "Keep it free of brand graphics."
+    ],
+    "checks": [
+      "It reads as a real notes screenshot.",
+      "The confession is light-hearted.",
+      "No real person is named."
+    ]
+  },
+  "4593270260907674": {
+    "title": "Rainbow-blur strip with oversized calendar UI",
+    "mood": "Fresh, smart, optimistic",
+    "composition": "White field with a rainbow blur strip at the top; app icon and a two-line headline whose second line is a violet-to-blue gradient; a large calendar UI bleeds off the right and bottom edges.",
+    "palette": [
+      "#ffffff",
+      "#d4cfe3",
+      "#7b5cff",
+      "#3b82f6"
+    ],
+    "rendering": "Clean product UI mockup cropped by the frame, with a soft spectrum blur accent.",
+    "lighting": "High-key white with a faint rainbow glow.",
+    "typography": "Bold black first line; gradient second line.",
+    "texture": "Clean digital white; soft blur.",
+    "prompt": "Create an original 4:5 ad for {{product}}. On white with a soft rainbow blur strip at the top, set a two-line headline about {{promise}} with the second line in a violet-to-blue gradient, and let a large view of your own product bleed off the right and bottom edges. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Add a soft rainbow blur strip across the top of a white field.",
+      "Set a two-line headline with a gradient second line.",
+      "Place your app icon above the headline.",
+      "Crop a large product view off two edges."
+    ],
+    "checks": [
+      "The UI is cropped by two edges.",
+      "Gradient appears only in the headline.",
+      "Avatars in the UI are cartoon or abstract."
+    ]
+  },
+  "1076960725087231": {
+    "title": "Marker-underlined hot-take headline",
+    "mood": "Witty, opinionated, editorial",
+    "composition": "Ultra-heavy black headline fills the top two thirds on warm off-white with a hand-drawn marker underline; a four-line subhead, a second marker line, and logo plus CTA footer.",
+    "palette": [
+      "#fff8ee",
+      "#2f2e2f",
+      "#7b5cff",
+      "#e5e1da"
+    ],
+    "rendering": "Typographic layout with hand-drawn marker accents.",
+    "lighting": "Flat.",
+    "typography": "Ultra-heavy tight sans headline; plain subhead.",
+    "texture": "Paper off-white with rough marker strokes.",
+    "prompt": "Create an original 4:5 hot-take ad for {{product}}. On warm off-white, set an ultra-heavy headline naming {{problem}}, underline one phrase with a hand-drawn marker stroke, add a four-line subhead and a second marker line, then a logo-plus-{{cta}} footer. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Write a hot-take headline about the problem.",
+      "Set it ultra-heavy across two thirds of the frame.",
+      "Add a hand-drawn marker underline under the key phrase.",
+      "Finish with subhead, a second marker line and footer."
+    ],
+    "checks": [
+      "Marker strokes look hand-drawn.",
+      "The headline dominates.",
+      "No product image is needed."
+    ]
+  },
+  "2007420656349244": {
+    "title": "Bubblegum split blocks with text seal",
+    "mood": "Playful, editorial, launch",
+    "composition": "Tall frame split into two rounded colour blocks: a large pink panel with a circular text seal and icon, light copy with one giant word and an arrow link; a smaller coral footer block with the edition name.",
+    "palette": [
+      "#fba6df",
+      "#cb7494",
+      "#ff7a59",
+      "#111111"
+    ],
+    "rendering": "Flat rounded colour blocks with a circular text badge.",
+    "lighting": "Flat.",
+    "typography": "Light sans body with one giant bold word; circular seal type.",
+    "texture": "Flat matte fills.",
+    "prompt": "Create an original 9:16 launch graphic for {{product}}. Split the frame into a large pink rounded block and a smaller coral footer block. In the pink block, add a circular text seal with your own icon, light copy, one giant theme word and an arrow link line. Name your release in the footer. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Split the frame into two rounded blocks.",
+      "Design a circular text seal with your icon.",
+      "Write light copy and blow up one theme word.",
+      "Name the release in the footer block."
+    ],
+    "checks": [
+      "One word dominates.",
+      "Blocks share a corner radius.",
+      "The seal is original."
+    ]
+  },
+  "1142442500423985": {
+    "title": "Black field ringed by textured 3D spheres",
+    "mood": "Futuristic, technical, premium",
+    "composition": "Centred circular text seal with a small icon and three lines of white copy, ringed by monochrome 3D spheres in wireframe, particle, fur, code and glossy finishes.",
+    "palette": [
+      "#000000",
+      "#26242e",
+      "#676676",
+      "#7c4dff",
+      "#2fd3c0"
+    ],
+    "rendering": "Varied abstract 3D sphere renders around a flat typographic centre.",
+    "lighting": "Dramatic low-key lighting with rim highlights on each sphere.",
+    "typography": "Small white three-line copy; circular seal text.",
+    "texture": "Mixed material textures: fur, particle, wire, gloss.",
+    "prompt": "Create an original 9:16 launch graphic for {{product}}. On black, ring a circular text seal and three lines of white copy with six monochrome 3D spheres, each in a different material, one in a glossy accent colour. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Render six abstract spheres in different materials.",
+      "Arrange them in a ring around the centre.",
+      "Place a circular text seal and three lines of copy in the middle.",
+      "Make one sphere the only colour accent."
+    ],
+    "checks": [
+      "All spheres are abstract.",
+      "Copy stays short.",
+      "One accent colour only."
+    ]
+  },
+  "1531021335877636": {
+    "title": "Split guide card with glossy button",
+    "mood": "Helpful, clean, how-to",
+    "composition": "Square split: top half off-white with a two-line black title and wordmark; bottom half a blurred red-pink-amber gradient holding one glossy button.",
+    "palette": [
+      "#f7f6f3",
+      "#6c2e3d",
+      "#a27279",
+      "#f2a33a",
+      "#2f6cf6"
+    ],
+    "rendering": "Flat title card above a blurred gradient with one 3D UI element.",
+    "lighting": "Warm blurred gradient; glossy highlight on the button.",
+    "typography": "Black two-line sans title; small wordmark.",
+    "texture": "Smooth blur; glossy plastic button.",
+    "prompt": "Create an original square content ad for a guide from {{product}}. Split the frame: top half off-white with a two-line black guide title and your wordmark; bottom half a blurred warm gradient holding one glossy 3D UI element that symbolises the topic. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Split the frame horizontally.",
+      "Set a two-line guide title on off-white.",
+      "Blur a warm gradient in the bottom half.",
+      "Place one glossy 3D UI element that represents the topic."
+    ],
+    "checks": [
+      "One object only.",
+      "Title states the guide topic plainly.",
+      "The split is exact."
+    ]
+  },
+  "1460755685896067": {
+    "title": "Black field with interlocking chat card",
+    "mood": "Bold, modern, AI-forward",
+    "composition": "One white chat card on black where a giant headline interlocks with chat bubbles, a linked report chip and an Ask anything input bar.",
+    "palette": [
+      "#161616",
+      "#ffffff",
+      "#ededed",
+      "#88878a"
+    ],
+    "rendering": "Flat chat UI card with oversized type woven into it.",
+    "lighting": "Flat high contrast.",
+    "typography": "Giant black headline inside the card; small UI text.",
+    "texture": "Clean digital.",
+    "prompt": "Create an original 9:16 ad for {{product}}. On black, place one white chat card where a giant headline about {{promise}} interlocks with a question bubble, an answer bubble, a linked result chip and an input bar from your own product. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Fill the frame with black.",
+      "Place one tall white chat card.",
+      "Weave a giant headline between chat bubbles.",
+      "Add a result chip and an input bar."
+    ],
+    "checks": [
+      "Type and UI interlock.",
+      "Black and white only.",
+      "Answers shown are illustrative."
+    ]
+  },
+  "1863173148265191": {
+    "title": "Split guide card with neon zigzag arrow",
+    "mood": "Ambitious, energetic, growth",
+    "composition": "Square split: top half black with a white title and wordmark; bottom half an electric violet-to-magenta gradient with a glowing cyan zigzag arrow rising to the top right.",
+    "palette": [
+      "#000000",
+      "#4000b3",
+      "#a710cb",
+      "#2fe6ff",
+      "#ffffff"
+    ],
+    "rendering": "Flat title card above a gradient with one glowing 3D arrow.",
+    "lighting": "Electric gradient; neon glow on the arrow.",
+    "typography": "White sans title with a number.",
+    "texture": "Smooth gradient; glowing tube.",
+    "prompt": "Create an original square content ad for a guide from {{product}}. Split the frame: top half black with a white numbered title and wordmark; bottom half an electric violet-to-magenta gradient with one glowing cyan zigzag arrow rising to the top right. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Split the frame horizontally.",
+      "Write a numbered guide title in white on black.",
+      "Fill the bottom with an electric gradient.",
+      "Add one glowing zigzag growth arrow."
+    ],
+    "checks": [
+      "The arrow rises left to right.",
+      "Only one glowing element.",
+      "Title states the topic plainly."
+    ]
+  },
+  "1047233474475725": {
+    "title": "Tilted metal card on off-white",
+    "mood": "Cheeky, confident, fashion-adjacent",
+    "composition": "Tight ultra-bold navy headline in the top left; one tall rose-gold card tilted toward the viewer down the right side; one-line body; pink wordmark tile; small legal block.",
+    "palette": [
+      "#f9f8f5",
+      "#c1adae",
+      "#0b1a3a",
+      "#ffb3c7"
+    ],
+    "rendering": "Photoreal metal card render on a flat off-white field.",
+    "lighting": "Soft studio light with a warm sheen on the metal.",
+    "typography": "Ultra-bold navy sans headline in a contrary statement.",
+    "texture": "Brushed rose-gold metal; flat paper backdrop.",
+    "prompt": "Create an original square ad for {{product}}. On off-white, set a tight ultra-bold navy headline that says what your product is not, tilt one tall render of your own product toward the viewer down the right side, add one body line, a brand tile and legal text. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Write a contrary headline: This isn't a boring X.",
+      "Set it tight and ultra-bold in navy, top left.",
+      "Tilt one tall product render down the right side.",
+      "Add a body line, brand tile and legal block."
+    ],
+    "checks": [
+      "One product, one headline.",
+      "Product is tall and tilted.",
+      "Legal covers any terms."
+    ]
+  },
+  "1384504647014826": {
+    "title": "Navy split with velvet product steps and 3D multiplier",
+    "mood": "Festive, premium, time-limited",
+    "composition": "Top half deep navy with a bold white offer headline, brand tile and date line; bottom half a staged set of products on plum velvet steps with a giant matte pink 3D multiplier in the centre.",
+    "palette": [
+      "#0a051c",
+      "#3b1e2b",
+      "#a2807e",
+      "#ff9fc4",
+      "#ffffff"
+    ],
+    "rendering": "Stylised 3D product staging on velvet steps with a matte numeral sculpture.",
+    "lighting": "Moody spotlight on the steps; navy above.",
+    "typography": "Bold white sans headline; small date line.",
+    "texture": "Plush velvet; matte numeral.",
+    "prompt": "Create an original 9:16 offer ad for {{product}}. Split the frame: top half navy with a bold white headline about your real offer and its date; bottom half a staged 3D set of your own products on velvet steps with a giant matte numeral that represents the offer. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Split the frame into navy top and staged bottom.",
+      "Write the offer headline and date line.",
+      "Stage your products on velvet steps.",
+      "Place a giant matte numeral in the centre of the set."
+    ],
+    "checks": [
+      "The numeral matches the real offer.",
+      "The date is accurate.",
+      "Products shown are your own."
+    ]
+  },
+  "2329364951130353": {
+    "title": "Urgency-first variant of velvet steps set",
+    "mood": "Urgent, festive, premium",
+    "composition": "Same staged set as its sibling: navy top half with a bold white Limited time offer headline and two-line date subhead; plum velvet steps with a giant pink 3D multiplier below.",
+    "palette": [
+      "#0a051c",
+      "#1e0a19",
+      "#a17f7e",
+      "#ff9fc4",
+      "#ffffff"
+    ],
+    "rendering": "Stylised 3D product staging with a matte numeral sculpture.",
+    "lighting": "Moody spotlight below; flat navy above.",
+    "typography": "Bold white urgency headline; two-line date subhead.",
+    "texture": "Velvet and matte surfaces.",
+    "prompt": "Create an original 9:16 urgency variant for {{product}}. Reuse a staged 3D set of your products with a giant offer numeral in the bottom half, and lead the navy top half with a bold urgency headline and a two-line subhead with the real date. Put {{cta}} in the caption. Typeset all copy as editable layers; no realistic people, copied characters, logos or claims from the source.",
+    "steps": [
+      "Reuse your staged product set.",
+      "Swap the headline to lead with urgency.",
+      "Add a two-line date subhead.",
+      "Keep the numeral and brand tile identical to the main version."
+    ],
+    "checks": [
+      "Only the headline changes from the sibling.",
+      "The date is accurate.",
+      "Urgency wording is truthful."
+    ]
   }
 }
