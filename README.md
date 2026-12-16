@@ -13,6 +13,7 @@ A buildless static gallery with 71 visually selected references: cartoons, anima
 - `data/ads.json`: source credits, dated evidence, media, slugs, style assignments, reference framing and per-ad `strategy` matching fields.
 - `data/brands.json`: sourced business profiles and editorial matching context for the new brands.
 - `data/research/`: candidate campaigns and Meta curation records; research candidates are not automatically public entries.
+- `data/meta-api/`: weekly pull from Meta's official Ad Library API. `brands.json` lists the brands to watch; `queue.json` and `media/` hold pulled ads waiting for visual review. Nothing in this folder is shown on the site.
 - `data/style-blueprints.json`: 71 per-reference style/vibe guides, prompts, four-step instructions and fidelity checks. This is the primary editorial product.
 - `data/recipes.json`: 13 stored optional general production guides, with active public styles determined by the entries. Comic/cartoon (optional musical adaptation), Confession story and 3D animation each have 8 distinct production steps.
 - `assets/app.js` and `assets/app.css`: shared static behavior and presentation. No API keys, account, build or paid generation service is used by the site.
@@ -54,6 +55,22 @@ Guide text supports six named variables: `{{product}}`, `{{buyer}}`, `{{problem}
 - Recipes are reverse-engineered editorial instructions, not the advertiser's actual production files or promised performance. Transfer mechanics, not source characters, music, scripts, claims or assets.
 - Suno/Kling budget components link to listed provider rates checked December 13, 2026. Hedra Character-3 availability/rates are not verified on its current public selector and are not assigned an invented price. Confirm model availability before a paid workflow.
 - Submission is a front-end demonstration, clearly labelled: nothing is sent or stored. User customization values stay in the current page; no persistent storage or generation calls are made.
+
+## Meta Ad Library API pull
+
+`scripts/meta-api-pull.py` asks Meta's official Ad Library API (`ads_archive`) for each brand in `data/meta-api/brands.json` and adds ads it has not seen before to `data/meta-api/queue.json`, skipping anything already in `data/ads.json` or the queue. Each queued ad keeps its brand and page credit, its Meta Ad Library link, its delivery start date, its ad copy and platforms, and, where the snapshot page shows one, a still saved to `data/meta-api/media/<id>.jpg` (videos keep only a still).
+
+- **Token:** read from the `META_AD_LIBRARY_TOKEN` environment variable or the repository secret of that name. It is never written to a file or printed. With no token, the script and the workflow do nothing.
+- **Schedule:** `.github/workflows/meta-api-pull.yml` runs every Monday at 13:00 UTC and can be started by hand from the Actions tab (optionally for one brand). It commits only `data/meta-api/`.
+- **Review before publishing:** the API cannot tell whether an ad shows realistic-looking people and gives no style guide, so queued ads stay out of the gallery. Review each one under AGENTS.md, fill in `category`, `observedStyle`, `styleBlueprint` and `visualReview.realisticPeople: false`, put the approved entries in a selection file and run `scripts/import-style-batch.py` as for earlier batches.
+- **Coverage:** the API returns ads about social issues, elections or politics anywhere, plus commercial ads delivered in the EU (kept for a year after their last impression). A commercial ad that ran only in the US or Canada is not returned, so US-focused brands may come back empty.
+- **Limits:** Meta allows roughly 200 API calls an hour; the run stops at `maxGraphCallsPerRun` (150) and on any rate-limit reply, and picks up next week. `maxNewPerBrand` caps new ads per brand per run, and unreviewed ads older than `pruneUnreviewedAfterDays` are dropped with their stills.
+- **Page IDs:** the first run searches by brand name and keeps only ads from the listed page names. When it finds an exact page match it saves that page's ID, and later runs search by page ID.
+- **Terms:** Meta's documentation allows downloading a single ad's creative for analysis under its data storage terms.
+
+```sh
+META_AD_LIBRARY_TOKEN=... python3 scripts/meta-api-pull.py --brand Shopify --dry-run
+```
 
 ## Media maintenance
 

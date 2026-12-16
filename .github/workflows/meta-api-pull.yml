@@ -1,0 +1,49 @@
+name: Weekly Meta Ad Library pull
+# Dormant until the repository secret META_AD_LIBRARY_TOKEN exists.
+# New ads land in data/meta-api/queue.json for visual review; nothing is published automatically.
+on:
+  schedule:
+    - cron: '0 13 * * 1'   # Mondays 13:00 UTC (9 AM Halifax)
+  workflow_dispatch:
+    inputs:
+      brand:
+        description: 'Optional: pull only this brand name'
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: meta-api-pull
+  cancel-in-progress: false
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    env:
+      META_AD_LIBRARY_TOKEN: ${{ secrets.META_AD_LIBRARY_TOKEN }}
+    steps:
+      - name: Skip when no token is set
+        if: env.META_AD_LIBRARY_TOKEN == ''
+        run: echo "META_AD_LIBRARY_TOKEN secret is not set yet; skipping."
+      - uses: actions/checkout@v4
+        if: env.META_AD_LIBRARY_TOKEN != ''
+      - uses: actions/setup-python@v5
+        if: env.META_AD_LIBRARY_TOKEN != ''
+        with:
+          python-version: '3.12'
+      - name: Install Pillow
+        if: env.META_AD_LIBRARY_TOKEN != ''
+        run: python -m pip install --quiet pillow==11.3.0
+      - name: Pull new ads
+        if: env.META_AD_LIBRARY_TOKEN != ''
+        env:
+          BRAND: ${{ github.event.inputs.brand }}
+        run: |
+          if [ -n "$BRAND" ]; then python scripts/meta-api-pull.py --brand "$BRAND"; else python scripts/meta-api-pull.py; fi
+      - name: Commit new ads
+        if: env.META_AD_LIBRARY_TOKEN != ''
+        run: |
+          git add data/meta-api
+          if git diff --cached --quiet; then echo "No new ads."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Meta Ad Library pull $(date -u +%F)"
+          git push

@@ -1,0 +1,313 @@
+{
+  "_about": "Brands the weekly Meta Ad Library API pull looks for. pageIds are filled in automatically the first time a page is matched by exact page name; you can also paste a page ID in by hand. Add a brand by adding an object with brand, searchTerms and pageNames.",
+  "countries": [
+    "ALL"
+  ],
+  "adActiveStatus": "ACTIVE",
+  "mediaType": "ALL",
+  "maxNewPerBrand": 8,
+  "maxPagesPerBrand": 3,
+  "maxGraphCallsPerRun": 150,
+  "pruneUnreviewedAfterDays": 90,
+  "brands": [
+    {
+      "brand": "Larine",
+      "searchTerms": "Larineco",
+      "pageNames": [
+        "Larineco teeth",
+        "Oral Health Tip"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "IKEA",
+      "searchTerms": "IKEA",
+      "pageNames": [
+        "IKEA"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Liquid Death",
+      "searchTerms": "Liquid Death",
+      "pageNames": [
+        "Liquid Death"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Old Spice",
+      "searchTerms": "Old Spice",
+      "pageNames": [
+        "Old Spice"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Dr. Squatch",
+      "searchTerms": "Dr. Squatch",
+      "pageNames": [
+        "Dr. Squatch"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "HubSpot",
+      "searchTerms": "HubSpot",
+      "pageNames": [
+        "HubSpot"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Dropbox",
+      "searchTerms": "Dropbox",
+      "pageNames": [
+        "Dropbox"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Grammarly",
+      "searchTerms": "Grammarly",
+      "pageNames": [
+        "Grammarly"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Adobe",
+      "searchTerms": "Adobe",
+      "pageNames": [
+        "Adobe Acrobat",
+        "Adobe Creative Cloud",
+        "Adobe Photoshop"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Wistia",
+      "searchTerms": "Wistia",
+      "pageNames": [
+        "Wistia"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Airbnb",
+      "searchTerms": "Airbnb",
+      "pageNames": [
+        "Airbnb"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "GEICO",
+      "searchTerms": "GEICO",
+      "pageNames": [
+        "GEICO"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Uber",
+      "searchTerms": "Uber",
+      "pageNames": [
+        "Uber"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Slack",
+      "searchTerms": "Slack",
+      "pageNames": [
+        "Slack"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Notion",
+      "searchTerms": "Notion",
+      "pageNames": [
+        "Notion"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Canva",
+      "searchTerms": "Canva",
+      "pageNames": [
+        "Canva"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Mailchimp",
+      "searchTerms": "Mailchimp",
+      "pageNames": [
+        "Intuit Mailchimp"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "monday.com",
+      "searchTerms": "monday.com",
+      "pageNames": [
+        "monday.com"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Figma",
+      "searchTerms": "Figma",
+      "pageNames": [
+        "Figma"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Webflow",
+      "searchTerms": "Webflow",
+      "pageNames": [
+        "Webflow"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Airtable",
+      "searchTerms": "Airtable",
+      "pageNames": [
+        "Airtable"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Asana",
+      "searchTerms": "Asana",
+      "pageNames": [
+        "Asana"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Headspace",
+      "searchTerms": "Headspace",
+      "pageNames": [
+        "Headspace"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Duolingo",
+      "searchTerms": "Duolingo",
+      "pageNames": [
+        "Duolingo"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Finch",
+      "searchTerms": "Finch",
+      "pageNames": [
+        "Finch"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Mimo",
+      "searchTerms": "Mimo",
+      "pageNames": [
+        "Mimo"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Imprint: Learn Visually",
+      "searchTerms": "Imprint Learn Visually",
+      "pageNames": [
+        "Imprint: Learn Visually"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Ramp",
+      "searchTerms": "Ramp",
+      "pageNames": [
+        "Ramp"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Mercury",
+      "searchTerms": "Mercury",
+      "pageNames": [
+        "Mercury"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Rippling",
+      "searchTerms": "Rippling",
+      "pageNames": [
+        "Rippling"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Lemonade",
+      "searchTerms": "Lemonade",
+      "pageNames": [
+        "Lemonade"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Magic Spoon",
+      "searchTerms": "Magic Spoon",
+      "pageNames": [
+        "Magic Spoon Cereal"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Chime",
+      "searchTerms": "Chime",
+      "pageNames": [
+        "Chime"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Squarespace",
+      "searchTerms": "Squarespace",
+      "pageNames": [
+        "Squarespace"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "ClickUp",
+      "searchTerms": "ClickUp",
+      "pageNames": [
+        "ClickUp"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Shopify",
+      "searchTerms": "Shopify",
+      "pageNames": [
+        "Shopify"
+      ],
+      "pageIds": []
+    },
+    {
+      "brand": "Klarna",
+      "searchTerms": "Klarna",
+      "pageNames": [
+        "Klarna"
+      ],
+      "pageIds": []
+    }
+  ]
+}
