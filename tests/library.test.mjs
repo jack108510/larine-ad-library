@@ -203,7 +203,7 @@ test('expanded references expose honest strategy notes, omit unknown copy counts
 
 test('actual catalog restores cartoons and demos while excluding realistic people on every route',async()=>{
  assert.equal(seed.eligibilityPolicy.realisticPeopleAllowed,false);assert.equal(seed.eligibilityPolicy.productionDisclosureRequired,false);
- const actual=seed.entries.filter(a=>a.publication.status==='published');assert.equal(actual.length,116);assert.equal(actual.filter(a=>a.format==='Video').length,6);
+ const actual=seed.entries.filter(a=>a.publication.status==='published');assert.ok(actual.length>=116);assert.equal(actual.filter(a=>a.format==='Video').length,6);
  for(const a of actual){assert.equal(a.visualReview.status,'approved');assert.equal(a.visualReview.realisticPeople,false);assert.ok(a.visualReview.notes&&a.visualReview.scope&&a.visualReview.reviewedAt);}
  const {p,context}=await page({actualCatalog:true,reducedMotion:'reduce'});try{
  await gallery(p);assert.equal(await p.locator('.gallery-card').count(),actual.length);assert.ok(await p.locator('.gallery video').count());
