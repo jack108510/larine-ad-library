@@ -1,5 +1,8 @@
 name: Weekly Meta Ad Library pull
-# Dormant until the repository secret META_AD_LIBRARY_TOKEN exists.
+# Dormant until a Meta token source exists:
+#   - Key vault: secrets VAULT_URL and VAULT_BROKER_KEY, plus repository variable VAULT_TOKEN_PATH
+#     (optional variables: VAULT_METHOD, VAULT_AUTH_HEADER, VAULT_AUTH_PREFIX, VAULT_TOKEN_FIELD; see scripts/meta-token.py).
+#   - Fallback: secret META_AD_LIBRARY_TOKEN.
 # New ads land in data/meta-api/queue.json for visual review; nothing is published automatically.
 on:
   schedule:
@@ -17,14 +20,19 @@ concurrency:
 jobs:
   pull:
     runs-on: ubuntu-latest
-    env:
-      META_AD_LIBRARY_TOKEN: ${{ secrets.META_AD_LIBRARY_TOKEN }}
     steps:
-      - name: Skip when no token is set
-        if: env.META_AD_LIBRARY_TOKEN == ''
-        run: echo "META_AD_LIBRARY_TOKEN secret is not set yet; skipping."
       - uses: actions/checkout@v4
-        if: env.META_AD_LIBRARY_TOKEN != ''
+      - name: Get Meta token (vault first, then secret)
+        env:
+          VAULT_URL: ${{ secrets.VAULT_URL }}
+          VAULT_BROKER_KEY: ${{ secrets.VAULT_BROKER_KEY }}
+          VAULT_TOKEN_PATH: ${{ vars.VAULT_TOKEN_PATH }}
+          VAULT_METHOD: ${{ vars.VAULT_METHOD }}
+          VAULT_AUTH_HEADER: ${{ vars.VAULT_AUTH_HEADER }}
+          VAULT_AUTH_PREFIX: ${{ vars.VAULT_AUTH_PREFIX }}
+          VAULT_TOKEN_FIELD: ${{ vars.VAULT_TOKEN_FIELD }}
+          META_TOKEN_SECRET: ${{ secrets.META_AD_LIBRARY_TOKEN }}
+        run: python3 scripts/meta-token.py
       - uses: actions/setup-python@v5
         if: env.META_AD_LIBRARY_TOKEN != ''
         with:
