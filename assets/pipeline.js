@@ -400,7 +400,70 @@ function selectStyle(idx) {
   setTimeout(() => adaptSection.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
 }
 
-function generatePlan(fields) {
+// ── Tool-specific prompt formatters ───────────────────────────────────────
+const TOOL_NOTES = {
+  midjourney: 'Asset URLs go in --sref (style) or --cref (character). Paste the prompt then append --sref [url] --sw 50.',
+  flux: 'Upload logo/visuals as IP-Adapter reference images in your ComfyUI/fal.ai workflow alongside this prompt.',
+  runway: 'Paste the prompt into Runway Gen-3. Upload reference images in the Reference Image slot before generating.',
+  dalle: 'Upload your logo and key visuals in the same GPT-4o session before sending this prompt.',
+  canva: 'Add your logo and colors to Canva Brand Kit first, then paste this prompt into Canva AI image generator.',
+  generic: 'Attach your logo and key visual files as reference images in your generation tool before running.',
+};
+
+function buildAssetBlock(assets, tool) {
+  if (!assets) return '';
+  const lines = [];
+  const urls = [assets.logo, assets.visual1, assets.visual2].filter(Boolean);
+  const colors = (assets.colors || []).filter(Boolean);
+
+  if (tool === 'midjourney') {
+    if (urls.length) lines.push('ASSET REFERENCES (append to prompt):
+' + urls.map(u => `--sref ${u}`).join(' ') + ' --sw 50');
+    if (colors.length) lines.push('Brand palette (describe in prompt): ' + colors.join(', '));
+    if (assets.font) lines.push('Typography: ' + assets.font);
+  } else if (tool === 'flux') {
+    if (urls.length) lines.push('IP-ADAPTER INPUTS (upload in workflow):
+' + urls.map((u,i) => `Reference ${i+1}: ${u}`).join('
+'));
+    if (colors.length) lines.push('Brand palette: ' + colors.join(', '));
+    if (assets.font) lines.push('Typography: ' + assets.font);
+  } else if (tool === 'runway') {
+    if (urls.length) lines.push('REFERENCE IMAGES (upload in Runway before generating):
+' + urls.join('
+'));
+    if (colors.length) lines.push('Brand palette: ' + colors.join(', '));
+  } else if (tool === 'dalle') {
+    if (urls.length) lines.push('UPLOAD THESE TO GPT-4o SESSION FIRST:
+' + urls.join('
+'));
+    if (colors.length) lines.push('Brand palette: ' + colors.join(', '));
+    if (assets.font) lines.push('Typography: ' + assets.font);
+  } else if (tool === 'canva') {
+    if (urls.length) lines.push('ADD TO CANVA BRAND KIT FIRST:
+' + urls.join('
+'));
+    if (colors.length) lines.push('Brand colors to add to kit: ' + colors.join(', '));
+    if (assets.font) lines.push('Brand font: ' + assets.font);
+  } else {
+    if (urls.length) lines.push('ATTACH AS REFERENCE IMAGES:
+' + urls.join('
+'));
+    if (colors.length) lines.push('Brand palette: ' + colors.join(', '));
+    if (assets.font) lines.push('Typography: ' + assets.font);
+  }
+  return lines.length ? '
+
+── BRAND ASSETS ──
+' + lines.join('
+') : '';
+}
+
+function colorNamesToPrompt(colors) {
+  if (!colors || !colors.length) return '';
+  return `Use only these brand colors: ${colors.join(', ')}.`;
+}
+
+function generatePlan(fields, assets) {
   const st = STATE.selectedStyle;
   const bp = st ? st.blueprint : null;
 
@@ -452,6 +515,16 @@ Call to action: ${fields.cta}
 
 Style reference: ${st.observedStyle}. Do not copy or reference any real brand. Create entirely original characters, settings, and visual elements.`;
   }
+
+  // Inject brand colors into prompt body
+  const tool = assets ? assets.tool : 'generic';
+  const colorLine = assets && assets.colors && assets.colors.length
+    ? ' ' + colorNamesToPrompt(assets.colors) : '';
+  if (colorLine) {
+    prompt = prompt.trimEnd() + colorLine;
+  }
+  // Append asset block
+  prompt += buildAssetBlock(assets, tool);
 
   // Build the recipe / build instructions
   const recipeKey = st ? st.styleId : null;
@@ -600,7 +673,20 @@ function handleAdaptSubmit(e) {
     cta: document.getElementById('f-cta').value.trim(),
   };
 
-  const plan = generatePlan(fields);
+  // Collect assets
+  const colorHexes = [...document.querySelectorAll('.pl-color-hex')]
+    .map(i => i.value.trim())
+    .filter(v => v && v !== '#ffffff');
+  const assets = {
+    logo: document.getElementById('f-logo').value.trim(),
+    visual1: document.getElementById('f-visual1').value.trim(),
+    visual2: document.getElementById('f-visual2').value.trim(),
+    colors: colorHexes,
+    font: document.getElementById('f-font').value.trim(),
+    tool: document.getElementById('f-tool').value,
+  };
+
+  const plan = generatePlan(fields, assets);
   renderDeliver(plan);
 
   const deliverSection = document.getElementById('step-deliver');
@@ -627,4 +713,31 @@ document.addEventListener('DOMContentLoaded', async () => {
   document.getElementById('brand-form').addEventListener('submit', handleBrandSubmit);
   document.getElementById('adapt-form').addEventListener('submit', handleAdaptSubmit);
   document.getElementById('restart-btn').addEventListener('click', handleRestart);
+
+  // Sync color picker ↔ hex input
+  document.querySelectorAll('.pl-swatch-slot').forEach(slot => {
+    const picker = slot.querySelector('.pl-color-pick');
+    const hex = slot.querySelector('.pl-color-hex');
+    picker.addEventListener('input', () => {
+      hex.value = picker.value;
+      slot.classList.remove('empty');
+    });
+    hex.addEventListener('input', () => {
+      const v = hex.value.trim();
+      if (/^#[0-9a-fA-F]{6}$/.test(v)) {
+        picker.value = v;
+        slot.classList.remove('empty');
+      }
+      if (!v) slot.classList.add('empty');
+    });
+  });
+
+  // Tool selector note
+  const toolSelect = document.getElementById('f-tool');
+  const toolNote = document.getElementById('tool-note');
+  function updateToolNote() {
+    toolNote.textContent = TOOL_NOTES[toolSelect.value] || '';
+  }
+  toolSelect.addEventListener('change', updateToolNote);
+  updateToolNote();
 });

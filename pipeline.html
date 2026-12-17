@@ -135,6 +135,60 @@
                   <input id="f-cta" name="cta" type="text" required placeholder="e.g. Try it free for 30 days">
                 </label>
               </div>
+              <!-- ── Brand assets ── -->
+              <div class="pl-assets-section">
+                <div class="pl-assets-heading">
+                  <span class="pl-label">Brand assets</span>
+                  <span class="pl-assets-hint">Paste hosted URLs so the prompt can reference them directly.</span>
+                </div>
+                <div class="pl-field-group">
+                  <label class="pl-field">
+                    <span class="pl-label">Logo / primary mark URL</span>
+                    <input id="f-logo" name="logo" type="url" placeholder="https://yourdomain.com/logo.png">
+                  </label>
+                  <div class="pl-visual-row">
+                    <label class="pl-field">
+                      <span class="pl-label">Key visual 1 URL <span class="pl-opt">(optional)</span></span>
+                      <input id="f-visual1" name="visual1" type="url" placeholder="e.g. hero graphic, character, orb">
+                    </label>
+                    <label class="pl-field">
+                      <span class="pl-label">Key visual 2 URL <span class="pl-opt">(optional)</span></span>
+                      <input id="f-visual2" name="visual2" type="url" placeholder="e.g. secondary icon or texture">
+                    </label>
+                  </div>
+                  <div class="pl-colors-row">
+                    <span class="pl-label">Brand colors <span class="pl-opt">(pick up to 5)</span></span>
+                    <div class="pl-swatches" id="color-swatches">
+                      <div class="pl-swatch-slot"><input class="pl-color-pick" type="color" value="#ff5722"><input class="pl-color-hex" type="text" maxlength="7" value="#ff5722" placeholder="#hex"></div>
+                      <div class="pl-swatch-slot"><input class="pl-color-pick" type="color" value="#faf8f5"><input class="pl-color-hex" type="text" maxlength="7" value="#faf8f5" placeholder="#hex"></div>
+                      <div class="pl-swatch-slot"><input class="pl-color-pick" type="color" value="#1a1a1a"><input class="pl-color-hex" type="text" maxlength="7" value="#1a1a1a" placeholder="#hex"></div>
+                      <div class="pl-swatch-slot empty"><input class="pl-color-pick" type="color" value="#ffffff"><input class="pl-color-hex" type="text" maxlength="7" value="" placeholder="#hex"></div>
+                      <div class="pl-swatch-slot empty"><input class="pl-color-pick" type="color" value="#ffffff"><input class="pl-color-hex" type="text" maxlength="7" value="" placeholder="#hex"></div>
+                    </div>
+                  </div>
+                  <label class="pl-field">
+                    <span class="pl-label">Primary font <span class="pl-opt">(optional)</span></span>
+                    <input id="f-font" name="font" type="text" placeholder="e.g. Inter, Instrument Serif italic for headings">
+                  </label>
+                </div>
+              </div>
+
+              <!-- ── Tool selector ── -->
+              <div class="pl-tool-section">
+                <label class="pl-field">
+                  <span class="pl-label">Generation tool</span>
+                  <select id="f-tool" name="tool" class="pl-tool-select">
+                    <option value="midjourney">Midjourney</option>
+                    <option value="flux">Flux (fal.ai / Replicate / ComfyUI)</option>
+                    <option value="runway">Runway</option>
+                    <option value="dalle">DALL-E / GPT-4o</option>
+                    <option value="canva">Canva AI / Adobe Firefly</option>
+                    <option value="generic">Other / generic</option>
+                  </select>
+                </label>
+                <p class="pl-tool-note" id="tool-note"></p>
+              </div>
+
               <button class="button primary" type="submit">Generate my ad plan</button>
             </form>
           </div>
