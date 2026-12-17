@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Enter your brand and what you sell. We find similar companies already winning on Meta, reverse-engineer their ad style, and adapt it to your offer.">
+<title>Style Matcher — Wildrose Ad Library</title>
+<link rel="icon" href="assets/wildrose-mark.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=20">
+<link rel="stylesheet" href="assets/pipeline.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <a class="wordmark" href="index.html">
+    <img class="logo" src="assets/wildrose-mark.png" width="31" height="31" alt="">Wildrose Ad Library
+  </a>
+  <nav aria-label="Main">
+    <a class="button secondary" href="index.html">Browse library</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ── Step 1: Input ── -->
+  <section class="pl-hero" id="step-input">
+    <div class="pl-hero-inner">
+      <span class="eyebrow">STYLE MATCHER · BETA</span>
+      <h1>Find your winning ad style in 60 seconds.</h1>
+      <p class="pl-lede">Enter your brand and what you sell. We'll find similar companies already running ads on Meta, reverse-engineer their winning style, and give you a prompt you can run today.</p>
+      <form class="pl-form" id="brand-form" autocomplete="off">
+        <div class="pl-fields">
+          <label class="pl-field">
+            <span class="pl-label">Brand name or website</span>
+            <input id="brand-input" name="brand" type="text" required
+              placeholder="e.g. Acme Wellness or acmewellness.com"
+              autocomplete="organization">
+          </label>
+          <label class="pl-field">
+            <span class="pl-label">What do you sell?</span>
+            <input id="sells-input" name="sells" type="text" required
+              placeholder="e.g. a probiotic supplement for gut health"
+              autocomplete="off">
+          </label>
+        </div>
+        <button class="button primary pl-submit" type="submit">
+          Find matching styles
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── Results (revealed after submit) ── -->
+  <div id="pipeline-results" hidden>
+
+    <!-- Step 2: Brand profile -->
+    <section class="pl-section" id="step-profile">
+      <div class="pl-section-inner">
+        <div class="pl-step-label">
+          <span class="pl-step-num">1</span>
+          <span class="eyebrow">BRAND UNDERSTOOD</span>
+        </div>
+        <div id="profile-output" class="pl-profile-grid"></div>
+      </div>
+    </section>
+
+    <!-- Step 3: Competitor matches -->
+    <section class="pl-section pl-section-alt" id="step-competitors">
+      <div class="pl-section-inner">
+        <div class="pl-step-label">
+          <span class="pl-step-num">2</span>
+          <span class="eyebrow">SIMILAR BRANDS WINNING IN YOUR SPACE</span>
+        </div>
+        <p class="pl-step-desc" id="competitors-desc"></p>
+        <div id="competitors-output" class="pl-brand-grid"></div>
+      </div>
+    </section>
+
+    <!-- Step 4: Winning styles -->
+    <section class="pl-section" id="step-styles">
+      <div class="pl-section-inner">
+        <div class="pl-step-label">
+          <span class="pl-step-num">3</span>
+          <span class="eyebrow">WINNING STYLES — SORTED BY PROOF</span>
+        </div>
+        <p class="pl-step-desc">Long-running ads with multiple copies are the proof a style works. Pick one to adapt.</p>
+        <div id="styles-output" class="pl-styles-grid"></div>
+      </div>
+    </section>
+
+    <!-- Step 5: Adaptation form -->
+    <section class="pl-section pl-section-alt" id="step-adapt" hidden>
+      <div class="pl-section-inner">
+        <div class="pl-step-label">
+          <span class="pl-step-num">4</span>
+          <span class="eyebrow">ADAPT THIS STYLE TO YOUR BRAND</span>
+        </div>
+        <div class="pl-adapt-layout">
+          <div class="pl-adapt-left">
+            <div id="selected-style-card" class="pl-selected-card"></div>
+          </div>
+          <div class="pl-adapt-right">
+            <form class="pl-adapt-form" id="adapt-form">
+              <div class="pl-field-group">
+                <label class="pl-field">
+                  <span class="pl-label">Your product</span>
+                  <input id="f-product" name="product" type="text" required placeholder="e.g. a probiotic supplement for gut health">
+                </label>
+                <label class="pl-field">
+                  <span class="pl-label">Your buyer</span>
+                  <input id="f-buyer" name="buyer" type="text" required placeholder="e.g. adults 30–50 who struggle with bloating">
+                </label>
+                <label class="pl-field">
+                  <span class="pl-label">Their problem</span>
+                  <input id="f-problem" name="problem" type="text" required placeholder="e.g. bloating and low energy after meals">
+                </label>
+                <label class="pl-field">
+                  <span class="pl-label">What they've already tried</span>
+                  <input id="f-tried" name="tried" type="text" required placeholder="e.g. cutting out dairy, trying other probiotics">
+                </label>
+                <label class="pl-field">
+                  <span class="pl-label">Your verified promise</span>
+                  <input id="f-promise" name="promise" type="text" required placeholder="e.g. clinically tested strains, results in 2 weeks">
+                </label>
+                <label class="pl-field">
+                  <span class="pl-label">Call to action</span>
+                  <input id="f-cta" name="cta" type="text" required placeholder="e.g. Try it free for 30 days">
+                </label>
+              </div>
+              <button class="button primary" type="submit">Generate my ad plan</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 6: Delivered plan -->
+    <section class="pl-section" id="step-deliver" hidden>
+      <div class="pl-section-inner">
+        <div class="pl-step-label">
+          <span class="pl-step-num">5</span>
+          <span class="eyebrow">YOUR AD PLAN</span>
+        </div>
+        <p class="pl-step-desc">Same style as the winning reference, applied to your product, your buyer, and your offer. Run the prompt in your image or video tool.</p>
+        <div id="deliver-output" class="pl-deliver-grid"></div>
+        <div class="pl-restart">
+          <button class="button secondary" id="restart-btn" type="button">Start over with a different brand</button>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /pipeline-results -->
+
+  <div id="loading-state" class="pl-loading" hidden aria-live="polite">
+    <div class="pl-loading-inner">
+      <div class="pl-spinner" aria-hidden="true"></div>
+      <p id="loading-msg">Finding similar brands…</p>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <span><a href="https://wildroseautomations.ca/">Wildrose Automations</a> · Style Matcher · Beta · Matches from the ad library. No Meta API calls are made from this page.</span>
+  <div><a href="index.html">Browse library</a></div>
+</footer>
+
+<script src="assets/pipeline.js?v=1" defer></script>
+</body>
+</html>
